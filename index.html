@@ -65,6 +65,7 @@ small{font-size:15px}.msg{font-weight:700}.msg:empty{margin:0}
 .sw{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:10px 0 18px}.sw button{margin:0;padding:6px 4px;font-size:14px;font-weight:500;background:none;color:inherit;border:2px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;hyphens:auto}.sw button[aria-pressed=true]{border:4px solid var(--btn);padding:4px 2px;font-weight:700}.sw svg{width:100%;max-width:64px}.sw i{width:38px;height:38px;border-radius:50%;border:2px solid var(--line)}
 .fur button{font-size:13px;hyphens:none}.fur button[aria-pressed=true]{font-weight:500}
 @media(max-width:480px){.acc{grid-template-columns:repeat(3,1fr)}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}.tabs button{width:auto;margin:0;min-height:44px;padding:8px 14px;font-size:16px;border-radius:22px;max-width:100%;overflow-wrap:anywhere}
 .podium{display:flex;align-items:flex-end;gap:6px;margin:20px 0 0;text-align:center}.podium>div{flex:1}.podium svg{width:88%;margin:0 auto 5px}.podium .nm{font-weight:700;font-size:16px;line-height:1.2;overflow-wrap:anywhere;margin-bottom:6px}
 .step{border-radius:12px 12px 0 0;padding:8px 2px;color:#2b1407;font-weight:700;font-size:15px;display:flex;flex-direction:column;justify-content:flex-start}.step b{font:400 40px/1 "Lilita One",sans-serif}
 .p1{height:132px;background:#ffcb2e}.p2{height:100px;background:#cfd6e0}.p3{height:78px;background:#e3a368}
@@ -95,8 +96,8 @@ const app=document.getElementById('app'),KEY='smart-belettes-1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const START=[2026,11,26]; // jour du défi n°1
 const today=()=>{const d=new Date();return Math.max(1,Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(...START))/864e5)+1)};
-let S={name:'',games:{},board:{},rev:{},ok:{},sent:{},fb:null,group:'',av:null},D=[],L=[],Q={},cur=null,theme='',tally=[0,0],per='jour',view='home',n=1,shown=null,saved=true,msg='';
-const load=()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.games)S={...S,...s}}catch{saved=false}};
+let S={name:'',games:{},board:{},rev:{},ok:{},sent:{},fb:null,group:'',groups:{},left:{},av:null},D=[],L=[],Q={},cur=null,theme='',tally=[0,0],per='jour',view='home',n=1,shown=null,saved=true,msg='';
+const load=()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.games)S={...S,...s};if(S.group&&!(S.group in S.groups))S.groups[S.group]=''}catch{saved=false}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{saved=false}};
 const qs=k=>D[(k-1)%D.length].questions;
 const ans=k=>S.games[k]||[];
@@ -107,7 +108,8 @@ const GAPS=[3,7,21];
 const miss=id=>{delete S.ok[id];S.rev[id]={d:today()+1,s:0}};
 const hit=id=>{const r=S.rev[id];if(r&&r.s<GAPS.length)S.rev[id]={d:today()+GAPS[r.s],s:r.s+1};else{delete S.rev[id];S.ok[id]=1}};
 const sync=()=>{for(const k in S.games)S.games[k].forEach((a,i)=>{const q=qs(k)[i];if(q&&!S.rev[q.id]&&!S.ok[q.id])a===q.bonne_reponse?hit(q.id):miss(q.id)})};
-// Classement en ligne : actif seulement si config.json existe et si le lien contient le code du groupe (#g-…).
+// Classement en ligne : actif seulement si config.json existe et si le joueur a au moins un groupe.
+// Lien d'invitation : #g-code.nom ; adresse gardée par l'appareil : #m-code.nom,code.nom (l'icône d'accueil d'un iPhone n'a que cela pour retrouver les groupes).
 let FB=null,tok=null,net={s:'',rows:[]};
 const online=()=>FB&&S.group;
 const post=async(u,b,method='POST',h={})=>{const r=await fetch(u,{method,headers:{'Content-Type':'application/json',...h},body:JSON.stringify(b)});if(!r.ok)throw Object.assign(Error('http'),{status:r.status});return r.json()};
@@ -116,18 +118,23 @@ const sign=()=>signing??=(async()=>{if(tok&&tok.end>Date.now())return tok;const 
 if(S.fb)try{j=await post('https://securetoken.googleapis.com/v1/token'+key,{grant_type:'refresh_token',refresh_token:S.fb});tok={id:j.id_token,uid:j.user_id};S.fb=j.refresh_token}catch(e){if(e.status!==400)throw e;S.fb=null}
 if(!S.fb){j=await post('https://identitytoolkit.googleapis.com/v1/accounts:signUp'+key,{returnSecureToken:true});tok={id:j.idToken,uid:j.localId};S.fb=j.refreshToken}
 tok.end=Date.now()+3e6;save();return tok})().finally(()=>signing=null);
-const docs=()=>`https://firestore.googleapis.com/v1/projects/${encodeURIComponent(FB.projectId)}/databases/(default)/documents/groupes/${S.group}`;
-const flush=async()=>{if(!online()||!S.name)return;for(const k of [today()-1,today()]){const tag=S.group+'/'+k;if(k<1||!done(k)||S.sent[tag])continue;const t=await sign();
-try{await post(`${docs()}/scores/${k}-${t.uid}?currentDocument.exists=false`,{fields:{jour:{integerValue:k},pseudo:{stringValue:pack()},points:{integerValue:score(k)},total:{integerValue:qs(k).length}}},'PATCH',{Authorization:'Bearer '+t.id})}catch(e){if(e.status!==409)throw e}
-S.sent[tag]=1;save()}};
+const docs=(g=S.group)=>`https://firestore.googleapis.com/v1/projects/${encodeURIComponent(FB.projectId)}/databases/(default)/documents/groupes/${g}`;
+const flush=async()=>{if(!online()||!S.name)return;let bad=null;for(const g in S.groups)try{for(const k of [today()-1,today()]){const tag=g+'/'+k;if(k<1||!done(k)||S.sent[tag])continue;const t=await sign();
+try{await post(`${docs(g)}/scores/${k}-${t.uid}?currentDocument.exists=false`,{fields:{jour:{integerValue:k},pseudo:{stringValue:pack()},points:{integerValue:score(k)},total:{integerValue:qs(k).length}}},'PATCH',{Authorization:'Bearer '+t.id})}catch(e){if(e.status!==409)throw e}
+S.sent[tag]=1;save()}}catch(e){bad=e}if(bad)throw bad};
 const monday=()=>today()-(new Date().getDay()+6)%7;
-const pull=async()=>{net.s='wait';if(view==='board')draw();try{await flush();const t=await sign(),f=(op,v)=>({fieldFilter:{field:{fieldPath:'jour'},op,value:{integerValue:v}}});
-const j=await post(docs()+':runQuery',{structuredQuery:{from:[{collectionId:'scores'}],where:{compositeFilter:{op:'AND',filters:[f('GREATER_THAN_OR_EQUAL',monday()),f('LESS_THAN_OR_EQUAL',today())]}}}},'POST',{Authorization:'Bearer '+t.id});
-net={s:'ok',rows:j.filter(x=>x.document).map(({document:{name,fields:v}})=>({k:+v.jour.integerValue,id:name.split('/').pop().replace(/^\d+-/,''),...unpack(v.pseudo.stringValue),s:+v.points.integerValue,t:+v.total.integerValue}))}}catch{net.s='ko'}
-if(view==='board')draw()};
+const pull=async()=>{const g=S.group,mineOnly=()=>g===S.group;if(net.g!==g)net={rows:[]};net.g=g;net.s='wait';if(view==='board')draw();try{await flush().catch(()=>{});const t=await sign(),f=(op,v)=>({fieldFilter:{field:{fieldPath:'jour'},op,value:{integerValue:v}}});
+const j=await post(docs(g)+':runQuery',{structuredQuery:{from:[{collectionId:'scores'}],where:{compositeFilter:{op:'AND',filters:[f('GREATER_THAN_OR_EQUAL',monday()),f('LESS_THAN_OR_EQUAL',today())]}}}},'POST',{Authorization:'Bearer '+t.id});
+if(mineOnly())net={g,s:'ok',rows:j.filter(x=>x.document).map(({document:{name,fields:v}})=>({k:+v.jour.integerValue,id:name.split('/').pop().replace(/^\d+-/,''),...unpack(v.pseudo.stringValue),s:+v.points.integerValue,t:+v.total.integerValue}))}}catch{if(mineOnly())net.s='ko'}
+if(mineOnly()&&view==='board')draw()};
 const rows=()=>online()?net.rows:Object.entries(S.board).flatMap(([k,g])=>Object.entries(g).map(([p,[s,t]])=>({k:+k,id:p,p,s,t})));
-const keepCode=()=>{try{history.replaceState(null,'','#g-'+S.group)}catch{}};
-const link=()=>location.href.split('#')[0]+'#g-'+S.group;
+const tail=g=>g+(S.groups[g]?'.'+encodeURIComponent(S.groups[g]).replace(/[.,]/g,c=>c==='.'?'%2E':'%2C'):'');
+const keepCode=()=>{const c=Object.keys(S.groups);try{history.replaceState(null,'',c.length?'#m-'+c.map(tail).join():location.pathname+location.search)}catch{}};
+const link=(g=S.group)=>location.href.split('#')[0]+'#g-'+tail(g);
+const label=g=>S.groups[g]||(Object.keys(S.groups).filter(x=>!S.groups[x]).length>1?'Groupe '+(1+Object.keys(S.groups).indexOf(g)):'Mon groupe');
+const clean=v=>[...v.replace(/\s+/g,' ').trim()].slice(0,24).join('');
+const parse=h=>{const m=/#[gm]-([^#\s]+)\s*$/.exec(h);return m?m[1].split(',').map(x=>/^([a-z0-9]{8,40})(?:\.(.*))?$/.exec(x)).filter(Boolean).map(x=>{let nom='';try{nom=clean(decodeURIComponent(x[2]||''))}catch{}return[x[1],nom]}):[]};
+const enter=(g,nom)=>{const first=!(g in S.groups);S.groups[g]=S.groups[g]||nom;delete S.left[g];if(first||!S.group)S.group=g;save();keepCode();return first};
 const inT=q=>q&&(!theme||q.theme===theme);
 const due=()=>Object.keys(S.rev).filter(i=>S.rev[i].d<=today()&&inT(Q[i]));
 // Les questions des défis passés rejoignent le mode libre ; celles des défis à venir restent secrètes.
@@ -237,6 +244,10 @@ ${saved?'':'<p>Ce navigateur ne garde pas les parties en mémoire : copie ton r�
 themes(){const L=stats(),K=Object.keys(TH),v=theme;L.sort((a,b)=>(K.indexOf(a.t)+99)%99-(K.indexOf(b.t)+99)%99);theme='';const R=due().length;theme=v;
 return `<div class="top"><span>Mode libre</span><button class="alt" data-a="home">Accueil</button></div><h2 tabindex="-1" style="margin-top:18px">Choisis ton thème</h2><div class="grid"><button class="tile all" data-a="free"><span class="pic">${face(mine(),'')}</span><span class="txt"><b>Tous les thèmes</b><small>${R?`${R} question${R>1?'s':''} à revoir d’abord`:'Des questions au hasard'}</small></span></button>
 ${L.map(o=>`<button class="tile" data-a="train" data-t="${esc(o.t)}"><span class="pic" style="background:${tint(o.t)}">${ico(o.t)}</span><span class="txt"><b>${esc(o.t)}</b><small>${o.n?`${o.p} % sur ${o.n} vue${o.n>1?'s':''}`:'À découvrir'}${o.left?'':'<br>Tout est vu'}</small></span></button>`).join('')}</div>`},
+groups(){const G=Object.keys(S.groups);return `<div class="top"><span>Mes groupes</span><button class="alt" data-a="board">Classement</button></div><h2 tabindex="-1" style="margin:18px 0">Mes groupes</h2><p class="msg" id="gmsg" role="status">${esc(msg)}</p><p>${G.length>1?'Tu joues le défi une seule fois, et ton score part dans tous tes groupes.':'Tu peux avoir plusieurs groupes : ton score du défi partira dans chacun.'}</p>
+${G.map((g,i)=>`<section class="card"><label for="n${i}">Nom du groupe</label><input id="n${i}" class="gn" data-g="${g}" maxlength="24" autocomplete="off" placeholder="Mon groupe" value="${esc(S.groups[g])}"><button data-a="invite" data-g="${g}">Copier le lien d’invitation</button><p class="msg" role="status"></p><button class="alt" data-a="leave" data-g="${g}">Quitter ce groupe</button></section>`).join('')}
+<section class="card"><h2>Créer un groupe</h2><label for="gnew" style="margin-top:12px">Nom du groupe</label><input id="gnew" maxlength="24" autocomplete="off" placeholder="Les copains"><button data-a="create">Créer le groupe</button></section>
+<section class="card"><h2>Rejoindre un groupe</h2><label for="groupe" style="margin-top:12px">Lien envoyé par un proche</label><input id="groupe" autocomplete="off" autocapitalize="none"><button data-a="join">Rejoindre le groupe</button></section>`},
 avatar(){const [c,a]=mine();return `<div class="top"><span>Ma belette</span><button class="alt" data-a="home">Terminé</button></div>${face([c,a],'peek')}<section class="card"><h2 tabindex="-1">Son pelage</h2><div class="sw fur">${FUR.map((f,i)=>`<button id="f${i}" data-a="fur" data-i="${i}" aria-pressed="${i===c}"><i style="background:${f[1]}"></i>${f[0]}</button>`).join('')}</div><h2>Son accessoire</h2><div class="sw acc">${ACC.map((x,i)=>`<button id="c${i}" data-a="acc" data-i="${i}" aria-pressed="${i===a}">${face([c,i],'')}${x[0]}</button>`).join('')}</div><p><small>${online()?'Les autres joueurs la verront dans le classement avec ton prochain score.':'Ta belette t’accompagne dans tout le jeu.'}</small></p><button data-a="home">Terminé</button></section>`},
 stats(){const L=stats(),seen=L.reduce((s,o)=>s+o.n,0),w=weak(L);
 return `<div class="top"><span>${seen} question${seen>1?'s':''} vue${seen>1?'s':''}</span><button class="alt" data-a="home">Accueil</button></div>${peek(seen?'joie':'calme')}<section class="card"><h2 tabindex="-1">Mon bilan par thème</h2>
@@ -254,23 +265,30 @@ return `<div class="top"><span>Défi n°${n}</span><button class="alt" data-a="h
 <section class="card"><h2>Les réponses</h2><ul class="review">${qs(n).map((q,i)=>`<li><b>${ans(n)[i]===q.bonne_reponse?'Juste':'Faux'}</b><span><small>${esc(q.question)}</small><br><strong>${esc(q.choix[q.bonne_reponse])}</strong></span></li>`).join('')}</ul></section>`},
 board(){const T={},t=today(),on=online();for(const x of rows().filter(x=>per==='jour'?x.k===t:x.k>=monday()&&x.k<=t).sort((a,b)=>a.k-b.k)){const o=T[x.id]??={s:0,t:0,j:0};o.p=x.p;o.av=x.av;o.s+=x.s;o.t+=x.t;o.j++}
 const R=Object.entries(T).sort((a,b)=>b[1].s-a[1].s||a[1].t-b[1].t),me=on?tok?.uid:S.name;
-return `<div class="top"><span>Mode défi</span><button class="alt" data-a="home">Accueil</button></div>${peek('joie')}<section class="card"><h2 tabindex="-1">Classement</h2><div class="seg"><button class="${per==='jour'?'':'alt'}" aria-pressed="${per==='jour'}" data-a="per" data-p="jour">Aujourd’hui</button><button class="${per==='jour'?'alt':''}" aria-pressed="${per!=='jour'}" data-a="per" data-p="semaine">Cette semaine</button></div>
+return `<div class="top"><span>Mode défi</span><button class="alt" data-a="home">Accueil</button></div>${peek('joie')}<section class="card"><h2 tabindex="-1">Classement</h2>${on&&Object.keys(S.groups).length>1?`<div class="tabs">${Object.keys(S.groups).map(g=>`<button class="${g===S.group?'':'alt'}" aria-pressed="${g===S.group}" data-a="group" data-g="${g}">${esc(label(g))}</button>`).join('')}</div>`:on?`<p><b>${esc(label(S.group))}</b></p>`:''}<div class="seg"><button class="${per==='jour'?'':'alt'}" aria-pressed="${per==='jour'}" data-a="per" data-p="jour">Aujourd’hui</button><button class="${per==='jour'?'alt':''}" aria-pressed="${per!=='jour'}" data-a="per" data-p="semaine">Cette semaine</button></div>
 ${on&&net.s==='ko'?'<p role="status">Le classement n’a pas pu être mis à jour. Ton score est gardé et partira au prochain essai.</p>':''}
 ${R.length?podium(R,me)+`<ol>${R.slice(3).map(([id,o])=>`<li><b>${rank(R,o)}</b>${face(id===me?mine():o.av||[hash(o.p),0],'row')}<span class="nm">${esc(o.p)}${id===me?' (toi)':''}<br><small>${o.j} défi${o.j>1?'s':''}</small></span><b>${o.s} point${o.s>1?'s':''}</b></li>`).join('')}</ol>`:on&&net.s==='wait'?'<p role="status">Le classement arrive…</p>':on&&net.s==='ko'?'':'<p>Personne pour l’instant. Le premier à finir le défi prend la tête.</p>'}
 ${on?`<button class="alt" data-a="pull" ${net.s==='wait'?'disabled':''}>${net.s==='wait'?'Mise à jour…':'Actualiser'}</button>`:''}</section>
-${on?'<section class="card"><h2>Inviter un proche</h2><p>Envoie-lui ce lien : son score rejoindra ce classement.</p><button data-a="invite">Copier le lien du groupe</button><p class="msg" role="status"></p><p><small>Les personnes du groupe voient ton pseudo et tes scores, rien d’autre.</small></p></section>'
-:`${FB?'<section class="card"><h2>Classement automatique</h2><p>Colle ici le lien envoyé par ton groupe pour rejoindre son classement.</p><label for="groupe">Lien du groupe</label><input id="groupe" autocomplete="off" autocapitalize="none"><button data-a="join">Rejoindre le groupe</button><p id="gmsg" role="status"></p></section>':''}<section class="card"><h2>Ajouter les proches</h2><p>Copie leurs messages de résultat depuis votre groupe et colle-les ici, tous ensemble si tu veux.</p><label for="colle">Résultats reçus</label><textarea id="colle"></textarea><button data-a="add">Ajouter au classement</button><p class="msg" role="status">${esc(msg)}</p><p><small>Ce classement reste sur ton appareil. Chacun compose le sien.</small></p></section>`}`}
+${on?`<section class="card"><h2>Inviter un proche</h2><p>Envoie-lui le lien du groupe « ${esc(label(S.group))} » : son score rejoindra ce classement.</p><button data-a="invite">Copier le lien du groupe</button><p class="msg" role="status"></p><p><small>Les personnes du groupe voient ton pseudo, ta belette et tes scores, rien d’autre.</small></p><button class="alt" data-a="groups">Gérer mes groupes</button></section>`
+:`${FB?'<section class="card"><h2>Joue en groupe</h2><p>Crée un groupe pour ta famille ou tes amis, ou rejoins celui d’un proche. Le classement se remplit tout seul.</p><button data-a="groups">Créer ou rejoindre un groupe</button></section>':''}<section class="card"><h2>Ajouter les proches</h2><p>Copie leurs messages de résultat depuis votre groupe et colle-les ici, tous ensemble si tu veux.</p><label for="colle">Résultats reçus</label><textarea id="colle"></textarea><button data-a="add">Ajouter au classement</button><p class="msg" role="status">${esc(msg)}</p><p><small>Ce classement reste sur ton appareil. Chacun compose le sien.</small></p></section>`}`}
 };
 const draw=(focus='h1,h2')=>{app.innerHTML=V[view]();const e=app.querySelector(focus);if(focus==='#exp h2'){e.focus({preventScroll:true});document.getElementById('exp').scrollIntoView({block:'nearest'})}else{scrollTo(0,0);e?.focus({preventScroll:true})}};
 const swap=b=>{const y=scrollY,id=b.id;app.innerHTML=V[view]();scrollTo(0,y);document.getElementById(id).focus({preventScroll:true})};
 const go=v=>{document.querySelector('.conf')?.remove();view=v;msg='';draw();if(v==='result'){pic=null;const k=n;picture().then(f=>{if(n===k)pic=f}).catch(()=>{})}};
 const say=t=>{app.querySelector('.msg').textContent=t};
 const record=(k,p,s,t)=>{(S.board[k]??={})[p]=[s,t]};
-const copy=async t=>{try{await navigator.clipboard.writeText(t);say('Copié !')}catch{const m=app.querySelector('.msg');m.innerHTML='<textarea id="txt" readonly aria-label="Texte à copier"></textarea>';m.firstChild.value=t;m.firstChild.select()}};
+const tell=t=>{const m=document.getElementById('gmsg');m.textContent=t;m.scrollIntoView({block:'center'})};
+const copy=async(t,m=app.querySelector('.msg'))=>{try{await navigator.clipboard.writeText(t);m.textContent='Copié !'}catch{m.innerHTML='<textarea id="txt" readonly aria-label="Texte à copier"></textarea>';m.firstChild.value=t;m.firstChild.select()}};
 const A={
 home(){go('home')},board(){keep();go('board');if(online())pull()},pull,
-join(){const g=/#g-([a-z0-9]{8,40})\s*$/.exec(document.getElementById('groupe').value);if(!g){document.getElementById('gmsg').textContent='Ce lien ne contient pas de code de groupe. Copie-le en entier.';return}S.group=g[1];save();keepCode();go('board');pull()},
-async invite(){copy(link())},
+groups(){go('groups')},
+group(b){S.group=b.dataset.g;save();draw();pull()},
+join(){const L=parse(document.getElementById('groupe').value);if(!L.length){tell('Ce lien ne contient pas de code de groupe. Copie-le en entier.');return}L.forEach(([g,nom])=>enter(g,nom));S.group=L[0][0];save();go('board');pull()},
+create(){const f=document.getElementById('gnew'),nom=clean(f.value);if(!nom){tell('Donne d’abord un nom à ton groupe.');f.focus();return}
+enter([...crypto.getRandomValues(new Uint8Array(16))].map(x=>'abcdefghijkmnpqrstuvwxyz23456789'[x%32]).join(''),nom);go('groups');tell(`Le groupe « ${nom} » est créé. Copie son lien pour inviter tes proches.`);flush().catch(()=>{})},
+leave(b){if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Touche encore pour confirmer';b.previousElementSibling.textContent='Tes scores déjà envoyés y resteront visibles, mais les prochains n’y partiront plus.';return}
+const g=b.dataset.g,nom=label(g);delete S.groups[g];S.left[g]=1;if(S.group===g)S.group=Object.keys(S.groups)[0]||'';save();keepCode();go('groups');tell(`Tu as quitté « ${nom} ».`)},
+async invite(b){const c=b.closest('.card').querySelector('.msg');copy(link(b.dataset.g),c)},
 play(b){if(!keep()){say('Choisis d’abord un pseudo.');document.getElementById('nom').focus();return}n=+b.dataset.n;shown=ans(n).length;go('quiz')},
 result(b){keep();n=+b.dataset.n;go('result')},
 per(b){per=b.dataset.p;draw()},
@@ -293,10 +311,11 @@ if(!c)return say('Aucun résultat reconnu. Colle le message entier, à partir de
 const keep=()=>{const f=document.getElementById('nom');if(!f)return S.name;const v=f.value.replace(/[:\n]/g,' ').replace(/\s+/g,' ').trim();
 if(v&&v!==S.name){for(const g of Object.values(S.board))if(S.name&&g[S.name]&&!g[v]){g[v]=g[S.name];delete g[S.name]}S.name=v;save()}return v};
 app.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)A[b.dataset.a](b)});
+app.addEventListener('change',e=>{if(e.target.className==='gn'){S.groups[e.target.dataset.g]=clean(e.target.value);save();keepCode()}});
 app.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='nom')app.querySelector('[data-a=play],[data-a=result]').click()});
 const start=async h=>{load();if(h?.S)S=h.S;
 try{const r=await fetch('defis.json');if(!r.ok)throw 0;const j=await r.json();D=j.defis;L=j.libre||[];for(const q of [...L,...D.flatMap(d=>d.questions)])Q[q.id]=q;sync();save();try{const c=await fetch('config.json');if(c.ok)FB=await c.json()}catch{}
-const g=/^#g-([a-z0-9]{8,40})$/.exec(location.hash);if(g&&FB){S.group=g[1];save()}else if(online())keepCode();flush().catch(()=>{})}catch{app.innerHTML='<h1>Les smart belettes</h1><p>Les questions n’ont pas pu se charger. Vérifie ta connexion, puis recharge la page.</p>';return}
+if(FB){const inv=location.hash.startsWith('#g-');for(const [g,nom] of parse(location.hash)){if(S.left[g]){if(inv)msg='Tu avais quitté ce groupe. Pour y revenir, colle son lien dans Classement, puis « Gérer mes groupes ».'}else{const f=enter(g,nom);if(inv){S.group=g;if(f)msg=nom?`Bienvenue dans le groupe « ${nom} » !`:'Bienvenue dans le groupe !'}}}save();if(online()||location.hash)keepCode()}flush().catch(()=>{})}catch{app.innerHTML='<h1>Les smart belettes</h1><p>Les questions n’ont pas pu se charger. Vérifie ta connexion, puis recharge la page.</p>';return}
 if(h?.view){({cur=null,theme='',tally=[0,0],per='jour'}=h);if(cur&&!Q[cur.id])deal();view=h.view;n=h.n;shown=h.shown}draw();for(const i of['nom','colle']){const e=document.getElementById(i);if(e&&h?.f?.[i])e.value=h.f[i]}};
 const hot=window.claude?.hot;
 hot?.snapshot?.(()=>({S,view,n,shown,cur,theme,tally,per,f:{nom:document.getElementById('nom')?.value,colle:document.getElementById('colle')?.value}}));
