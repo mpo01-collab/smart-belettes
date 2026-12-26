@@ -5364,6 +5364,1446 @@
     "url": "https://fr.wikipedia.org/wiki/Jacques_Delors"
    },
    "id": "q294"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "facile",
+   "question": "Avec quel lait fabrique-t-on le roquefort ?",
+   "choix": [
+    "Le lait de vache",
+    "Le lait de chèvre",
+    "Le lait de brebis",
+    "Le lait de bufflonne"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le lait de brebis donne au roquefort son goût puissant. Le fromage est ensuite affiné dans des caves naturelles, au village de Roquefort-sur-Soulzon.",
+   "source": {
+    "titre": "Wikipédia, Roquefort (fromage)",
+    "url": "https://fr.wikipedia.org/wiki/Roquefort_(fromage)"
+   },
+   "id": "q295"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "moyen",
+   "question": "Dans quel département se trouve le village de Roquefort, berceau du fromage ?",
+   "choix": [
+    "L'Aveyron",
+    "Le Cantal",
+    "Le Jura",
+    "La Savoie"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'Aveyron abrite les caves du Combalou, où mûrit le roquefort. Des courants d'air naturels y maintiennent la fraîcheur et l'humidité dont la moisissure a besoin.",
+   "source": {
+    "titre": "Wikipédia, Roquefort (fromage)",
+    "url": "https://fr.wikipedia.org/wiki/Roquefort_(fromage)"
+   },
+   "id": "q296"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "facile",
+   "question": "Quel ingrédient est à la base du cassoulet ?",
+   "choix": [
+    "Les lentilles",
+    "Les haricots blancs",
+    "Les pois chiches",
+    "Les pommes de terre"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les haricots blancs mijotent longuement avec de la viande dans une « cassole », le plat en terre qui a donné son nom au cassoulet. Castelnaudary, Carcassonne et Toulouse défendent chacune leur recette.",
+   "source": {
+    "titre": "Wikipédia, Cassoulet",
+    "url": "https://fr.wikipedia.org/wiki/Cassoulet"
+   },
+   "id": "q297"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "facile",
+   "question": "De quelle ville la bouillabaisse est-elle la spécialité ?",
+   "choix": [
+    "Nice",
+    "La Rochelle",
+    "Bordeaux",
+    "Marseille"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Marseille a fait de ce plat de pêcheurs son emblème. La bouillabaisse réunit une soupe et plusieurs poissons, servis avec des croûtons et de la rouille.",
+   "source": {
+    "titre": "Wikipédia, Bouillabaisse",
+    "url": "https://fr.wikipedia.org/wiki/Bouillabaisse"
+   },
+   "id": "q298"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "moyen",
+   "question": "Dans quelle région les sœurs Tatin tenaient-elles l'hôtel où est née leur célèbre tarte ?",
+   "choix": [
+    "La Sologne",
+    "La Normandie",
+    "L'Alsace",
+    "Le Périgord"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La Sologne abrite Lamotte-Beuvron, où les sœurs Tatin tenaient leur hôtel à la fin du XIXe siècle. Leur tarte aux pommes caramélisées cuit à l'envers, la pâte sur le dessus.",
+   "source": {
+    "titre": "Wikipédia, Tarte Tatin",
+    "url": "https://fr.wikipedia.org/wiki/Tarte_Tatin"
+   },
+   "id": "q299"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "moyen",
+   "question": "De quelle ville vient l'ancêtre du croissant ?",
+   "choix": [
+    "Paris",
+    "Istanbul",
+    "Budapest",
+    "Vienne"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Vienne connaissait déjà le « kipferl », un petit pain en forme de lune. Cette origine autrichienne explique le mot « viennoiserie ».",
+   "source": {
+    "titre": "Wikipédia, Croissant (viennoiserie)",
+    "url": "https://fr.wikipedia.org/wiki/Croissant_(viennoiserie)"
+   },
+   "id": "q300"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "moyen",
+   "question": "Quel cépage blanc entre dans la composition de nombreux champagnes ?",
+   "choix": [
+    "Le sauvignon",
+    "Le riesling",
+    "Le chardonnay",
+    "Le viognier"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le chardonnay est l'un des trois grands cépages de Champagne, avec le pinot noir et le meunier, tous deux à peau noire. Seul, il donne un « blanc de blancs ».",
+   "source": {
+    "titre": "Wikipédia, Champagne (AOC)",
+    "url": "https://fr.wikipedia.org/wiki/Champagne_(AOC)"
+   },
+   "id": "q301"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "difficile",
+   "question": "À combien de bouteilles ordinaires correspond un nabuchodonosor de champagne ?",
+   "choix": [
+    "8",
+    "20",
+    "12",
+    "16"
+   ],
+   "bonne_reponse": 1,
+   "explication": "20 bouteilles tiennent dans un nabuchodonosor, soit 15 litres. Beaucoup de grands formats portent des noms de rois de l'Antiquité, comme le jéroboam ou le balthazar.",
+   "source": {
+    "titre": "Wikipédia, Bouteille de vin",
+    "url": "https://fr.wikipedia.org/wiki/Bouteille_de_vin"
+   },
+   "id": "q302"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "moyen",
+   "question": "Quel jour le beaujolais nouveau est-il mis en vente ?",
+   "choix": [
+    "Le premier dimanche d'octobre",
+    "Le 11 novembre",
+    "Le troisième jeudi de novembre",
+    "Le premier vendredi de décembre"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le troisième jeudi de novembre marque l'arrivée du beaujolais nouveau. Ce vin primeur se boit quelques semaines seulement après les vendanges.",
+   "source": {
+    "titre": "Wikipédia, Beaujolais nouveau",
+    "url": "https://fr.wikipedia.org/wiki/Beaujolais_nouveau"
+   },
+   "id": "q303"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "difficile",
+   "question": "Quel cépage donne le beaujolais nouveau ?",
+   "choix": [
+    "Le merlot",
+    "La syrah",
+    "Le grenache",
+    "Le gamay"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le gamay est le cépage rouge du Beaujolais. Il donne des vins légers et fruités, faciles à boire jeunes.",
+   "source": {
+    "titre": "Wikipédia, Beaujolais nouveau",
+    "url": "https://fr.wikipedia.org/wiki/Beaujolais_nouveau"
+   },
+   "id": "q304"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "moyen",
+   "question": "D'après la tradition, en l'honneur de qui la pizza margherita est-elle nommée ?",
+   "choix": [
+    "Une reine d'Italie",
+    "Une sainte de Naples",
+    "Une actrice de cinéma",
+    "La fille du pizzaïolo"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Une reine d'Italie, Marguerite de Savoie, aurait goûté cette pizza à Naples en 1889. La tomate, la mozzarella et le basilic rappellent les couleurs du drapeau italien.",
+   "source": {
+    "titre": "Wikipédia, Pizza Margherita",
+    "url": "https://fr.wikipedia.org/wiki/Pizza_Margherita"
+   },
+   "id": "q305"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "facile",
+   "question": "Quel est l'ingrédient principal du houmous ?",
+   "choix": [
+    "La fève",
+    "Le pois chiche",
+    "L'aubergine",
+    "La lentille"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le pois chiche est réduit en purée avec du tahini, une crème de sésame. Le houmous est très populaire dans tout le Proche-Orient.",
+   "source": {
+    "titre": "Wikipédia, Houmous",
+    "url": "https://fr.wikipedia.org/wiki/Houmous"
+   },
+   "id": "q306"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "moyen",
+   "question": "De quelle fleur vient le safran ?",
+   "choix": [
+    "Une tulipe",
+    "Un crocus",
+    "Une rose",
+    "Un tournesol"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un crocus mauve fournit le safran, tiré de ses stigmates rouges. Il faut environ 150 fleurs pour un seul gramme, ce qui explique son prix.",
+   "source": {
+    "titre": "Wikipédia, Safran (épice)",
+    "url": "https://fr.wikipedia.org/wiki/Safran_(%C3%A9pice)"
+   },
+   "id": "q307"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "moyen",
+   "question": "Quelle herbe parfume la sauce béarnaise ?",
+   "choix": [
+    "L'estragon",
+    "Le basilic",
+    "La menthe",
+    "Le romarin"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'estragon donne son parfum à la béarnaise, faite de beurre et de jaunes d'œufs. Malgré son nom, elle est née en région parisienne au XIXe siècle.",
+   "source": {
+    "titre": "Wikipédia, Sauce béarnaise",
+    "url": "https://fr.wikipedia.org/wiki/Sauce_b%C3%A9arnaise"
+   },
+   "id": "q308"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "moyen",
+   "question": "À qui était destiné le premier Guide Michelin, en 1900 ?",
+   "choix": [
+    "Aux restaurateurs",
+    "Aux critiques gastronomiques",
+    "Aux automobilistes",
+    "Aux touristes étrangers"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Aux automobilistes, le fabricant de pneus offrait alors des adresses de garages et des conseils pratiques. Les premières étoiles des restaurants sont arrivées en 1926.",
+   "source": {
+    "titre": "Wikipédia, Guide Michelin",
+    "url": "https://fr.wikipedia.org/wiki/Guide_Michelin"
+   },
+   "id": "q309"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "facile",
+   "question": "De quelle région d'Espagne la paella est-elle originaire ?",
+   "choix": [
+    "La Catalogne",
+    "L'Andalousie",
+    "La Galice",
+    "La région de Valence"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La région de Valence, entourée de rizières, est le berceau de la paella. Le mot désigne au départ la grande poêle dans laquelle cuit le riz.",
+   "source": {
+    "titre": "Wikipédia, Paella",
+    "url": "https://fr.wikipedia.org/wiki/Paella"
+   },
+   "id": "q310"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "difficile",
+   "question": "Quel fromage tire son nom d'un mot savoyard qui signifie « traire une deuxième fois » ?",
+   "choix": [
+    "Le beaufort",
+    "La tomme",
+    "L'abondance",
+    "Le reblochon"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le reblochon vient de « reblocher ». Les fermiers cachaient au propriétaire une partie du lait en ne trayant pas complètement, puis finissaient la traite après son départ.",
+   "source": {
+    "titre": "Wikipédia, Reblochon",
+    "url": "https://fr.wikipedia.org/wiki/Reblochon"
+   },
+   "id": "q311"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "moyen",
+   "question": "Quel savoir-faire français est inscrit au patrimoine immatériel de l'Unesco en 2022 ?",
+   "choix": [
+    "Le foie gras",
+    "La baguette de pain",
+    "Le macaron",
+    "Le camembert"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La baguette de pain est reconnue pour son savoir-faire artisanal et pour la culture qui l'entoure. Il ne faut que quatre ingrédients : farine, eau, sel et levure ou levain.",
+   "source": {
+    "titre": "Wikipédia, Baguette (pain)",
+    "url": "https://fr.wikipedia.org/wiki/Baguette_(pain)"
+   },
+   "id": "q312"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "facile",
+   "question": "De quel pays vient le kimchi, un plat de légumes fermentés ?",
+   "choix": [
+    "La Corée",
+    "Le Japon",
+    "La Thaïlande",
+    "Le Viêt Nam"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La Corée sert le kimchi à presque tous les repas. Le plus connu se prépare avec du chou chinois et du piment.",
+   "source": {
+    "titre": "Wikipédia, Kimchi",
+    "url": "https://fr.wikipedia.org/wiki/Kimchi"
+   },
+   "id": "q313"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "difficile",
+   "question": "De quelle plante vient la gousse de vanille ?",
+   "choix": [
+    "Un palmier",
+    "Un cacaoyer",
+    "Une orchidée",
+    "Une fougère"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Une orchidée grimpante originaire du Mexique produit la vanille. En 1841, Edmond Albius, jeune esclave de La Réunion, trouve comment polliniser la fleur à la main.",
+   "source": {
+    "titre": "Wikipédia, Vanille",
+    "url": "https://fr.wikipedia.org/wiki/Vanille"
+   },
+   "id": "q314"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "facile",
+   "question": "Comment appelle-t-on un mot qui se lit dans les deux sens, comme « kayak » ?",
+   "choix": [
+    "Une anagramme",
+    "Un palindrome",
+    "Un synonyme",
+    "Un acronyme"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un palindrome se lit aussi bien de gauche à droite que de droite à gauche. « Radar », « ressasser » et « Ésope reste ici et se repose » en sont d'autres.",
+   "source": {
+    "titre": "Wikipédia, Palindrome",
+    "url": "https://fr.wikipedia.org/wiki/Palindrome"
+   },
+   "id": "q315"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "moyen",
+   "question": "Quelle figure de style unit deux mots contradictoires, comme « obscure clarté » ?",
+   "choix": [
+    "L'oxymore",
+    "La métaphore",
+    "L'euphémisme",
+    "La litote"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'oxymore rapproche deux mots de sens opposés pour créer une image forte. « Cette obscure clarté qui tombe des étoiles » vient du « Cid » de Corneille.",
+   "source": {
+    "titre": "Wikipédia, Oxymore",
+    "url": "https://fr.wikipedia.org/wiki/Oxymore"
+   },
+   "id": "q316"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "facile",
+   "question": "Comment appelle-t-on une répétition inutile, comme « monter en haut » ?",
+   "choix": [
+    "Un paradoxe",
+    "Un proverbe",
+    "Une périphrase",
+    "Un pléonasme"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un pléonasme répète une idée déjà contenue dans un autre mot. Il peut être une maladresse, ou un effet voulu, comme dans « je l'ai vu de mes propres yeux ».",
+   "source": {
+    "titre": "Wikipédia, Pléonasme",
+    "url": "https://fr.wikipedia.org/wiki/Pl%C3%A9onasme"
+   },
+   "id": "q317"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "moyen",
+   "question": "Qui a fondé l'Académie française ?",
+   "choix": [
+    "Victor Hugo",
+    "Napoléon Ier",
+    "Le cardinal de Richelieu",
+    "François Ier"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le cardinal de Richelieu crée l'Académie en 1635, sous Louis XIII. Sa mission est de veiller sur la langue française et d'en rédiger le dictionnaire.",
+   "source": {
+    "titre": "Wikipédia, Académie française",
+    "url": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_fran%C3%A7aise"
+   },
+   "id": "q318"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "moyen",
+   "question": "Combien de fauteuils compte l'Académie française ?",
+   "choix": [
+    "40",
+    "12",
+    "24",
+    "100"
+   ],
+   "bonne_reponse": 0,
+   "explication": "40 fauteuils accueillent les académiciens, surnommés les « Immortels ». Le surnom vient de la devise « À l'immortalité », gravée sur le sceau donné par Richelieu.",
+   "source": {
+    "titre": "Wikipédia, Académie française",
+    "url": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_fran%C3%A7aise"
+   },
+   "id": "q319"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "facile",
+   "question": "À quel métier appartenait Eugène Poubelle, qui a donné son nom à la poubelle ?",
+   "choix": [
+    "Chiffonnier",
+    "Médecin",
+    "Préfet",
+    "Architecte"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Préfet de la Seine, Eugène Poubelle nommé en 1883, impose aux propriétaires parisiens de fournir des récipients pour les déchets. Il prévoyait déjà un tri.",
+   "source": {
+    "titre": "Wikipédia, Eugène Poubelle",
+    "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Poubelle"
+   },
+   "id": "q320"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "difficile",
+   "question": "Quel ministre de Louis XV a donné son nom au dessin d'un simple contour ?",
+   "choix": [
+    "Jacques Necker",
+    "Jean-Baptiste Colbert",
+    "Anne Robert Turgot",
+    "Étienne de Silhouette"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Étienne de Silhouette est contrôleur général des finances en 1759, pendant quelques mois seulement. Devenu impopulaire, il voit son nom moqué, puis associé aux portraits réduits à une ombre.",
+   "source": {
+    "titre": "Wikipédia, Étienne de Silhouette",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89tienne_de_Silhouette"
+   },
+   "id": "q321"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "facile",
+   "question": "En verlan, quel mot a donné « meuf » ?",
+   "choix": [
+    "Fumer",
+    "Femme",
+    "Môme",
+    "Fameux"
+   ],
+   "bonne_reponse": 1,
+   "explication": "« Femme » a donné « meuf » en inversant les sons du mot. Le mot « verlan » est lui-même construit ainsi : c'est « l'envers » à l'envers.",
+   "source": {
+    "titre": "Wikipédia, Verlan",
+    "url": "https://fr.wikipedia.org/wiki/Verlan"
+   },
+   "id": "q322"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "moyen",
+   "question": "Quel mot est une anagramme de « chien » ?",
+   "choix": [
+    "Chêne",
+    "Niche",
+    "Chenil",
+    "Échine"
+   ],
+   "bonne_reponse": 1,
+   "explication": "« Niche » utilise exactement les mêmes lettres que « chien », dans un autre ordre. L'écrivain Boris Vian signait ainsi « Bison Ravi », anagramme de son nom.",
+   "source": {
+    "titre": "Wikipédia, Anagramme",
+    "url": "https://fr.wikipedia.org/wiki/Anagramme"
+   },
+   "id": "q323"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "moyen",
+   "question": "Quelle lettre disparue l'accent circonflexe rappelle-t-il souvent, comme dans « hôpital » ?",
+   "choix": [
+    "Le H",
+    "Le T",
+    "Le S",
+    "Le E"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le S se prononçait autrefois dans ces mots. On le retrouve dans la même famille : hôpital et hospitalier, forêt et forestier, fenêtre et défenestrer.",
+   "source": {
+    "titre": "Wikipédia, Accent circonflexe en français",
+    "url": "https://fr.wikipedia.org/wiki/Accent_circonflexe_en_fran%C3%A7ais"
+   },
+   "id": "q324"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "moyen",
+   "question": "Comment appelle-t-on un mot comme « franglais », qui fusionne deux mots ?",
+   "choix": [
+    "Un mot-valise",
+    "Un mot composé",
+    "Un sigle",
+    "Un homonyme"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un mot-valise réunit le début d'un mot et la fin d'un autre. « Franglais » mêle ainsi « français » et « anglais ».",
+   "source": {
+    "titre": "Wikipédia, Mot-valise",
+    "url": "https://fr.wikipedia.org/wiki/Mot-valise"
+   },
+   "id": "q325"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "moyen",
+   "question": "Quel écrivain a imaginé les moutons de Panurge ?",
+   "choix": [
+    "Jean de La Fontaine",
+    "Molière",
+    "Charles Perrault",
+    "François Rabelais"
+   ],
+   "bonne_reponse": 3,
+   "explication": "François Rabelais raconte la scène dans le « Quart Livre ». Panurge jette un mouton à la mer et tout le troupeau le suit, d'où l'expression pour ceux qui imitent sans réfléchir.",
+   "source": {
+    "titre": "Wikipédia, Panurge",
+    "url": "https://fr.wikipedia.org/wiki/Panurge"
+   },
+   "id": "q326"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "difficile",
+   "question": "Le mot « boycott » vient du nom d'un homme. Quel était son métier ?",
+   "choix": [
+    "Pêcheur",
+    "Banquier",
+    "Syndicaliste",
+    "Régisseur de terres"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Régisseur de terres en Irlande, Charles Boycott traitait durement ses fermiers. Vers 1880, ils refusent tout contact et tout travail avec lui, et son nom devient un mot courant.",
+   "source": {
+    "titre": "Wikipédia, Charles Cunningham Boycott",
+    "url": "https://fr.wikipedia.org/wiki/Charles_Cunningham_Boycott"
+   },
+   "id": "q327"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "facile",
+   "question": "Que désigne une « madeleine de Proust » ?",
+   "choix": [
+    "Un souvenir ravivé par une sensation",
+    "Un gâteau très cher",
+    "Un roman interminable",
+    "Un regret amoureux"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un souvenir ravivé par une sensation : dans « Du côté de chez Swann », une madeleine trempée dans du thé ramène le narrateur à son enfance.",
+   "source": {
+    "titre": "Wikipédia, Madeleine de Proust",
+    "url": "https://fr.wikipedia.org/wiki/Madeleine_de_Proust"
+   },
+   "id": "q328"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "moyen",
+   "question": "Que signifie avoir « une épée de Damoclès » au-dessus de la tête ?",
+   "choix": [
+    "Être très puissant",
+    "Avoir une idée brillante",
+    "Vivre sous une menace constante",
+    "Devoir faire un choix"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Vivre sous une menace constante, comme Damoclès, un courtisan de l'Antiquité. Son roi le fit asseoir sous une épée retenue par un simple crin de cheval, pour lui montrer les dangers du pouvoir.",
+   "source": {
+    "titre": "Wikipédia, Épée de Damoclès",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89p%C3%A9e_de_Damocl%C3%A8s"
+   },
+   "id": "q329"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "difficile",
+   "question": "Comment s'appelle le signe « & » ?",
+   "choix": [
+    "L'arobase",
+    "L'esperluette",
+    "Le tréma",
+    "L'astérisque"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'esperluette remplace le mot « et ». Elle vient d'une ligature, un dessin qui réunit les lettres E et T du latin « et ».",
+   "source": {
+    "titre": "Wikipédia, Esperluette",
+    "url": "https://fr.wikipedia.org/wiki/Esperluette"
+   },
+   "id": "q330"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "moyen",
+   "question": "À quelle divinité romaine le mot « vendredi » doit-il son nom ?",
+   "choix": [
+    "Vénus",
+    "Mars",
+    "Mercure",
+    "Jupiter"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Vénus, déesse de l'amour, a donné « vendredi », du latin « Veneris dies ». De même, mardi vient de Mars, mercredi de Mercure et jeudi de Jupiter.",
+   "source": {
+    "titre": "Wikipédia, Vendredi",
+    "url": "https://fr.wikipedia.org/wiki/Vendredi"
+   },
+   "id": "q331"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "facile",
+   "question": "Que signifie « poser un lapin » à quelqu'un ?",
+   "choix": [
+    "Lui faire un cadeau",
+    "Lui mentir sur son âge",
+    "Ne pas venir à un rendez-vous",
+    "L'inviter à dîner"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Ne pas venir à un rendez-vous, sans prévenir. Au XIXe siècle, l'expression avait un autre sens : ne pas payer les faveurs d'une femme.",
+   "source": {
+    "titre": "L'Internaute, Poser un lapin",
+    "url": "https://www.linternaute.fr/expression/langue-francaise/542/poser-un-lapin/"
+   },
+   "id": "q332"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "moyen",
+   "question": "Quel jour célèbre-t-on la Journée internationale de la francophonie ?",
+   "choix": [
+    "Le 14 juillet",
+    "Le 1er mai",
+    "Le 21 juin",
+    "Le 20 mars"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le 20 mars rappelle la création, en 1970 à Niamey, au Niger, de la première organisation des pays francophones.",
+   "source": {
+    "titre": "Wikipédia, Journée internationale de la francophonie",
+    "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_internationale_de_la_francophonie"
+   },
+   "id": "q333"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "moyen",
+   "question": "Quel aliment porte le nom d'un comte anglais ?",
+   "choix": [
+    "Le pudding",
+    "Le sandwich",
+    "Le cheddar",
+    "Le bacon"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le sandwich doit son nom à John Montagu, comte de Sandwich, au XVIIIe siècle. On raconte qu'il mangeait ainsi sans quitter sa table de jeu, mais c'était peut-être plutôt son bureau.",
+   "source": {
+    "titre": "Wikipédia, Sandwich",
+    "url": "https://fr.wikipedia.org/wiki/Sandwich"
+   },
+   "id": "q334"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "En quelle année a lieu le premier Tour de France cycliste ?",
+   "choix": [
+    "1889",
+    "1919",
+    "1903",
+    "1936"
+   ],
+   "bonne_reponse": 2,
+   "explication": "1903 voit partir une soixantaine de coureurs pour six étapes, à l'initiative du journal « L'Auto ». Maurice Garin remporte cette première édition.",
+   "source": {
+    "titre": "Wikipédia, Tour de France 1903",
+    "url": "https://fr.wikipedia.org/wiki/Tour_de_France_1903"
+   },
+   "id": "q335"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "facile",
+   "question": "Que récompense le maillot blanc à pois rouges du Tour de France ?",
+   "choix": [
+    "Le meilleur sprinteur",
+    "Le meilleur grimpeur",
+    "Le plus jeune coureur",
+    "La meilleure équipe"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le meilleur grimpeur porte ce maillot, apparu en 1975. Le vert distingue le classement par points, et le blanc le meilleur jeune.",
+   "source": {
+    "titre": "Wikipédia, Maillot à pois",
+    "url": "https://fr.wikipedia.org/wiki/Maillot_%C3%A0_pois"
+   },
+   "id": "q336"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "facile",
+   "question": "Combien d'anneaux figurent sur le drapeau olympique ?",
+   "choix": [
+    "5",
+    "4",
+    "6",
+    "7"
+   ],
+   "bonne_reponse": 0,
+   "explication": "5 anneaux entrelacés représentent les cinq parties du monde réunies par l'olympisme. Pierre de Coubertin les a dessinés en 1913.",
+   "source": {
+    "titre": "Wikipédia, Anneaux olympiques",
+    "url": "https://fr.wikipedia.org/wiki/Anneaux_olympiques"
+   },
+   "id": "q337"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "facile",
+   "question": "Quel Français est à l'origine des Jeux olympiques modernes ?",
+   "choix": [
+    "Jules Rimet",
+    "Henri Desgrange",
+    "Gustave Eiffel",
+    "Pierre de Coubertin"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Pierre de Coubertin lance l'idée à Paris, et les premiers Jeux modernes ont lieu à Athènes en 1896. Il a ensuite présidé le Comité international olympique jusqu'en 1925.",
+   "source": {
+    "titre": "Wikipédia, Pierre de Coubertin",
+    "url": "https://fr.wikipedia.org/wiki/Pierre_de_Coubertin"
+   },
+   "id": "q338"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "Quelle est la distance officielle d'un marathon ?",
+   "choix": [
+    "42,195 km",
+    "40 km",
+    "45,5 km",
+    "38,250 km"
+   ],
+   "bonne_reponse": 0,
+   "explication": "42,195 km est la distance parcourue aux Jeux de Londres en 1908, puis devenue la règle. La course rappelle la légende du messager grec parti de Marathon vers Athènes.",
+   "source": {
+    "titre": "Wikipédia, Marathon (sport)",
+    "url": "https://fr.wikipedia.org/wiki/Marathon_(sport)"
+   },
+   "id": "q339"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "En combien de temps Usain Bolt a-t-il couru le 100 mètres à Berlin en 2009 ?",
+   "choix": [
+    "9,98 secondes",
+    "9,79 secondes",
+    "9,58 secondes",
+    "10,02 secondes"
+   ],
+   "bonne_reponse": 2,
+   "explication": "9,58 secondes ont suffi au Jamaïcain pour battre le record du monde. Il a aussi couru le 200 mètres en 19,19 secondes aux mêmes championnats.",
+   "source": {
+    "titre": "Wikipédia, Usain Bolt",
+    "url": "https://fr.wikipedia.org/wiki/Usain_Bolt"
+   },
+   "id": "q340"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "facile",
+   "question": "Dans quel sport Teddy Riner s'est-il illustré ?",
+   "choix": [
+    "La boxe",
+    "Le judo",
+    "La lutte",
+    "L'escrime"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le judo a fait de Teddy Riner une légende, dans la catégorie des plus de 100 kg. À Paris en 2024, il a aussi porté la flamme jusqu'à la vasque, avec Marie-José Pérec.",
+   "source": {
+    "titre": "Wikipédia, Teddy Riner",
+    "url": "https://fr.wikipedia.org/wiki/Teddy_Riner"
+   },
+   "id": "q341"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "Qui était Roland Garros, dont le nom désigne un tournoi de tennis ?",
+   "choix": [
+    "Un joueur de tennis",
+    "Un architecte",
+    "Un ministre des Sports",
+    "Un aviateur"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un aviateur, premier à traverser la Méditerranée sans escale, en 1913. Il est mort au combat en 1918, et le stade parisien construit en 1928 porte son nom.",
+   "source": {
+    "titre": "Wikipédia, Roland Garros",
+    "url": "https://fr.wikipedia.org/wiki/Roland_Garros"
+   },
+   "id": "q342"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "Combien de points vaut un essai au rugby à XV, avant la transformation ?",
+   "choix": [
+    "3",
+    "5",
+    "4",
+    "7"
+   ],
+   "bonne_reponse": 1,
+   "explication": "5 points récompensent un essai. La transformation en ajoute 2, tandis qu'une pénalité ou un drop en rapporte 3.",
+   "source": {
+    "titre": "Wikipédia, Rugby à XV",
+    "url": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV"
+   },
+   "id": "q343"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "Quel pays organise et remporte la première Coupe du monde de football, en 1930 ?",
+   "choix": [
+    "L'Uruguay",
+    "Le Brésil",
+    "L'Italie",
+    "L'Argentine"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'Uruguay bat l'Argentine 4 à 2 en finale, à Montevideo. Treize équipes seulement participent à cette première édition.",
+   "source": {
+    "titre": "Wikipédia, Coupe du monde de football 1930",
+    "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1930"
+   },
+   "id": "q344"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "Quelle gymnaste obtient la première note de 10 sur 10 aux Jeux olympiques, en 1976 ?",
+   "choix": [
+    "Olga Korbut",
+    "Simone Biles",
+    "Nadia Comaneci",
+    "Larissa Latynina"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Nadia Comaneci n'a que 14 ans à Montréal. Le tableau d'affichage, qui n'était pas prévu pour un 10, indique 1,00.",
+   "source": {
+    "titre": "Wikipédia, Nadia Comăneci",
+    "url": "https://fr.wikipedia.org/wiki/Nadia_Com%C4%83neci"
+   },
+   "id": "q345"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "Quelle athlète française remporte le 200 et le 400 mètres aux Jeux d'Atlanta en 1996 ?",
+   "choix": [
+    "Christine Arron",
+    "Muriel Hurtis",
+    "Colette Besson",
+    "Marie-José Pérec"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Marie-José Pérec réussit ce doublé rare. Elle avait déjà gagné le 400 mètres à Barcelone en 1992, ce qui lui fait trois titres olympiques.",
+   "source": {
+    "titre": "Wikipédia, Marie-José Pérec",
+    "url": "https://fr.wikipedia.org/wiki/Marie-Jos%C3%A9_P%C3%A9rec"
+   },
+   "id": "q346"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "Combien de fois Rafael Nadal a-t-il gagné Roland-Garros ?",
+   "choix": [
+    "9",
+    "11",
+    "14",
+    "7"
+   ],
+   "bonne_reponse": 2,
+   "explication": "14 titres à Roland-Garros, entre 2005 et 2022, valent à l'Espagnol le surnom de « roi de la terre battue ». Une statue le représente dans le stade.",
+   "source": {
+    "titre": "Wikipédia, Rafael Nadal",
+    "url": "https://fr.wikipedia.org/wiki/Rafael_Nadal"
+   },
+   "id": "q347"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "facile",
+   "question": "Sur quelle surface joue-t-on le tournoi de Wimbledon ?",
+   "choix": [
+    "Le gazon",
+    "La terre battue",
+    "Le ciment",
+    "La moquette"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le gazon est la surface de Wimbledon depuis la création du tournoi en 1877. C'est le plus ancien tournoi de tennis au monde.",
+   "source": {
+    "titre": "Wikipédia, Tournoi de Wimbledon",
+    "url": "https://fr.wikipedia.org/wiki/Tournoi_de_Wimbledon"
+   },
+   "id": "q348"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "Quel Français remporte en 1985 son cinquième Tour de France ?",
+   "choix": [
+    "Laurent Fignon",
+    "Bernard Thévenet",
+    "Raymond Poulidor",
+    "Bernard Hinault"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Bernard Hinault rejoint alors Jacques Anquetil et Eddy Merckx, eux aussi cinq fois vainqueurs. Le Breton était surnommé « le Blaireau ».",
+   "source": {
+    "titre": "Wikipédia, Bernard Hinault",
+    "url": "https://fr.wikipedia.org/wiki/Bernard_Hinault"
+   },
+   "id": "q349"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "difficile",
+   "question": "Dans quoi lançait-on le ballon lors du premier match de basket, en 1891 ?",
+   "choix": [
+    "Des cerceaux",
+    "Des paniers de pêches",
+    "Des filets de pêche",
+    "Des seaux"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Des paniers de pêches, accrochés en hauteur par James Naismith, professeur de sport dans le Massachusetts. Il cherchait un jeu d'intérieur pour occuper ses élèves en hiver.",
+   "source": {
+    "titre": "Wikipédia, Basket-ball",
+    "url": "https://fr.wikipedia.org/wiki/Basket-ball"
+   },
+   "id": "q350"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "Quel athlète noir américain gagne quatre médailles d'or aux Jeux de Berlin en 1936 ?",
+   "choix": [
+    "Jesse Owens",
+    "Carl Lewis",
+    "Tommie Smith",
+    "Cassius Clay"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Jesse Owens gagne le 100 mètres, le 200 mètres, le saut en longueur et le relais. Ses victoires contredisent la propagande raciste du régime nazi.",
+   "source": {
+    "titre": "Wikipédia, Jesse Owens",
+    "url": "https://fr.wikipedia.org/wiki/Jesse_Owens"
+   },
+   "id": "q351"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "facile",
+   "question": "Quelles disciplines le biathlon combine-t-il ?",
+   "choix": [
+    "Le ski alpin et le saut",
+    "La natation et la course",
+    "Le ski de fond et le tir",
+    "Le patinage et le tir"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le ski de fond et le tir à la carabine composent le biathlon. Une cible manquée coûte un tour de pénalité ou une minute, selon l'épreuve.",
+   "source": {
+    "titre": "Wikipédia, Biathlon",
+    "url": "https://fr.wikipedia.org/wiki/Biathlon"
+   },
+   "id": "q352"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "De quel port part le Vendée Globe ?",
+   "choix": [
+    "Saint-Malo",
+    "Brest",
+    "La Rochelle",
+    "Les Sables-d'Olonne"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les Sables-d'Olonne voient partir et arriver ce tour du monde à la voile. Il se court en solitaire, sans escale et sans assistance, tous les quatre ans.",
+   "source": {
+    "titre": "Wikipédia, Vendée Globe",
+    "url": "https://fr.wikipedia.org/wiki/Vend%C3%A9e_Globe"
+   },
+   "id": "q353"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "facile",
+   "question": "Combien d'épreuves compte le décathlon ?",
+   "choix": [
+    "7",
+    "10",
+    "5",
+    "12"
+   ],
+   "bonne_reponse": 1,
+   "explication": "10 épreuves se succèdent en deux jours : des courses, des sauts et des lancers. Chez les femmes, l'heptathlon en compte sept.",
+   "source": {
+    "titre": "Wikipédia, Décathlon",
+    "url": "https://fr.wikipedia.org/wiki/D%C3%A9cathlon"
+   },
+   "id": "q354"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "facile",
+   "question": "À quelle famille d'animaux appartient la belette ?",
+   "choix": [
+    "Les rongeurs",
+    "Les félins",
+    "Les canidés",
+    "Les mustélidés"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les mustélidés regroupent la belette, l'hermine, le furet, le blaireau et la loutre. La belette chasse surtout de petits rongeurs, qu'elle poursuit jusque dans leurs galeries.",
+   "source": {
+    "titre": "Wikipédia, Belette d'Europe",
+    "url": "https://fr.wikipedia.org/wiki/Belette_d%27Europe"
+   },
+   "id": "q355"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "moyen",
+   "question": "Quel record la belette détient-elle ?",
+   "choix": [
+    "Le mammifère le plus rapide",
+    "Le plus gros dormeur",
+    "Le plus petit carnivore d'Europe",
+    "Le meilleur grimpeur"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le plus petit carnivore d'Europe est la belette, qui pèse une centaine de grammes ou moins. Cela ne l'empêche pas d'attaquer des proies plus grosses qu'elle.",
+   "source": {
+    "titre": "Wikipédia, Belette d'Europe",
+    "url": "https://fr.wikipedia.org/wiki/Belette_d%27Europe"
+   },
+   "id": "q356"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "facile",
+   "question": "Quel est l'animal terrestre le plus rapide ?",
+   "choix": [
+    "Le lion",
+    "Le guépard",
+    "L'antilope",
+    "Le lévrier"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le guépard dépasse les 100 km/h, mais seulement sur quelques centaines de mètres. Ses griffes, peu rétractiles, lui servent de crampons.",
+   "source": {
+    "titre": "Wikipédia, Guépard",
+    "url": "https://fr.wikipedia.org/wiki/Gu%C3%A9pard"
+   },
+   "id": "q357"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "facile",
+   "question": "Quel cousin de la belette devient blanc en hiver ?",
+   "choix": [
+    "L'hermine",
+    "Le blaireau",
+    "La loutre",
+    "Le putois"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'hermine perd son pelage brun à l'approche de l'hiver, mais garde le bout de la queue noir. Sa fourrure a longtemps été un symbole de royauté.",
+   "source": {
+    "titre": "Wikipédia, Hermine",
+    "url": "https://fr.wikipedia.org/wiki/Hermine"
+   },
+   "id": "q358"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "moyen",
+   "question": "De quoi se nourrit surtout la baleine bleue ?",
+   "choix": [
+    "De phoques",
+    "De thons",
+    "De krill",
+    "D'algues"
+   ],
+   "bonne_reponse": 2,
+   "explication": "De krill, de minuscules crustacés, dont elle peut avaler plus de trois tonnes par jour. La baleine bleue filtre l'eau avec ses fanons, car elle n'a pas de dents.",
+   "source": {
+    "titre": "Wikipédia, Baleine bleue",
+    "url": "https://fr.wikipedia.org/wiki/Baleine_bleue"
+   },
+   "id": "q359"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "moyen",
+   "question": "Que sait faire l'ornithorynque, chose très rare chez un mammifère ?",
+   "choix": [
+    "Hiberner sous l'eau",
+    "Pondre des œufs",
+    "Changer de sexe",
+    "Voler sur de courtes distances"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Pondre des œufs, puis allaiter ses petits : l'ornithorynque est l'un des rares mammifères dans ce cas. Il vit dans l'est de l'Australie et le mâle possède un aiguillon venimeux.",
+   "source": {
+    "titre": "Wikipédia, Ornithorynque",
+    "url": "https://fr.wikipedia.org/wiki/Ornithorynque"
+   },
+   "id": "q360"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "moyen",
+   "question": "Chez l'hippocampe, qui porte les petits ?",
+   "choix": [
+    "La femelle",
+    "Les deux à tour de rôle",
+    "Personne, les œufs flottent",
+    "Le mâle"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le mâle reçoit les œufs dans une poche située sur son ventre et les garde jusqu'à la naissance. L'hippocampe est pourtant bien un poisson.",
+   "source": {
+    "titre": "Wikipédia, Hippocampe (poisson)",
+    "url": "https://fr.wikipedia.org/wiki/Hippocampe_(poisson)"
+   },
+   "id": "q361"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "moyen",
+   "question": "Quel oiseau est capable de voler à reculons ?",
+   "choix": [
+    "Le colibri",
+    "L'hirondelle",
+    "Le faucon",
+    "Le martin-pêcheur"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le colibri bat des ailes si vite qu'il peut aussi rester immobile devant une fleur. Il se nourrit surtout de nectar et vit sur le continent américain.",
+   "source": {
+    "titre": "Wikipédia, Trochilidae",
+    "url": "https://fr.wikipedia.org/wiki/Trochilidae"
+   },
+   "id": "q362"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "facile",
+   "question": "Quel est le seul mammifère capable de vol actif ?",
+   "choix": [
+    "L'écureuil volant",
+    "Le lémurien",
+    "La chauve-souris",
+    "L'opossum"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La chauve-souris vole grâce à une membrane tendue entre ses doigts. L'écureuil volant, lui, ne fait que planer.",
+   "source": {
+    "titre": "Wikipédia, Chauve-souris",
+    "url": "https://fr.wikipedia.org/wiki/Chauve-souris"
+   },
+   "id": "q363"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "moyen",
+   "question": "Combien de cœurs possède une pieuvre ?",
+   "choix": [
+    "1",
+    "3",
+    "2",
+    "8"
+   ],
+   "bonne_reponse": 1,
+   "explication": "3 cœurs font circuler le sang bleu de la pieuvre : deux pour les branchies et un pour le reste du corps. Cette couleur vient du cuivre contenu dans son sang.",
+   "source": {
+    "titre": "Wikipédia, Pieuvre",
+    "url": "https://fr.wikipedia.org/wiki/Pieuvre"
+   },
+   "id": "q364"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "facile",
+   "question": "Combien de bras possède une pieuvre ?",
+   "choix": [
+    "8",
+    "6",
+    "10",
+    "12"
+   ],
+   "bonne_reponse": 0,
+   "explication": "8 bras couverts de ventouses servent à la pieuvre à se déplacer, à goûter et à attraper ses proies. Elle est aussi réputée pour son intelligence.",
+   "source": {
+    "titre": "Wikipédia, Pieuvre",
+    "url": "https://fr.wikipedia.org/wiki/Pieuvre"
+   },
+   "id": "q365"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "moyen",
+   "question": "Dans quel État américain poussent naturellement les séquoias géants ?",
+   "choix": [
+    "La Floride",
+    "Le Texas",
+    "L'Alaska",
+    "La Californie"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La Californie abrite ces géants dans la Sierra Nevada. Certains dépassent 80 mètres et vivent plus de 3 000 ans.",
+   "source": {
+    "titre": "Wikipédia, Séquoia géant",
+    "url": "https://fr.wikipedia.org/wiki/S%C3%A9quoia_g%C3%A9ant"
+   },
+   "id": "q366"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "difficile",
+   "question": "Combien de vertèbres compte le long cou de la girafe ?",
+   "choix": [
+    "14",
+    "7",
+    "21",
+    "32"
+   ],
+   "bonne_reponse": 1,
+   "explication": "7 vertèbres seulement, comme chez l'être humain ! Celles de la girafe sont simplement très allongées.",
+   "source": {
+    "titre": "Wikipédia, Girafe",
+    "url": "https://fr.wikipedia.org/wiki/Girafe"
+   },
+   "id": "q367"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "moyen",
+   "question": "Comment les abeilles indiquent-elles aux autres où trouver des fleurs ?",
+   "choix": [
+    "En bourdonnant plus fort",
+    "En changeant de couleur",
+    "En dansant",
+    "En traçant un chemin de cire"
+   ],
+   "bonne_reponse": 2,
+   "explication": "En dansant dans la ruche, l'abeille indique la direction et la distance des fleurs. Karl von Frisch a décrypté cette danse et reçu le prix Nobel en 1973.",
+   "source": {
+    "titre": "Wikipédia, Danse des abeilles",
+    "url": "https://fr.wikipedia.org/wiki/Danse_des_abeilles"
+   },
+   "id": "q368"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "moyen",
+   "question": "Chez le manchot empereur, qui couve l'œuf pendant l'hiver ?",
+   "choix": [
+    "Le mâle",
+    "La femelle",
+    "Tout le groupe à tour de rôle",
+    "Personne, il est enterré"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le mâle garde l'œuf sur ses pattes pendant environ deux mois, sans manger. La femelle part alors se nourrir en mer.",
+   "source": {
+    "titre": "Wikipédia, Manchot empereur",
+    "url": "https://fr.wikipedia.org/wiki/Manchot_empereur"
+   },
+   "id": "q369"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "facile",
+   "question": "De quoi le panda géant se nourrit-il presque exclusivement ?",
+   "choix": [
+    "D'eucalyptus",
+    "De poisson",
+    "De fruits",
+    "De bambou"
+   ],
+   "bonne_reponse": 3,
+   "explication": "De bambou, dont il mange plus de dix kilos par jour. Le panda appartient pourtant à la famille des ours et à l'ordre des carnivores.",
+   "source": {
+    "titre": "Wikipédia, Panda géant",
+    "url": "https://fr.wikipedia.org/wiki/Panda_g%C3%A9ant"
+   },
+   "id": "q370"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "difficile",
+   "question": "De quelle couleur est la peau de l'ours blanc sous sa fourrure ?",
+   "choix": [
+    "Noire",
+    "Blanche",
+    "Rose",
+    "Grise"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Noire, la peau de l'ours blanc est cachée par des poils translucides. C'est la lumière qui donne au pelage son aspect blanc.",
+   "source": {
+    "titre": "Wikipédia, Ours blanc",
+    "url": "https://fr.wikipedia.org/wiki/Ours_blanc"
+   },
+   "id": "q371"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "difficile",
+   "question": "Quel arbre a survécu à la bombe atomique d'Hiroshima ?",
+   "choix": [
+    "Le baobab",
+    "Le séquoia",
+    "Le ginkgo",
+    "L'olivier"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le ginkgo a repoussé le premier, à moins d'un kilomètre de l'explosion. Sa famille existait déjà au temps des dinosaures.",
+   "source": {
+    "titre": "Wikipédia, Ginkgo biloba",
+    "url": "https://fr.wikipedia.org/wiki/Ginkgo_biloba"
+   },
+   "id": "q372"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "facile",
+   "question": "Quelle fleur offerte le 1er mai est toxique ?",
+   "choix": [
+    "La jonquille",
+    "Le muguet",
+    "La violette",
+    "La marguerite"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le muguet est toxique dans toutes ses parties, jusqu'à l'eau du vase. Mieux vaut le tenir loin des enfants et des animaux.",
+   "source": {
+    "titre": "Wikipédia, Muguet de mai",
+    "url": "https://fr.wikipedia.org/wiki/Muguet_de_mai"
+   },
+   "id": "q373"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "moyen",
+   "question": "Quel champignon cause la plupart des intoxications mortelles en Europe ?",
+   "choix": [
+    "La girolle",
+    "Le cèpe de Bordeaux",
+    "La morille",
+    "L'amanite phalloïde"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'amanite phalloïde détruit le foie, et les premiers symptômes n'arrivent que plusieurs heures après le repas. En cas de doute sur une cueillette, un pharmacien peut souvent aider.",
+   "source": {
+    "titre": "Wikipédia, Amanite phalloïde",
+    "url": "https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde"
+   },
+   "id": "q374"
   }
  ]
 }
