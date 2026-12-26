@@ -3,6 +3,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Les smart belettes</title>
 <meta name="claude:search" content="Jeu de culture générale en français avec un défi quotidien identique pour tous : dix questions, une explication après chaque réponse, un score et un classement du jour ou de la semaine. Un mode libre par thème fait revenir les erreurs le lendemain puis de plus en plus tard (répétition espacée). Le joueur choisit un pseudo, copie son résultat et compose un classement en collant ceux de ses proches. Fond jaune vif, belettes à lunettes dessinées. Aussi : quiz du jour, trivia.">
+<link rel="icon" type="image/png" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-180.png">
+<meta name="apple-mobile-web-app-title" content="Belettes">
+<meta name="theme-color" content="#ffcb2e">
+<script>
+// Sur iPhone, un manifeste remplacerait l'adresse ajoutée à l'écran d'accueil et ferait perdre le code du groupe.
+if(!/iPhone|iPad|iPod/.test(navigator.userAgent)&&!(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)){const l=document.createElement('link');l.rel='manifest';l.href='manifest.webmanifest';document.head.append(l)}
+</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffcb2e,#2c1838);--ink:light-dark(#2b1407,#fff3dc);--card:light-dark(#fff,#40274f);--line:light-dark(#2b1407,#8d6ba0);--btn:light-dark(#1d3fc4,#ffcb2e);--btnink:light-dark(#fff,#2b1407);--ok:light-dark(#c9f0cf,#1f5a38);--no:light-dark(#ffd3c9,#7a2a2a);--book:light-dark(#1d3fc4,#5470e0)}
@@ -91,6 +99,7 @@ const j=await post(docs()+':runQuery',{structuredQuery:{from:[{collectionId:'sco
 net={s:'ok',rows:j.filter(x=>x.document).map(({document:{name,fields:v}})=>({k:+v.jour.integerValue,id:name.split('/').pop().replace(/^\d+-/,''),p:v.pseudo.stringValue,s:+v.points.integerValue,t:+v.total.integerValue}))}}catch{net.s='ko'}
 if(view==='board')draw()};
 const rows=()=>online()?net.rows:Object.entries(S.board).flatMap(([k,g])=>Object.entries(g).map(([p,[s,t]])=>({k:+k,id:p,p,s,t})));
+const keepCode=()=>{try{history.replaceState(null,'','#g-'+S.group)}catch{}};
 const link=()=>location.href.split('#')[0]+'#g-'+S.group;
 const inT=q=>q&&(!theme||q.theme===theme);
 const due=()=>Object.keys(S.rev).filter(i=>S.rev[i].d<=today()&&inT(Q[i]));
@@ -136,7 +145,7 @@ ${on&&net.s==='ko'?'<p role="status">Le classement n’a pas pu être mis à jou
 ${R.length?`<ol>${R.map(([id,o])=>`<li><b>${1+R.filter(x=>x[1].s>o.s).length}</b><span>${esc(o.p)}${id===me?' (toi)':''}<br><small>${o.j} défi${o.j>1?'s':''}</small></span><b>${o.s} point${o.s>1?'s':''}</b></li>`).join('')}</ol>`:on&&net.s==='wait'?'<p role="status">Le classement arrive…</p>':on&&net.s==='ko'?'':'<p>Personne pour l’instant. Le premier à finir le défi prend la tête.</p>'}
 ${on?`<button class="alt" data-a="pull" ${net.s==='wait'?'disabled':''}>${net.s==='wait'?'Mise à jour…':'Actualiser'}</button>`:''}</section>
 ${on?'<section class="card"><h2>Inviter un proche</h2><p>Envoie-lui ce lien : son score rejoindra ce classement.</p><button data-a="invite">Copier le lien du groupe</button><p class="msg" role="status"></p><p><small>Les personnes du groupe voient ton pseudo et tes scores, rien d’autre.</small></p></section>'
-:`${FB?'<section class="card"><h2>Classement automatique</h2><p>Ouvre l’application avec le lien envoyé par ton groupe pour le rejoindre.</p></section>':''}<section class="card"><h2>Ajouter les proches</h2><p>Copie leurs messages de résultat depuis votre groupe et colle-les ici, tous ensemble si tu veux.</p><label for="colle">Résultats reçus</label><textarea id="colle"></textarea><button data-a="add">Ajouter au classement</button><p class="msg" role="status">${esc(msg)}</p><p><small>Ce classement reste sur ton appareil. Chacun compose le sien.</small></p></section>`}`}
+:`${FB?'<section class="card"><h2>Classement automatique</h2><p>Colle ici le lien envoyé par ton groupe pour rejoindre son classement.</p><label for="groupe">Lien du groupe</label><input id="groupe" autocomplete="off" autocapitalize="none"><button data-a="join">Rejoindre le groupe</button><p id="gmsg" role="status"></p></section>':''}<section class="card"><h2>Ajouter les proches</h2><p>Copie leurs messages de résultat depuis votre groupe et colle-les ici, tous ensemble si tu veux.</p><label for="colle">Résultats reçus</label><textarea id="colle"></textarea><button data-a="add">Ajouter au classement</button><p class="msg" role="status">${esc(msg)}</p><p><small>Ce classement reste sur ton appareil. Chacun compose le sien.</small></p></section>`}`}
 };
 const draw=(focus='h1,h2')=>{app.innerHTML=V[view]();const e=app.querySelector(focus);if(focus==='#exp h2'){e.focus({preventScroll:true});document.getElementById('exp').scrollIntoView({block:'nearest'})}else{scrollTo(0,0);e?.focus({preventScroll:true})}};
 const go=v=>{view=v;msg='';draw()};
@@ -145,6 +154,7 @@ const record=(k,p,s,t)=>{(S.board[k]??={})[p]=[s,t]};
 const copy=async t=>{try{await navigator.clipboard.writeText(t);say('Copié !')}catch{const m=app.querySelector('.msg');m.innerHTML='<textarea id="txt" readonly aria-label="Texte à copier"></textarea>';m.firstChild.value=t;m.firstChild.select()}};
 const A={
 home(){go('home')},board(){keep();go('board');if(online())pull()},pull,
+join(){const g=/#g-([a-z0-9]{8,40})\s*$/.exec(document.getElementById('groupe').value);if(!g){document.getElementById('gmsg').textContent='Ce lien ne contient pas de code de groupe. Copie-le en entier.';return}S.group=g[1];save();keepCode();go('board');pull()},
 async invite(){copy(link())},
 play(b){if(!keep()){say('Choisis d’abord un pseudo.');document.getElementById('nom').focus();return}n=+b.dataset.n;shown=ans(n).length;go('quiz')},
 result(b){keep();n=+b.dataset.n;go('result')},
@@ -164,7 +174,7 @@ app.addEventListener('change',e=>{if(e.target.id==='theme'){theme=e.target.value
 app.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='nom')app.querySelector('[data-a=play],[data-a=result]').click()});
 const start=async h=>{load();if(h?.S)S=h.S;
 try{const r=await fetch('defis.json');if(!r.ok)throw 0;const j=await r.json();D=j.defis;L=j.libre||[];for(const q of [...L,...D.flatMap(d=>d.questions)])Q[q.id]=q;sync();save();try{const c=await fetch('config.json');if(c.ok)FB=await c.json()}catch{}
-const g=/^#g-([a-z0-9]{8,40})$/.exec(location.hash);if(g&&FB){S.group=g[1];save()}flush().catch(()=>{})}catch{app.innerHTML='<h1>Les smart belettes</h1><p>Les questions n’ont pas pu se charger. Vérifie ta connexion, puis recharge la page.</p>';return}
+const g=/^#g-([a-z0-9]{8,40})$/.exec(location.hash);if(g&&FB){S.group=g[1];save()}else if(online())keepCode();flush().catch(()=>{})}catch{app.innerHTML='<h1>Les smart belettes</h1><p>Les questions n’ont pas pu se charger. Vérifie ta connexion, puis recharge la page.</p>';return}
 if(h?.view){({cur=null,theme='',tally=[0,0],per='jour'}=h);if(cur&&!Q[cur.id])deal();view=h.view;n=h.n;shown=h.shown}draw();for(const i of['nom','colle']){const e=document.getElementById(i);if(e&&h?.f?.[i])e.value=h.f[i]}};
 const hot=window.claude?.hot;
 hot?.snapshot?.(()=>({S,view,n,shown,cur,theme,tally,per,f:{nom:document.getElementById('nom')?.value,colle:document.getElementById('colle')?.value}}));
