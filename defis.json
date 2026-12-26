@@ -6804,6 +6804,1446 @@
     "url": "https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde"
    },
    "id": "q374"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "moyen",
+   "question": "Qui animait l'émission littéraire « Apostrophes » ?",
+   "choix": [
+    "Jacques Chancel",
+    "Michel Drucker",
+    "Bernard Pivot",
+    "Patrick Poivre d'Arvor"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Bernard Pivot anime « Apostrophes » de 1975 à 1990, le vendredi soir. Il est aussi connu pour ses dictées et a présidé l'académie Goncourt.",
+   "source": {
+    "titre": "Wikipédia (en anglais), Apostrophes",
+    "url": "https://en.wikipedia.org/wiki/Apostrophes_(talk_show)"
+   },
+   "id": "q375"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "facile",
+   "question": "Dans quel jeu télévisé cherchait-on « le mot le plus long » et « le compte est bon » ?",
+   "choix": [
+    "Des chiffres et des lettres",
+    "Questions pour un champion",
+    "Le Juste Prix",
+    "Motus"
+   ],
+   "bonne_reponse": 0,
+   "explication": "« Des chiffres et des lettres » descend d'un jeu créé en 1965, « Le Mot le plus long ». Il a quitté l'antenne en 2024, après près de soixante ans d'existence.",
+   "source": {
+    "titre": "Wikipédia, Des chiffres et des lettres",
+    "url": "https://fr.wikipedia.org/wiki/Des_chiffres_et_des_lettres"
+   },
+   "id": "q376"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "moyen",
+   "question": "Quel est le plat préféré de Casimir, dans « L'Île aux enfants » ?",
+   "choix": [
+    "La tarte aux pommes",
+    "Le gloubi-boulga",
+    "Le couscous",
+    "La purée de carottes"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le gloubi-boulga mélange notamment confiture de fraises, chocolat râpé, banane, moutarde et saucisse. Casimir, le dinosaure orange, apparaît à la télévision en 1974.",
+   "source": {
+    "titre": "Wikipédia, Gloubi-boulga",
+    "url": "https://fr.wikipedia.org/wiki/Gloubi-boulga"
+   },
+   "id": "q377"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "moyen",
+   "question": "De quel pays vient le dessin animé « Goldorak » ?",
+   "choix": [
+    "Les États-Unis",
+    "La France",
+    "La Corée du Sud",
+    "Le Japon"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le Japon a créé ce robot géant, piloté par Actarus. Diffusé en France à partir de 1978, « Goldorak » y a ouvert la voie aux dessins animés japonais.",
+   "source": {
+    "titre": "Wikipédia, Goldorak",
+    "url": "https://fr.wikipedia.org/wiki/Goldorak"
+   },
+   "id": "q378"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "facile",
+   "question": "Quel est le nom de la famille de « La Petite Maison dans la prairie » ?",
+   "choix": [
+    "Ingalls",
+    "Walton",
+    "Ewing",
+    "Oleson"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les Ingalls vivent dans l'Ouest américain au XIXe siècle. La série s'inspire des romans autobiographiques de Laura Ingalls Wilder.",
+   "source": {
+    "titre": "Wikipédia, La Petite Maison dans la prairie",
+    "url": "https://fr.wikipedia.org/wiki/La_Petite_Maison_dans_la_prairie"
+   },
+   "id": "q379"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "facile",
+   "question": "Quel acteur incarne le lieutenant Columbo ?",
+   "choix": [
+    "Telly Savalas",
+    "Robert Wagner",
+    "Tom Selleck",
+    "Peter Falk"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Peter Falk a porté l'imperméable froissé de Columbo pendant plus de trente ans. Le spectateur connaît l'assassin dès le début : tout le plaisir est de voir l'enquêteur le démasquer.",
+   "source": {
+    "titre": "Wikipédia, Columbo",
+    "url": "https://fr.wikipedia.org/wiki/Columbo"
+   },
+   "id": "q380"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "moyen",
+   "question": "Dans la série « Dallas », dans quel secteur la famille Ewing a-t-elle fait fortune ?",
+   "choix": [
+    "L'automobile",
+    "La banque",
+    "Le pétrole",
+    "Le cinéma"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le pétrole texan fait la richesse des Ewing, menés par le redoutable J. R. La question « Qui a tiré sur J. R. ? » a passionné le monde entier en 1980.",
+   "source": {
+    "titre": "Wikipédia, Dallas (série télévisée, 1978)",
+    "url": "https://fr.wikipedia.org/wiki/Dallas_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e,_1978)"
+   },
+   "id": "q381"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "moyen",
+   "question": "Quelle chanteuse française gagne l'Eurovision en 1977 avec « L'Oiseau et l'Enfant » ?",
+   "choix": [
+    "France Gall",
+    "Marie Myriam",
+    "Nicoletta",
+    "Isabelle Aubret"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Marie Myriam offre alors à la France sa cinquième victoire au concours. Les précédentes datent de 1958, 1960, 1962 et 1969.",
+   "source": {
+    "titre": "Wikipédia, Marie Myriam",
+    "url": "https://fr.wikipedia.org/wiki/Marie_Myriam"
+   },
+   "id": "q382"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "facile",
+   "question": "Quel groupe suédois gagne l'Eurovision en 1974 avec « Waterloo » ?",
+   "choix": [
+    "Roxette",
+    "Boney M.",
+    "ABBA",
+    "Europe"
+   ],
+   "bonne_reponse": 2,
+   "explication": "ABBA devient célèbre dans le monde entier après cette victoire. Le nom du groupe réunit les initiales de ses membres : Agnetha, Björn, Benny et Anni-Frid.",
+   "source": {
+    "titre": "Wikipédia, ABBA",
+    "url": "https://fr.wikipedia.org/wiki/ABBA"
+   },
+   "id": "q383"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "facile",
+   "question": "Quelle activité occupe sans cesse les Shadoks ?",
+   "choix": [
+    "Voler",
+    "Chanter",
+    "Creuser",
+    "Pomper"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Pomper est l'obsession de ces oiseaux absurdes créés par Jacques Rouxel. La série, racontée par Claude Piéplu, divise la France dès son apparition en 1968.",
+   "source": {
+    "titre": "Wikipédia, Les Shadoks",
+    "url": "https://fr.wikipedia.org/wiki/Les_Shadoks"
+   },
+   "id": "q384"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "facile",
+   "question": "Dans « Bonne nuit les petits », avec qui Nounours arrive-t-il sur son nuage ?",
+   "choix": [
+    "Le marchand de sable",
+    "Le père Fouettard",
+    "La fée Clochette",
+    "Le petit prince"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le marchand de sable conduit le nuage pendant que Nounours rend visite à Nicolas et Pimprenelle. L'émission est créée par Claude Laydu en 1962.",
+   "source": {
+    "titre": "Wikipédia, Bonne nuit les petits",
+    "url": "https://fr.wikipedia.org/wiki/Bonne_nuit_les_petits"
+   },
+   "id": "q385"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "moyen",
+   "question": "En quelle année la télévision en couleurs arrive-t-elle officiellement en France ?",
+   "choix": [
+    "1954",
+    "1967",
+    "1974",
+    "1981"
+   ],
+   "bonne_reponse": 1,
+   "explication": "1967 : le 1er octobre, la deuxième chaîne passe à la couleur. La France utilise alors son propre procédé, appelé SECAM.",
+   "source": {
+    "titre": "Wikipédia, SECAM",
+    "url": "https://fr.wikipedia.org/wiki/SECAM"
+   },
+   "id": "q386"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "facile",
+   "question": "Qui chante « Il est cinq heures, Paris s'éveille » ?",
+   "choix": [
+    "Serge Reggiani",
+    "Jacques Dutronc",
+    "Georges Moustaki",
+    "Antoine"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Jacques Dutronc sort cette chanson en 1968, avec des paroles de Jacques Lanzmann et Anne Segalen. Le solo de flûte aurait été improvisé en studio.",
+   "source": {
+    "titre": "Wikipédia, Il est cinq heures, Paris s'éveille",
+    "url": "https://fr.wikipedia.org/wiki/Il_est_cinq_heures,_Paris_s%27%C3%A9veille"
+   },
+   "id": "q387"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "facile",
+   "question": "Qui chante « Les Champs-Élysées » ?",
+   "choix": [
+    "Joe Dassin",
+    "Yves Montand",
+    "Charles Trenet",
+    "Michel Sardou"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Joe Dassin enregistre ce titre en 1969. C'est l'adaptation d'une chanson anglaise, « Waterloo Road », du groupe Jason Crest.",
+   "source": {
+    "titre": "Wikipédia (en anglais), Les Champs-Élysées",
+    "url": "https://en.wikipedia.org/wiki/Les_Champs-%C3%89lys%C3%A9es_(song)"
+   },
+   "id": "q388"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "difficile",
+   "question": "Pour quel pays France Gall gagne-t-elle l'Eurovision en 1965 ?",
+   "choix": [
+    "La France",
+    "La Suisse",
+    "Le Luxembourg",
+    "Monaco"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le Luxembourg remporte le concours grâce à elle, avec « Poupée de cire, poupée de son ». La chanson est écrite par Serge Gainsbourg.",
+   "source": {
+    "titre": "Wikipédia, Poupée de cire, poupée de son",
+    "url": "https://fr.wikipedia.org/wiki/Poup%C3%A9e_de_cire,_poup%C3%A9e_de_son"
+   },
+   "id": "q389"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "moyen",
+   "question": "Quelle chanson française est devenue « My Way » en anglais ?",
+   "choix": [
+    "La Mer",
+    "Et maintenant",
+    "Les Feuilles mortes",
+    "Comme d'habitude"
+   ],
+   "bonne_reponse": 3,
+   "explication": "« Comme d'habitude », chantée par Claude François en 1967, raconte la fin d'un couple. Paul Anka écrit de nouvelles paroles en anglais, et Frank Sinatra en fait un succès mondial.",
+   "source": {
+    "titre": "Wikipédia, Comme d'habitude",
+    "url": "https://fr.wikipedia.org/wiki/Comme_d%27habitude"
+   },
+   "id": "q390"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "moyen",
+   "question": "Quel chanteur s'appelait en réalité Jean-Philippe Smet ?",
+   "choix": [
+    "Eddy Mitchell",
+    "Dick Rivers",
+    "Renaud",
+    "Johnny Hallyday"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Johnny Hallyday est né à Paris en 1943, d'un père belge. Des centaines de milliers de personnes ont suivi son hommage sur les Champs-Élysées en décembre 2017.",
+   "source": {
+    "titre": "Wikipédia, Johnny Hallyday",
+    "url": "https://fr.wikipedia.org/wiki/Johnny_Hallyday"
+   },
+   "id": "q391"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "moyen",
+   "question": "Qui chante « Foule sentimentale » ?",
+   "choix": [
+    "Francis Cabrel",
+    "Alain Souchon",
+    "Laurent Voulzy",
+    "Michel Jonasz"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Alain Souchon critique la société de consommation dans cette chanson de 1993. Elle a été sacrée chanson de l'année aux Victoires de la musique.",
+   "source": {
+    "titre": "Wikipédia, Foule sentimentale",
+    "url": "https://fr.wikipedia.org/wiki/Foule_sentimentale"
+   },
+   "id": "q392"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "difficile",
+   "question": "Qui a composé la musique de l'opéra rock « Starmania » ?",
+   "choix": [
+    "Michel Berger",
+    "Jean-Jacques Goldman",
+    "Luc Plamondon",
+    "Michel Polnareff"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Michel Berger signe la musique, et le Québécois Luc Plamondon les paroles. Le spectacle est créé à Paris en 1979, avec Daniel Balavoine et France Gall.",
+   "source": {
+    "titre": "Wikipédia, Starmania",
+    "url": "https://fr.wikipedia.org/wiki/Starmania"
+   },
+   "id": "q393"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "facile",
+   "question": "Dans « Fort Boyard », quel vieux sage à longue barbe pose des énigmes en haut de sa tour ?",
+   "choix": [
+    "Passe-Partout",
+    "Félindra",
+    "Le père Fouras",
+    "La Boule"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le père Fouras a longtemps fait gagner une clé aux candidats qui résolvaient son énigme. Fouras est aussi le nom d'une ville proche, sur la côte de Charente-Maritime.",
+   "source": {
+    "titre": "Wikipédia, Fort Boyard (jeu télévisé)",
+    "url": "https://fr.wikipedia.org/wiki/Fort_Boyard_(jeu_t%C3%A9l%C3%A9vis%C3%A9)"
+   },
+   "id": "q394"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "facile",
+   "question": "Quelle partie du corps d'Achille était vulnérable ?",
+   "choix": [
+    "Le cœur",
+    "Le talon",
+    "La nuque",
+    "Le genou"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le talon est l'endroit par lequel sa mère, Thétis, le tenait en le plongeant dans le Styx pour le rendre invincible. Depuis, un « talon d'Achille » désigne un point faible.",
+   "source": {
+    "titre": "Wikipédia, Achille",
+    "url": "https://fr.wikipedia.org/wiki/Achille"
+   },
+   "id": "q395"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "moyen",
+   "question": "Qui a l'idée du cheval de Troie ?",
+   "choix": [
+    "Ulysse",
+    "Hector",
+    "Agamemnon",
+    "Pâris"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Ulysse imagine ce grand cheval de bois, dans lequel se cachent des guerriers grecs. Les Troyens le font entrer dans leur ville, qui est prise pendant la nuit.",
+   "source": {
+    "titre": "Wikipédia, Cheval de Troie",
+    "url": "https://fr.wikipedia.org/wiki/Cheval_de_Troie"
+   },
+   "id": "q396"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "moyen",
+   "question": "Quel héros tue le Minotaure dans le labyrinthe ?",
+   "choix": [
+    "Persée",
+    "Jason",
+    "Orphée",
+    "Thésée"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Thésée retrouve la sortie du labyrinthe grâce au fil donné par Ariane, la fille du roi Minos. D'où l'expression « fil d'Ariane ».",
+   "source": {
+    "titre": "Wikipédia, Minotaure",
+    "url": "https://fr.wikipedia.org/wiki/Minotaure"
+   },
+   "id": "q397"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "facile",
+   "question": "Comment les Romains appelaient-ils le dieu de la mer, Poséidon chez les Grecs ?",
+   "choix": [
+    "Mars",
+    "Pluton",
+    "Neptune",
+    "Vulcain"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Neptune règne sur les mers, un trident à la main. Il est le frère de Jupiter et de Pluton.",
+   "source": {
+    "titre": "Wikipédia, Neptune (mythologie)",
+    "url": "https://fr.wikipedia.org/wiki/Neptune_(mythologie)"
+   },
+   "id": "q398"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "facile",
+   "question": "Qu'arrivait-il à ceux qui croisaient le regard de Méduse ?",
+   "choix": [
+    "Ils étaient changés en pierre",
+    "Ils devenaient aveugles",
+    "Ils tombaient amoureux",
+    "Ils perdaient la mémoire"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Changés en pierre : tel était le sort de ceux qui regardaient cette Gorgone à la chevelure de serpents. Persée la décapite en se guidant sur son reflet dans un bouclier.",
+   "source": {
+    "titre": "Wikipédia, Méduse (mythologie)",
+    "url": "https://fr.wikipedia.org/wiki/M%C3%A9duse_(mythologie)"
+   },
+   "id": "q399"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "facile",
+   "question": "Combien de travaux Hercule doit-il accomplir ?",
+   "choix": [
+    "7",
+    "10",
+    "12",
+    "20"
+   ],
+   "bonne_reponse": 2,
+   "explication": "12 travaux sont imposés à Hercule par le roi Eurysthée. Il doit par exemple tuer le lion de Némée et nettoyer les écuries d'Augias.",
+   "source": {
+    "titre": "Wikipédia, Travaux d'Héraclès",
+    "url": "https://fr.wikipedia.org/wiki/Travaux_d%27H%C3%A9racl%C3%A8s"
+   },
+   "id": "q400"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "moyen",
+   "question": "Quel animal monstrueux garde l'entrée des Enfers dans la mythologie grecque ?",
+   "choix": [
+    "Pégase",
+    "Le Sphinx",
+    "L'Hydre",
+    "Cerbère"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Cerbère, un chien généralement représenté avec trois têtes, empêche les morts de s'échapper. On appelle encore « cerbère » un gardien sévère.",
+   "source": {
+    "titre": "Wikipédia, Cerbère",
+    "url": "https://fr.wikipedia.org/wiki/Cerb%C3%A8re"
+   },
+   "id": "q401"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "facile",
+   "question": "Quelle est l'arme du dieu nordique Thor ?",
+   "choix": [
+    "Une épée",
+    "Un marteau",
+    "Un arc",
+    "Une lance"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un marteau nommé Mjöllnir permet à Thor de combattre les géants et de déclencher la foudre. Son nom se retrouve dans « Thursday », le jeudi en anglais.",
+   "source": {
+    "titre": "Wikipédia, Thor",
+    "url": "https://fr.wikipedia.org/wiki/Thor"
+   },
+   "id": "q402"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "difficile",
+   "question": "Que sacrifie le dieu nordique Odin pour obtenir la sagesse ?",
+   "choix": [
+    "Une main",
+    "Un œil",
+    "Son cheval",
+    "Sa voix"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un œil est le prix qu'Odin paie pour boire à la source de Mímir. Il est aussi accompagné de deux corbeaux qui lui rapportent les nouvelles du monde.",
+   "source": {
+    "titre": "Wikipédia, Odin",
+    "url": "https://fr.wikipedia.org/wiki/Odin"
+   },
+   "id": "q403"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "moyen",
+   "question": "De quel animal le dieu égyptien Anubis a-t-il la tête ?",
+   "choix": [
+    "Un faucon",
+    "Un crocodile",
+    "Un chacal",
+    "Un chat"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un chacal, ou un grand canidé noir, prête sa tête à Anubis. Ce dieu veille sur l'embaumement et accompagne les défunts.",
+   "source": {
+    "titre": "Wikipédia, Anubis",
+    "url": "https://fr.wikipedia.org/wiki/Anubis"
+   },
+   "id": "q404"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "facile",
+   "question": "Pourquoi Icare tombe-t-il dans la mer ?",
+   "choix": [
+    "Le soleil fait fondre la cire de ses ailes",
+    "Une flèche le touche",
+    "Un orage le frappe",
+    "Son père coupe la corde"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le soleil fait fondre la cire qui tient les plumes de ses ailes. Dédale, son père, lui avait pourtant conseillé de ne pas voler trop haut.",
+   "source": {
+    "titre": "Wikipédia, Icare",
+    "url": "https://fr.wikipedia.org/wiki/Icare"
+   },
+   "id": "q405"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "moyen",
+   "question": "Que reste-t-il au fond de la boîte de Pandore ?",
+   "choix": [
+    "La colère",
+    "La sagesse",
+    "La mort",
+    "L'espérance"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'espérance reste seule enfermée, une fois tous les maux répandus sur la Terre. Dans le récit grec d'origine, la boîte était une jarre.",
+   "source": {
+    "titre": "Wikipédia, Pandore",
+    "url": "https://fr.wikipedia.org/wiki/Pandore"
+   },
+   "id": "q406"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "facile",
+   "question": "Que font les musulmans pendant le mois de ramadan, de l'aube au coucher du soleil ?",
+   "choix": [
+    "Ils gardent le silence",
+    "Ils marchent vers La Mecque",
+    "Ils cessent de travailler",
+    "Ils jeûnent"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le jeûne, sans manger ni boire de l'aube au coucher du soleil, marque ce neuvième mois du calendrier musulman. Il s'achève par une fête, l'Aïd el-Fitr.",
+   "source": {
+    "titre": "Wikipédia, Ramadan",
+    "url": "https://fr.wikipedia.org/wiki/Ramadan"
+   },
+   "id": "q407"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "moyen",
+   "question": "Combien l'islam compte-t-il de piliers ?",
+   "choix": [
+    "5",
+    "3",
+    "7",
+    "10"
+   ],
+   "bonne_reponse": 0,
+   "explication": "5 piliers structurent la pratique : la profession de foi, la prière, l'aumône, le jeûne du ramadan et le pèlerinage à La Mecque pour ceux qui le peuvent.",
+   "source": {
+    "titre": "Wikipédia, Piliers de l'islam",
+    "url": "https://fr.wikipedia.org/wiki/Piliers_de_l%27islam"
+   },
+   "id": "q408"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "moyen",
+   "question": "Combien de jours dure la fête juive de Hanoukka ?",
+   "choix": [
+    "3",
+    "5",
+    "8",
+    "12"
+   ],
+   "bonne_reponse": 2,
+   "explication": "8 jours rappellent le miracle d'une petite fiole d'huile qui aurait brûlé pendant huit jours dans le Temple de Jérusalem. On allume une lumière de plus chaque soir.",
+   "source": {
+    "titre": "Wikipédia, Hanoucca",
+    "url": "https://fr.wikipedia.org/wiki/Hanoucca"
+   },
+   "id": "q409"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "difficile",
+   "question": "Sous quel arbre le Bouddha atteint-il l'éveil, selon la tradition ?",
+   "choix": [
+    "Un olivier",
+    "Un figuier",
+    "Un cèdre",
+    "Un cerisier"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un figuier, à Bodh-Gaya, dans le nord de l'Inde, abrite la méditation de Siddhartha Gautama. Il devient alors « le Bouddha », c'est-à-dire « l'Éveillé ».",
+   "source": {
+    "titre": "Wikipédia, Siddhartha Gautama",
+    "url": "https://fr.wikipedia.org/wiki/Siddhartha_Gautama"
+   },
+   "id": "q410"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "facile",
+   "question": "Que célèbrent les chrétiens à Pâques ?",
+   "choix": [
+    "La résurrection de Jésus",
+    "La naissance de Jésus",
+    "Le baptême de Jésus",
+    "L'arrivée des Rois mages"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La résurrection de Jésus est célébrée à Pâques, la fête la plus importante du christianisme. Sa date change chaque année, car elle dépend de la pleine lune de printemps.",
+   "source": {
+    "titre": "Wikipédia, Pâques",
+    "url": "https://fr.wikipedia.org/wiki/P%C3%A2ques"
+   },
+   "id": "q411"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "moyen",
+   "question": "En comptant à partir de Pâques, quel jour a lieu la Pentecôte ?",
+   "choix": [
+    "Le 40e",
+    "Le 30e",
+    "Le 50e",
+    "Le 10e"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le 50e jour, en comptant celui de Pâques : le mot « Pentecôte » vient du grec « cinquantième ». La fête célèbre la venue de l'Esprit saint sur les disciples de Jésus.",
+   "source": {
+    "titre": "Wikipédia, Pentecôte",
+    "url": "https://fr.wikipedia.org/wiki/Pentec%C3%B4te"
+   },
+   "id": "q412"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "moyen",
+   "question": "Comment s'appelle la fête des lumières célébrée par les hindous ?",
+   "choix": [
+    "Holi",
+    "Vesak",
+    "Norouz",
+    "Divali"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Divali, aussi écrite Diwali, a lieu en octobre ou en novembre. On allume partout de petites lampes pour marquer la victoire de la lumière sur l'obscurité.",
+   "source": {
+    "titre": "Wikipédia, Divali",
+    "url": "https://fr.wikipedia.org/wiki/Divali"
+   },
+   "id": "q413"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "moyen",
+   "question": "Contre combien de pièces d'argent Judas livre-t-il Jésus ?",
+   "choix": [
+    "12",
+    "30",
+    "3",
+    "100"
+   ],
+   "bonne_reponse": 1,
+   "explication": "30 pièces d'argent, les « trente deniers », sont le prix de la trahison dans l'Évangile de Matthieu. Judas désigne Jésus aux soldats par un baiser.",
+   "source": {
+    "titre": "Wikipédia, Judas Iscariote",
+    "url": "https://fr.wikipedia.org/wiki/Judas_Iscariote"
+   },
+   "id": "q414"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "facile",
+   "question": "Qu'est-ce que l'inflation ?",
+   "choix": [
+    "La hausse du chômage",
+    "La baisse des salaires",
+    "La hausse générale des prix",
+    "La hausse des impôts"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La hausse générale et durable des prix s'appelle l'inflation. Avec la même somme, on achète alors moins de choses : la monnaie perd de sa valeur.",
+   "source": {
+    "titre": "Wikipédia, Inflation",
+    "url": "https://fr.wikipedia.org/wiki/Inflation"
+   },
+   "id": "q415"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "facile",
+   "question": "Que signifie le sigle PIB ?",
+   "choix": [
+    "Prix indicatif de base",
+    "Produit intérieur brut",
+    "Part d'investissement bancaire",
+    "Plan industriel budgétaire"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Produit intérieur brut : cet indicateur mesure la valeur des richesses produites dans un pays, en général sur un an. Il ne dit rien de leur répartition ni du bien-être.",
+   "source": {
+    "titre": "Wikipédia, Produit intérieur brut",
+    "url": "https://fr.wikipedia.org/wiki/Produit_int%C3%A9rieur_brut"
+   },
+   "id": "q416"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "facile",
+   "question": "Quel est le taux normal de la TVA en France métropolitaine ?",
+   "choix": [
+    "20 %",
+    "10 %",
+    "15 %",
+    "25 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "20 % est le taux normal depuis 2014. Des taux réduits s'appliquent à certains produits, par exemple 5,5 % pour la plupart des aliments et les livres.",
+   "source": {
+    "titre": "Wikipédia, Taxe sur la valeur ajoutée en France",
+    "url": "https://fr.wikipedia.org/wiki/Taxe_sur_la_valeur_ajout%C3%A9e_en_France"
+   },
+   "id": "q417"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "difficile",
+   "question": "Dans quel pays la TVA a-t-elle été mise en place pour la première fois, en 1954 ?",
+   "choix": [
+    "Le Royaume-Uni",
+    "L'Allemagne",
+    "Les États-Unis",
+    "La France"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La France adopte cet impôt imaginé par Maurice Lauré, un haut fonctionnaire. La plupart des pays du monde l'ont ensuite copié.",
+   "source": {
+    "titre": "Wikipédia, Taxe sur la valeur ajoutée",
+    "url": "https://fr.wikipedia.org/wiki/Taxe_sur_la_valeur_ajout%C3%A9e"
+   },
+   "id": "q418"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "difficile",
+   "question": "Que signifie le C de SMIC ?",
+   "choix": [
+    "Croissance",
+    "Commerce",
+    "Cotisation",
+    "Contrat"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Croissance : le SMIC est le salaire minimum interprofessionnel de croissance. Il remplace en 1970 le SMIG, créé vingt ans plus tôt, et suit au moins la hausse des prix.",
+   "source": {
+    "titre": "Wikipédia, Salaire minimum interprofessionnel de croissance",
+    "url": "https://fr.wikipedia.org/wiki/Salaire_minimum_interprofessionnel_de_croissance"
+   },
+   "id": "q419"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "moyen",
+   "question": "Quel est le plafond de versement du livret A pour un particulier ?",
+   "choix": [
+    "10 000 €",
+    "15 300 €",
+    "22 950 €",
+    "50 000 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "22 950 € est la limite des versements, mais les intérêts peuvent la dépasser. Ces intérêts ne sont pas imposés, et une seule personne ne peut avoir qu'un livret A.",
+   "source": {
+    "titre": "Service-public.fr, Livret A",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365"
+   },
+   "id": "q420"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "facile",
+   "question": "Que regroupe l'indice CAC 40 ?",
+   "choix": [
+    "40 banques européennes",
+    "40 grandes entreprises françaises cotées",
+    "40 pays riches",
+    "40 produits de consommation"
+   ],
+   "bonne_reponse": 1,
+   "explication": "40 grandes entreprises cotées à la Bourse de Paris composent cet indice créé à la fin de 1987. Quand il monte, c'est que leurs actions valent en moyenne plus cher.",
+   "source": {
+    "titre": "Wikipédia, CAC 40",
+    "url": "https://fr.wikipedia.org/wiki/CAC_40"
+   },
+   "id": "q421"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "moyen",
+   "question": "Dans quelle ville commence le krach boursier d'octobre 1929 ?",
+   "choix": [
+    "Londres",
+    "Chicago",
+    "Berlin",
+    "New York"
+   ],
+   "bonne_reponse": 3,
+   "explication": "New York abrite Wall Street, où les actions s'effondrent à partir du « jeudi noir », le 24 octobre. La crise économique se répand ensuite dans le monde.",
+   "source": {
+    "titre": "Wikipédia, Krach de 1929",
+    "url": "https://fr.wikipedia.org/wiki/Krach_de_1929"
+   },
+   "id": "q422"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "moyen",
+   "question": "Depuis quelle année l'impôt sur le revenu est-il prélevé à la source en France ?",
+   "choix": [
+    "2009",
+    "2019",
+    "2014",
+    "2022"
+   ],
+   "bonne_reponse": 1,
+   "explication": "2019 marque ce changement : l'impôt est retiré chaque mois du salaire ou de la retraite. Il faut quand même remplir une déclaration de revenus au printemps.",
+   "source": {
+    "titre": "Ministère de l'Économie, Le prélèvement à la source",
+    "url": "https://www.economie.gouv.fr/impot-prelevement-source-janvier-2019"
+   },
+   "id": "q423"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "moyen",
+   "question": "En quelle année la Sécurité sociale est-elle créée en France ?",
+   "choix": [
+    "1945",
+    "1936",
+    "1958",
+    "1968"
+   ],
+   "bonne_reponse": 0,
+   "explication": "1945 : les ordonnances d'octobre créent la Sécurité sociale, après la Libération. Pierre Laroque et Ambroise Croizat, bientôt ministre du Travail, en sont les grandes figures.",
+   "source": {
+    "titre": "Wikipédia, Sécurité sociale en France",
+    "url": "https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_sociale_en_France"
+   },
+   "id": "q424"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "moyen",
+   "question": "Combien de semaines de congés payés les salariés français obtiennent-ils en 1936 ?",
+   "choix": [
+    "1",
+    "3",
+    "2",
+    "5"
+   ],
+   "bonne_reponse": 2,
+   "explication": "2 semaines sont accordées sous le Front populaire. Il y en aura trois en 1956, quatre en 1969 et cinq en 1982.",
+   "source": {
+    "titre": "L'Écho touristique, Historique des congés payés",
+    "url": "https://www.lechotouristique.com/article/conges-payes-historique-d-un-acquis-social,81734"
+   },
+   "id": "q425"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "moyen",
+   "question": "Dans un système de retraite par répartition, qui finance les pensions d'aujourd'hui ?",
+   "choix": [
+    "Les retraités, par leur épargne",
+    "Les banques",
+    "L'Union européenne",
+    "Les actifs, par leurs cotisations"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les actifs versent des cotisations qui paient aussitôt les pensions des retraités. Dans l'autre système, la capitalisation, chacun épargne pour sa propre retraite.",
+   "source": {
+    "titre": "Wikipédia, Retraite par répartition",
+    "url": "https://fr.wikipedia.org/wiki/Retraite_par_r%C3%A9partition"
+   },
+   "id": "q426"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "moyen",
+   "question": "En 1960, combien d'anciens francs vaut un nouveau franc ?",
+   "choix": [
+    "10",
+    "1 000",
+    "100",
+    "6,55"
+   ],
+   "bonne_reponse": 2,
+   "explication": "100 anciens francs deviennent un nouveau franc, le 1er janvier 1960. Beaucoup de Français ont pourtant continué à compter en anciens francs pendant des années.",
+   "source": {
+    "titre": "Wikipédia, Nouveau franc",
+    "url": "https://fr.wikipedia.org/wiki/Nouveau_franc"
+   },
+   "id": "q427"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "difficile",
+   "question": "Quel économiste écossais a rendu célèbre l'image de la « main invisible » ?",
+   "choix": [
+    "Adam Smith",
+    "John Maynard Keynes",
+    "Karl Marx",
+    "David Ricardo"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Adam Smith publie « La Richesse des nations » en 1776. Selon lui, en cherchant son propre intérêt, chacun peut servir sans le vouloir celui de tous.",
+   "source": {
+    "titre": "Wikipédia, Adam Smith",
+    "url": "https://fr.wikipedia.org/wiki/Adam_Smith"
+   },
+   "id": "q428"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "moyen",
+   "question": "Quelle est la différence entre le déficit et la dette d'un État ?",
+   "choix": [
+    "La dette porte sur un an, le déficit s'accumule",
+    "Le déficit concerne les villes seulement",
+    "Il n'y en a aucune",
+    "Le déficit porte sur un an, la dette s'accumule"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le déficit porte sur un an : l'État dépense plus qu'il ne gagne. Pour le combler, il emprunte, et tous ces emprunts non remboursés forment la dette.",
+   "source": {
+    "titre": "Wikipédia, Dette publique",
+    "url": "https://fr.wikipedia.org/wiki/Dette_publique"
+   },
+   "id": "q429"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "facile",
+   "question": "Quel produit concerne l'OPEP ?",
+   "choix": [
+    "Le blé",
+    "Le pétrole",
+    "L'or",
+    "Le café"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le pétrole est l'affaire de l'Organisation des pays exportateurs de pétrole, fondée à Bagdad en 1960. En ajustant leur production, ses membres pèsent sur les prix.",
+   "source": {
+    "titre": "Wikipédia, Organisation des pays exportateurs de pétrole",
+    "url": "https://fr.wikipedia.org/wiki/Organisation_des_pays_exportateurs_de_p%C3%A9trole"
+   },
+   "id": "q430"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "facile",
+   "question": "Si un produit devient rare et que la demande reste forte, que fait généralement son prix ?",
+   "choix": [
+    "Il augmente",
+    "Il baisse",
+    "Il reste fixe",
+    "Il devient gratuit"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Une augmentation du prix est l'effet habituel de la rareté : les acheteurs se disputent les quantités disponibles. C'est la loi de l'offre et de la demande.",
+   "source": {
+    "titre": "Wikipédia, Offre et demande",
+    "url": "https://fr.wikipedia.org/wiki/Offre_et_demande"
+   },
+   "id": "q431"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "moyen",
+   "question": "Dans un crédit, que permet de comparer le TAEG ?",
+   "choix": [
+    "La durée du crédit",
+    "L'âge de l'emprunteur",
+    "Le coût total du crédit",
+    "La taille de la banque"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le coût total du crédit, intérêts et frais obligatoires compris, est résumé par le TAEG, le taux annuel effectif global. C'est le bon chiffre pour comparer deux offres.",
+   "source": {
+    "titre": "Wikipédia, Taux annuel effectif global",
+    "url": "https://fr.wikipedia.org/wiki/Taux_annuel_effectif_global"
+   },
+   "id": "q432"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "moyen",
+   "question": "Quel est le nouveau nom de Pôle emploi depuis 2024 ?",
+   "choix": [
+    "Mission Emploi",
+    "Agence du travail",
+    "Emploi France",
+    "France Travail"
+   ],
+   "bonne_reponse": 3,
+   "explication": "France Travail remplace Pôle emploi le 1er janvier 2024. Pôle emploi était lui-même né en 2008 de la fusion de l'ANPE et des Assédic.",
+   "source": {
+    "titre": "Wikipédia, France Travail",
+    "url": "https://fr.wikipedia.org/wiki/France_Travail"
+   },
+   "id": "q433"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "difficile",
+   "question": "Sous quel pseudonyme le créateur du bitcoin est-il connu ?",
+   "choix": [
+    "Elon Musk",
+    "Satoshi Nakamoto",
+    "Vitalik Buterin",
+    "Hiro Tanaka"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Satoshi Nakamoto présente le bitcoin en 2008, et le réseau démarre en 2009. Personne ne sait avec certitude qui se cache derrière ce nom.",
+   "source": {
+    "titre": "Wikipédia, Satoshi Nakamoto",
+    "url": "https://fr.wikipedia.org/wiki/Satoshi_Nakamoto"
+   },
+   "id": "q434"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "facile",
+   "question": "Quel inventeur dépose le brevet du téléphone en 1876 ?",
+   "choix": [
+    "Thomas Edison",
+    "Guglielmo Marconi",
+    "Samuel Morse",
+    "Alexander Graham Bell"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Alexander Graham Bell obtient ce brevet aux États-Unis. La paternité de l'invention est discutée, car l'Italien Antonio Meucci avait déjà travaillé sur un appareil semblable.",
+   "source": {
+    "titre": "Wikipédia, Alexandre Graham Bell",
+    "url": "https://fr.wikipedia.org/wiki/Alexandre_Graham_Bell"
+   },
+   "id": "q435"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "facile",
+   "question": "Combien de points compte au maximum une lettre en braille ?",
+   "choix": [
+    "4",
+    "8",
+    "6",
+    "9"
+   ],
+   "bonne_reponse": 2,
+   "explication": "6 points en relief suffisent à former toutes les lettres. Louis Braille, aveugle depuis l'enfance, met au point ce système alors qu'il est adolescent.",
+   "source": {
+    "titre": "Wikipédia, Braille",
+    "url": "https://fr.wikipedia.org/wiki/Braille"
+   },
+   "id": "q436"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "Qui réalise la plus ancienne photographie conservée, vers 1827 ?",
+   "choix": [
+    "Louis Daguerre",
+    "Nicéphore Niépce",
+    "Nadar",
+    "Louis Lumière"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Nicéphore Niépce photographie la vue depuis sa fenêtre, en Bourgogne, avec un très long temps de pose. Daguerre, son associé, améliore ensuite le procédé.",
+   "source": {
+    "titre": "Wikipédia, Nicéphore Niépce",
+    "url": "https://fr.wikipedia.org/wiki/Nic%C3%A9phore_Ni%C3%A9pce"
+   },
+   "id": "q437"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "Quels animaux s'envolent en montgolfière à Versailles en 1783 ?",
+   "choix": [
+    "Un mouton, un canard et un coq",
+    "Un chien, un chat et une souris",
+    "Un singe et un perroquet",
+    "Un cochon et une poule"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un mouton, un canard et un coq volent quelques minutes devant Louis XVI. Deux mois plus tard, Pilâtre de Rozier et le marquis d'Arlandes sont les premiers humains à voler librement.",
+   "source": {
+    "titre": "Wikipédia, Montgolfière",
+    "url": "https://fr.wikipedia.org/wiki/Montgolfi%C3%A8re"
+   },
+   "id": "q438"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "Où Tim Berners-Lee invente-t-il le Web, en 1989 ?",
+   "choix": [
+    "Chez Microsoft",
+    "À l'université Harvard",
+    "Au CERN, près de Genève",
+    "À la NASA"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Au CERN, près de Genève, Tim Berners-Lee cherche un moyen de partager les documents entre scientifiques. Le Web fonctionne grâce à Internet, mais n'est pas Internet : le réseau existait avant.",
+   "source": {
+    "titre": "Wikipédia, World Wide Web",
+    "url": "https://fr.wikipedia.org/wiki/World_Wide_Web"
+   },
+   "id": "q439"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "Quel savant français construit une machine à calculer au XVIIe siècle ?",
+   "choix": [
+    "René Descartes",
+    "Blaise Pascal",
+    "Denis Papin",
+    "Pierre de Fermat"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Blaise Pascal a 19 ans quand il commence sa « pascaline », en 1642. Il veut aider son père, chargé de calculer les impôts.",
+   "source": {
+    "titre": "Wikipédia, Pascaline",
+    "url": "https://fr.wikipedia.org/wiki/Pascaline"
+   },
+   "id": "q440"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "difficile",
+   "question": "De quelle nationalité était László Biró, inventeur du stylo à bille moderne ?",
+   "choix": [
+    "Polonaise",
+    "Suisse",
+    "Tchèque",
+    "Hongroise"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Hongroise : ce journaliste dépose son brevet en 1938, avant de s'installer en Argentine. Le Français Marcel Bich lance ensuite le célèbre « Bic Cristal » en 1950.",
+   "source": {
+    "titre": "Wikipédia, László Biró",
+    "url": "https://fr.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Bir%C3%B3"
+   },
+   "id": "q441"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "Quelle plante a inspiré l'invention du Velcro ?",
+   "choix": [
+    "La bardane",
+    "Le lierre",
+    "Le chardon bleu",
+    "L'ortie"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La bardane a des fruits couverts de petits crochets. L'ingénieur suisse George de Mestral les observe en 1941 dans les poils de son chien. « Velcro » vient de « velours » et « crochet ».",
+   "source": {
+    "titre": "Wikipédia, Velcro",
+    "url": "https://fr.wikipedia.org/wiki/Velcro"
+   },
+   "id": "q442"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "D'où vient l'idée du Post-it ?",
+   "choix": [
+    "D'un papier raté",
+    "D'un jeu pour enfants",
+    "D'une colle jugée trop faible",
+    "D'une commande de l'armée"
+   ],
+   "bonne_reponse": 2,
+   "explication": "D'une colle jugée trop faible, mise au point en 1968 par Spencer Silver. Son collègue Art Fry l'utilise pour marquer les pages de son livre de chants sans les abîmer.",
+   "source": {
+    "titre": "Wikipédia, Post-it",
+    "url": "https://fr.wikipedia.org/wiki/Post-it"
+   },
+   "id": "q443"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "difficile",
+   "question": "Quel aliment aurait fondu dans la poche de Percy Spencer, l'inventeur du four à micro-ondes ?",
+   "choix": [
+    "Une glace",
+    "Une barre chocolatée",
+    "Un morceau de beurre",
+    "Un fromage"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Une barre chocolatée aurait fondu alors qu'il travaillait près d'un radar, vers 1945. L'ingénieur américain comprend que les micro-ondes peuvent chauffer les aliments.",
+   "source": {
+    "titre": "Wikipédia, Four à micro-ondes",
+    "url": "https://fr.wikipedia.org/wiki/Four_%C3%A0_micro-ondes"
+   },
+   "id": "q444"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "facile",
+   "question": "Quel appareil permettait aux Français de consulter l'annuaire sur écran dès les années 1980 ?",
+   "choix": [
+    "Le Minitel",
+    "Le Bi-Bop",
+    "Le Tatoo",
+    "Le télex"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le Minitel était prêté gratuitement par la poste et les télécommunications. Des millions de foyers l'ont utilisé, notamment avec le 3615, jusqu'à son arrêt en 2012.",
+   "source": {
+    "titre": "Wikipédia, Minitel",
+    "url": "https://fr.wikipedia.org/wiki/Minitel"
+   },
+   "id": "q445"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "Quel Français dépose en 1974 les premiers brevets de la carte à puce moderne ?",
+   "choix": [
+    "Marcel Bich",
+    "Marcel Dassault",
+    "Louis Pouzin",
+    "Roland Moreno"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Roland Moreno, bricoleur de génie, voit sa carte à mémoire adoptée par les banques et les cabines téléphoniques. Il est mort en 2012.",
+   "source": {
+    "titre": "Wikipédia, Roland Moreno",
+    "url": "https://fr.wikipedia.org/wiki/Roland_Moreno"
+   },
+   "id": "q446"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "Quelles villes relie la première ligne de TGV, ouverte en 1981 ?",
+   "choix": [
+    "Paris et Lille",
+    "Paris et Lyon",
+    "Paris et Bordeaux",
+    "Lyon et Marseille"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Paris et Lyon sont reliées par le premier TGV, inauguré par François Mitterrand. La rame était orange, couleur choisie par le designer Jacques Cooper.",
+   "source": {
+    "titre": "Wikipédia, TGV",
+    "url": "https://fr.wikipedia.org/wiki/TGV"
+   },
+   "id": "q447"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "En quelle année Steve Jobs présente-t-il le premier iPhone ?",
+   "choix": [
+    "2001",
+    "2004",
+    "2007",
+    "2010"
+   ],
+   "bonne_reponse": 2,
+   "explication": "2007 : Steve Jobs le présente en janvier à San Francisco. L'écran tactile remplace presque tous les boutons et change la façon dont on utilise le téléphone.",
+   "source": {
+    "titre": "Wikipédia, IPhone (1re génération)",
+    "url": "https://fr.wikipedia.org/wiki/IPhone_(1re_g%C3%A9n%C3%A9ration)"
+   },
+   "id": "q448"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "facile",
+   "question": "Quelle entreprise a lancé ChatGPT en novembre 2022 ?",
+   "choix": [
+    "OpenAI",
+    "Google",
+    "Apple",
+    "Facebook"
+   ],
+   "bonne_reponse": 0,
+   "explication": "OpenAI, une entreprise américaine, ouvre ChatGPT au public le 30 novembre 2022. Ce robot conversationnel fabrique ses réponses mot après mot et peut se tromper.",
+   "source": {
+    "titre": "Wikipédia, ChatGPT",
+    "url": "https://fr.wikipedia.org/wiki/ChatGPT"
+   },
+   "id": "q449"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "Quel mathématicien britannique aide à percer les codes de la machine allemande Enigma ?",
+   "choix": [
+    "Isaac Newton",
+    "Stephen Hawking",
+    "Charles Babbage",
+    "Alan Turing"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Alan Turing travaille pendant la Seconde Guerre mondiale à Bletchley Park. Pionnier de l'informatique, il est condamné en 1952 pour homosexualité, puis gracié par la reine en 2013.",
+   "source": {
+    "titre": "Wikipédia, Alan Turing",
+    "url": "https://fr.wikipedia.org/wiki/Alan_Turing"
+   },
+   "id": "q450"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "facile",
+   "question": "Quel explosif Alfred Nobel a-t-il inventé ?",
+   "choix": [
+    "La dynamite",
+    "La poudre à canon",
+    "Le TNT",
+    "Le plastic"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La dynamite, brevetée en 1867, fait la fortune du Suédois. Par testament, il consacre cette fortune à la création des prix Nobel, remis depuis 1901.",
+   "source": {
+    "titre": "Wikipédia, Alfred Nobel",
+    "url": "https://fr.wikipedia.org/wiki/Alfred_Nobel"
+   },
+   "id": "q451"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "Quel pays a créé le système de localisation GPS ?",
+   "choix": [
+    "La Russie",
+    "Le Japon",
+    "Les États-Unis",
+    "La France"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les États-Unis développent le GPS à partir de 1973 pour leur armée. L'Europe dispose aujourd'hui de son propre système, Galileo.",
+   "source": {
+    "titre": "Wikipédia, Global Positioning System",
+    "url": "https://fr.wikipedia.org/wiki/Global_Positioning_System"
+   },
+   "id": "q452"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "difficile",
+   "question": "Quelle actrice d'Hollywood a coinventé un système de transmission secrète pendant la Seconde Guerre mondiale ?",
+   "choix": [
+    "Marlene Dietrich",
+    "Hedy Lamarr",
+    "Ava Gardner",
+    "Rita Hayworth"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Hedy Lamarr dépose ce brevet avec le compositeur George Antheil en 1941. Le principe, changer sans cesse de fréquence, a servi plus tard dans les communications sans fil.",
+   "source": {
+    "titre": "Wikipédia, Hedy Lamarr",
+    "url": "https://fr.wikipedia.org/wiki/Hedy_Lamarr"
+   },
+   "id": "q453"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "facile",
+   "question": "Quels pays ont construit ensemble l'avion supersonique Concorde ?",
+   "choix": [
+    "La France et l'Allemagne",
+    "Les États-Unis et le Royaume-Uni",
+    "La France et l'Italie",
+    "La France et le Royaume-Uni"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La France et le Royaume-Uni font voler Concorde pour la première fois en 1969. Il reliait Paris à New York en trois heures et demie environ, jusqu'à son retrait en 2003.",
+   "source": {
+    "titre": "Wikipédia, Concorde (avion)",
+    "url": "https://fr.wikipedia.org/wiki/Concorde_(avion)"
+   },
+   "id": "q454"
   }
  ]
 }
