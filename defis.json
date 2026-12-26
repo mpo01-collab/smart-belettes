@@ -3149,7 +3149,7 @@
    "id": "q071"
   },
   {
-   "theme": "Relations internationales",
+   "theme": "Europe",
    "niveau": "moyen",
    "question": "Lequel de ces pays n'a pas signé le traité de Rome qui crée la Communauté économique européenne en 1957 ?",
    "choix": [
@@ -4517,7 +4517,7 @@
    "id": "q247"
   },
   {
-   "theme": "Politique",
+   "theme": "Europe",
    "niveau": "facile",
    "question": "Combien d'étoiles compte le drapeau européen ?",
    "choix": [
@@ -4895,7 +4895,7 @@
    "id": "q268"
   },
   {
-   "theme": "Relations internationales",
+   "theme": "Europe",
    "niveau": "moyen",
    "question": "Quel traité signé en 1992 a créé l'Union européenne ?",
    "choix": [
@@ -5004,6 +5004,366 @@
    },
    "verifie_le": "2026-12-26",
    "id": "q274"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "facile",
+   "question": "Dans quelle ville se trouve le siège officiel du Parlement européen ?",
+   "choix": [
+    "Bruxelles",
+    "Strasbourg",
+    "Luxembourg",
+    "Genève"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Strasbourg accueille douze sessions plénières par an, où les députés européens débattent et votent. Les commissions parlementaires, elles, se réunissent surtout à Bruxelles.",
+   "source": {
+    "titre": "Wikipédia, Parlement européen",
+    "url": "https://fr.wikipedia.org/wiki/Parlement_europ%C3%A9en"
+   },
+   "id": "q275"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "moyen",
+   "question": "Qui devient en 1979 la première présidente du Parlement européen élu au suffrage universel direct ?",
+   "choix": [
+    "Édith Cresson",
+    "Margaret Thatcher",
+    "Simone Veil",
+    "Nicole Fontaine"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Simone Veil préside le Parlement européen de 1979 à 1982. Rescapée d'Auschwitz et ancienne ministre de la Santé, elle devient un symbole de la réconciliation européenne.",
+   "source": {
+    "titre": "Wikipédia, Simone Veil",
+    "url": "https://fr.wikipedia.org/wiki/Simone_Veil"
+   },
+   "id": "q276"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "moyen",
+   "question": "Quelle institution européenne propose les nouvelles lois de l'Union ?",
+   "choix": [
+    "La Commission européenne",
+    "Le Conseil de l'Europe",
+    "La Banque centrale européenne",
+    "La Cour des comptes européenne"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La Commission européenne propose les textes, que le Parlement et le Conseil de l'Union européenne examinent ensuite. Installée à Bruxelles, elle compte un commissaire par pays membre.",
+   "source": {
+    "titre": "Wikipédia, Commission européenne",
+    "url": "https://fr.wikipedia.org/wiki/Commission_europ%C3%A9enne"
+   },
+   "id": "q277"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "facile",
+   "question": "Dans quelle ville siège la Banque centrale européenne ?",
+   "choix": [
+    "Berlin",
+    "Paris",
+    "Bruxelles",
+    "Francfort"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Francfort, en Allemagne, accueille la Banque centrale européenne. Sa mission principale est de maintenir la stabilité des prix, donc le pouvoir d'achat de l'euro.",
+   "source": {
+    "titre": "Wikipédia, Banque centrale européenne",
+    "url": "https://fr.wikipedia.org/wiki/Banque_centrale_europ%C3%A9enne"
+   },
+   "id": "q278"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "moyen",
+   "question": "Dans quel pays siège la Cour de justice de l'Union européenne ?",
+   "choix": [
+    "La Belgique",
+    "Les Pays-Bas",
+    "Le Luxembourg",
+    "La France"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le Luxembourg accueille cette cour créée en 1952. Elle veille à ce que le droit européen soit appliqué de la même façon dans tous les pays membres, avec un juge par pays.",
+   "source": {
+    "titre": "Toute l'Europe, La Cour de justice de l'Union européenne",
+    "url": "https://www.touteleurope.eu/institutions/la-cour-de-justice-de-l-union-europeenne-cjue/"
+   },
+   "id": "q279"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "facile",
+   "question": "Quel compositeur a écrit la musique de l'hymne européen ?",
+   "choix": [
+    "Mozart",
+    "Beethoven",
+    "Bach",
+    "Verdi"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Beethoven a composé cet air, l'« Ode à la joie », pour le final de sa Neuvième Symphonie. L'hymne européen se joue sans paroles, pour ne favoriser aucune langue.",
+   "source": {
+    "titre": "Toute l'Europe, L'hymne européen",
+    "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/qu-est-ce-que-l-hymne-europeen/"
+   },
+   "id": "q280"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "moyen",
+   "question": "Que commémore la Journée de l'Europe, célébrée le 9 mai ?",
+   "choix": [
+    "La déclaration de Robert Schuman",
+    "La signature du traité de Rome",
+    "La chute du mur de Berlin",
+    "La mise en circulation de l'euro"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La déclaration de Robert Schuman, le 9 mai 1950, propose de mettre en commun le charbon et l'acier français et allemands. Inspirée par Jean Monnet, elle est considérée comme l'acte de naissance de la construction européenne.",
+   "source": {
+    "titre": "Toute l'Europe, La Journée de l'Europe",
+    "url": "https://www.touteleurope.eu/histoire/qu-est-ce-que-la-journee-de-l-europe/"
+   },
+   "id": "q281"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "facile",
+   "question": "Quelle est la devise de l'Union européenne ?",
+   "choix": [
+    "L'union fait la force",
+    "Un pour tous, tous pour un",
+    "Liberté, paix, solidarité",
+    "Unie dans la diversité"
+   ],
+   "bonne_reponse": 3,
+   "explication": "« Unie dans la diversité » est la devise de l'Union depuis 2000. Elle a été choisie lors d'un concours. « L'union fait la force » est la devise de la Belgique.",
+   "source": {
+    "titre": "Union européenne, La devise de l'UE",
+    "url": "https://european-union.europa.eu/principles-countries-history/symbols/eu-motto_fr"
+   },
+   "id": "q282"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "moyen",
+   "question": "Quel programme d'échanges européens, lancé en 1987, porte le nom d'un humaniste néerlandais ?",
+   "choix": [
+    "Galileo",
+    "Erasmus",
+    "Copernicus",
+    "Leonardo"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Erasmus rend hommage à Érasme, humaniste du XVIe siècle qui a beaucoup voyagé en Europe. Onze pays participent au départ à ce programme, qui permet aux étudiants de partir étudier dans un autre pays.",
+   "source": {
+    "titre": "Wikipédia, Erasmus",
+    "url": "https://fr.wikipedia.org/wiki/Erasmus"
+   },
+   "id": "q283"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "facile",
+   "question": "En quelle année les pièces et billets en euros arrivent-ils dans les porte-monnaie ?",
+   "choix": [
+    "1999",
+    "2000",
+    "2002",
+    "2004"
+   ],
+   "bonne_reponse": 2,
+   "explication": "C'est en 2002, le 1er janvier, que les pièces et billets en euros sont mis en circulation. La monnaie existait déjà depuis 1999, mais seulement pour les banques et les paiements sans espèces.",
+   "source": {
+    "titre": "Hérodote, L'arrivée de l'euro",
+    "url": "https://www.herodote.net/1er_janvier_1999_2002-evenement-20020101.php"
+   },
+   "id": "q284"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "difficile",
+   "question": "Combien de pays entrent dans l'Union européenne en 2004, lors de son plus grand élargissement ?",
+   "choix": [
+    "10",
+    "6",
+    "8",
+    "12"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Dix pays rejoignent l'Union en 2004 : Chypre, l'Estonie, la Hongrie, la Lettonie, la Lituanie, Malte, la Pologne, la République tchèque, la Slovaquie et la Slovénie. Huit d'entre eux avaient un régime communiste avant 1989.",
+   "source": {
+    "titre": "Wikipédia, Élargissement de l'Union européenne",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89largissement_de_l%27Union_europ%C3%A9enne"
+   },
+   "id": "q285"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "moyen",
+   "question": "Quel pays rejoint l'Union européenne en juillet 2013 ?",
+   "choix": [
+    "La Serbie",
+    "La Roumanie",
+    "L'Albanie",
+    "La Croatie"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La Croatie devient le 1er juillet 2013 le 28e pays de l'Union. Dix ans plus tard, en janvier 2023, elle adopte l'euro et entre dans l'espace Schengen.",
+   "source": {
+    "titre": "Toute l'Europe, Croatie",
+    "url": "https://www.touteleurope.eu/pays/croatie/"
+   },
+   "id": "q286"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "facile",
+   "question": "Lequel de ces pays n'est pas membre de l'Union européenne ?",
+   "choix": [
+    "La Suède",
+    "La Norvège",
+    "Le Danemark",
+    "La Finlande"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La Norvège n'est pas membre de l'Union européenne. Ses habitants ont refusé l'adhésion par référendum à deux reprises, en 1972 et en 1994.",
+   "source": {
+    "titre": "Wikipédia, Élargissement de l'Union européenne",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89largissement_de_l%27Union_europ%C3%A9enne"
+   },
+   "id": "q287"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "moyen",
+   "question": "Quel pays de l'Union a obtenu le droit de ne pas adopter l'euro ?",
+   "choix": [
+    "Le Danemark",
+    "L'Irlande",
+    "L'Autriche",
+    "Le Portugal"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le Danemark a obtenu cette exception au moment du traité de Maastricht. Il garde sa propre monnaie, la couronne danoise.",
+   "source": {
+    "titre": "Wikipédia, Euro",
+    "url": "https://fr.wikipedia.org/wiki/Euro"
+   },
+   "id": "q288"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "moyen",
+   "question": "Qui élit le chancelier allemand ?",
+   "choix": [
+    "Les citoyens, directement",
+    "Les présidents des Länder",
+    "Les députés du Bundestag",
+    "Le président fédéral seul"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les députés du Bundestag élisent le chancelier à bulletin secret, sur proposition du président fédéral. Les électeurs allemands ne votent donc pas directement pour lui, contrairement aux Français pour leur président.",
+   "source": {
+    "titre": "Bundestag, L'élection du chancelier",
+    "url": "https://www.bundestag.de/fr/parlement/fonctions/chancelier/chancelier-198148"
+   },
+   "id": "q289"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "facile",
+   "question": "Quelle est l'adresse officielle du Premier ministre britannique à Londres ?",
+   "choix": [
+    "221B Baker Street",
+    "Buckingham Palace",
+    "Trafalgar Square",
+    "10 Downing Street"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le 10 Downing Street est à la fois la résidence et le lieu de travail du Premier ministre. La maison a été offerte à Robert Walpole en 1732.",
+   "source": {
+    "titre": "Wikipédia, 10 Downing Street",
+    "url": "https://fr.wikipedia.org/wiki/10_Downing_Street"
+   },
+   "id": "q290"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "difficile",
+   "question": "En Suisse, combien de temps dure le mandat du président de la Confédération ?",
+   "choix": [
+    "Un an",
+    "Quatre ans",
+    "Cinq ans",
+    "Sept ans"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un an seulement : la présidence tourne entre les sept membres du Conseil fédéral, le gouvernement suisse. Le président a surtout un rôle de représentation et reste l'égal de ses collègues.",
+   "source": {
+    "titre": "Wikipédia, Conseil fédéral",
+    "url": "https://fr.wikipedia.org/wiki/Conseil_f%C3%A9d%C3%A9ral_(Suisse)"
+   },
+   "id": "q291"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "moyen",
+   "question": "Dans quel pays la « révolution des Œillets » renverse-t-elle la dictature en 1974 ?",
+   "choix": [
+    "L'Espagne",
+    "Le Portugal",
+    "La Grèce",
+    "L'Italie"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le Portugal se libère le 25 avril 1974 d'une dictature installée depuis 1933. La révolution doit son nom aux œillets que des soldats ont glissés dans le canon de leurs fusils.",
+   "source": {
+    "titre": "Wikipédia, Révolution des Œillets",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_des_%C5%92illets"
+   },
+   "id": "q292"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "moyen",
+   "question": "Lequel de ces pays n'est pas une monarchie ?",
+   "choix": [
+    "La Belgique",
+    "La Suède",
+    "Le Portugal",
+    "Les Pays-Bas"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le Portugal est une république. L'Union européenne compte six monarchies : la Belgique, le Danemark, l'Espagne, le Luxembourg, les Pays-Bas et la Suède. Leurs souverains ont surtout un rôle symbolique.",
+   "source": {
+    "titre": "Toute l'Europe, Les monarchies de l'Union européenne",
+    "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/quelles-sont-les-6-monarchies-de-l-union-europeenne/"
+   },
+   "id": "q293"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "difficile",
+   "question": "Quel Français a présidé la Commission européenne de 1985 à 1995 ?",
+   "choix": [
+    "Jean Monnet",
+    "Valéry Giscard d'Estaing",
+    "Michel Barnier",
+    "Jacques Delors"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Jacques Delors dirige la Commission pendant dix ans. Son nom reste associé au marché unique, au programme Erasmus et à la préparation de l'euro.",
+   "source": {
+    "titre": "Wikipédia, Jacques Delors",
+    "url": "https://fr.wikipedia.org/wiki/Jacques_Delors"
+   },
+   "id": "q294"
   }
  ]
 }
