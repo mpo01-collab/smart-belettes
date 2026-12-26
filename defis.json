@@ -1998,8 +1998,8 @@
      "bonne_reponse": 0,
      "explication": "Créé en 1949, le Conseil de l'Europe est distinct de l'Union européenne et compte 46 États. La Cour siège à Strasbourg et peut être saisie par de simples particuliers.",
      "source": {
-      "titre": "Toute l'Europe, Le Conseil de l'Europe",
-      "url": "https://www.touteleurope.eu/institutions/conseil-europeen-conseil-de-l-ue-conseil-de-l-europe-comment-les-distinguer/"
+      "titre": "Conseil de l'Europe, Ne pas confondre",
+      "url": "https://www.coe.int/fr/web/about-us/do-not-get-confused"
      },
      "id": "q133"
     },
@@ -3201,6 +3201,1809 @@
     "url": "https://fr.wikipedia.org/wiki/Accords_de_Camp_David"
    },
    "id": "q074"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "facile",
+   "question": "Quel roi de France a régné le plus longtemps ?",
+   "choix": [
+    "Louis XIV",
+    "Philippe Auguste",
+    "Saint Louis",
+    "Louis XV"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Roi à 4 ans, en 1643, Louis XIV règne 72 ans, jusqu'en 1715. Il fait de Versailles le centre du pouvoir et de la vie de cour.",
+   "source": {
+    "titre": "Wikipédia, Louis XIV",
+    "url": "https://fr.wikipedia.org/wiki/Louis_XIV"
+   },
+   "id": "q175"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "moyen",
+   "question": "Quel général carthaginois traverse les Alpes avec des éléphants ?",
+   "choix": [
+    "Hamilcar",
+    "Scipion",
+    "Spartacus",
+    "Hannibal"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Hannibal passe les Alpes en 218 avant notre ère pour attaquer Rome par le nord. Il écrase les Romains à Cannes, mais il est finalement battu à Zama par Scipion l'Africain.",
+   "source": {
+    "titre": "Wikipédia, Hannibal Barca",
+    "url": "https://fr.wikipedia.org/wiki/Hannibal_Barca"
+   },
+   "id": "q176"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "facile",
+   "question": "Quel chef gaulois est vaincu par Jules César à Alésia ?",
+   "choix": [
+    "Brennus",
+    "Dumnorix",
+    "Vercingétorix",
+    "Ambiorix"
+   ],
+   "bonne_reponse": 2,
+   "explication": "En 52 avant notre ère, César encercle Alésia et repousse l'armée gauloise venue en renfort. Vercingétorix se rend, puis il est emmené prisonnier à Rome, où il est probablement exécuté.",
+   "source": {
+    "titre": "Wikipédia, Vercingétorix",
+    "url": "https://fr.wikipedia.org/wiki/Vercing%C3%A9torix"
+   },
+   "id": "q177"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "moyen",
+   "question": "Quelle reine de France est guillotinée en octobre 1793 ?",
+   "choix": [
+    "Marie Leszczynska",
+    "Catherine de Médicis",
+    "Marie-Antoinette",
+    "Anne d'Autriche"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Marie-Antoinette meurt neuf mois après Louis XVI. Née archiduchesse d'Autriche, elle était arrivée à Versailles à 14 ans pour épouser le futur roi.",
+   "source": {
+    "titre": "Larousse, Marie-Antoinette",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Marie-Antoinette/131864"
+   },
+   "id": "q178"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "facile",
+   "question": "Où les Alliés débarquent-ils le 6 juin 1944 ?",
+   "choix": [
+    "En Normandie",
+    "Dans le Pas-de-Calais",
+    "En Provence",
+    "En Bretagne"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Plus de 150 000 soldats débarquent ou sont parachutés ce jour-là. L'opération Overlord ouvre un nouveau front à l'ouest, et un second débarquement a lieu en Provence en août.",
+   "source": {
+    "titre": "Wikipédia, Débarquement de Normandie",
+    "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie"
+   },
+   "id": "q179"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "moyen",
+   "question": "Quelle ville antique est ensevelie par l'éruption du Vésuve en 79 ?",
+   "choix": [
+    "Ostie",
+    "Syracuse",
+    "Pompéi",
+    "Paestum"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les cendres ont conservé des maisons, des fresques et même la forme des corps. La ville voisine d'Herculanum a connu le même sort.",
+   "source": {
+    "titre": "Wikipédia, Pompéi",
+    "url": "https://fr.wikipedia.org/wiki/Pomp%C3%A9i"
+   },
+   "id": "q180"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "difficile",
+   "question": "Qui fonde la dynastie des Capétiens en devenant roi en 987 ?",
+   "choix": [
+    "Robert le Fort",
+    "Hugues Capet",
+    "Clovis",
+    "Pépin le Bref"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Hugues Capet est élu par les grands du royaume après la mort du dernier roi carolingien. Ses descendants directs, puis les branches cadettes, règnent sur la France pendant des siècles.",
+   "source": {
+    "titre": "Wikipédia, Hugues Capet",
+    "url": "https://fr.wikipedia.org/wiki/Hugues_Capet"
+   },
+   "id": "q181"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "moyen",
+   "question": "Quel navigateur atteint l'Inde en contournant l'Afrique, en 1498 ?",
+   "choix": [
+    "Bartolomeu Dias",
+    "Marco Polo",
+    "Vasco de Gama",
+    "Christophe Colomb"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le Portugais ouvre ainsi une route maritime directe entre l'Europe et l'Asie. Le Portugal peut alors commercer les épices sans passer par les intermédiaires du Moyen-Orient.",
+   "source": {
+    "titre": "Wikipédia, Vasco de Gama",
+    "url": "https://fr.wikipedia.org/wiki/Vasco_de_Gama"
+   },
+   "id": "q182"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "difficile",
+   "question": "Quel empire avait pour capitale Tenochtitlan ?",
+   "choix": [
+    "L'Empire inca",
+    "L'Empire du Mali",
+    "L'Empire maya",
+    "L'Empire aztèque"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La ville était bâtie sur une île, au milieu d'un lac. Prise par Hernán Cortés en 1521, elle est aujourd'hui recouverte par Mexico.",
+   "source": {
+    "titre": "Wikipédia, Mexico-Tenochtitlan",
+    "url": "https://fr.wikipedia.org/wiki/Mexico-Tenochtitlan"
+   },
+   "id": "q183"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "moyen",
+   "question": "Quel pays Mustafa Kemal Atatürk préside-t-il à partir de 1923 ?",
+   "choix": [
+    "La Turquie",
+    "L'Iran",
+    "L'Égypte",
+    "La Syrie"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Il fonde la république sur les restes de l'Empire ottoman. Il impose l'alphabet latin et la laïcité, et accorde aux femmes le droit de vote.",
+   "source": {
+    "titre": "Wikipédia, Mustafa Kemal Atatürk",
+    "url": "https://fr.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk"
+   },
+   "id": "q184"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "difficile",
+   "question": "Quel mur les Romains construisent-ils au IIe siècle dans le nord de l'île de Grande-Bretagne ?",
+   "choix": [
+    "Le mur d'Aurélien",
+    "Le mur d'Hadrien",
+    "Le mur de Trajan",
+    "Le mur de Servius"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Long de près de 120 kilomètres, il protège la frontière nord de la province de Bretagne. Il est inscrit au patrimoine mondial de l'Unesco.",
+   "source": {
+    "titre": "World History Encyclopedia, Mur d'Hadrien",
+    "url": "https://www.worldhistory.org/trans/fr/1-11580/mur-dhadrien/"
+   },
+   "id": "q185"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "moyen",
+   "question": "Qui a dirigé l'Union soviétique avant sa disparition en 1991 ?",
+   "choix": [
+    "Boris Eltsine",
+    "Nikita Khrouchtchev",
+    "Mikhaïl Gorbatchev",
+    "Léonid Brejnev"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Ses réformes, la « perestroïka » et la « glasnost », ouvrent le pays mais n'empêchent pas son éclatement. Il reçoit le prix Nobel de la paix en 1990.",
+   "source": {
+    "titre": "Wikipédia, Mikhaïl Gorbatchev",
+    "url": "https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Gorbatchev"
+   },
+   "id": "q186"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "facile",
+   "question": "Quel enfant vient de l'astéroïde B 612 ?",
+   "choix": [
+    "Gavroche",
+    "Le Petit Prince",
+    "Poil de Carotte",
+    "Le Petit Nicolas"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Antoine de Saint-Exupéry publie « Le Petit Prince » à New York en 1943, pendant son exil. C'est l'un des livres les plus traduits au monde.",
+   "source": {
+    "titre": "Wikipédia, Le Petit Prince",
+    "url": "https://fr.wikipedia.org/wiki/Le_Petit_Prince"
+   },
+   "id": "q187"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "facile",
+   "question": "Quel auteur a écrit « Le Malade imaginaire » ?",
+   "choix": [
+    "Corneille",
+    "Racine",
+    "Molière",
+    "Marivaux"
+   ],
+   "bonne_reponse": 2,
+   "explication": "C'est la dernière pièce de Molière. En février 1673, il est pris d'un malaise pendant la quatrième représentation et meurt chez lui quelques heures plus tard.",
+   "source": {
+    "titre": "Wikipédia, Le Malade imaginaire",
+    "url": "https://fr.wikipedia.org/wiki/Le_Malade_imaginaire"
+   },
+   "id": "q188"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "moyen",
+   "question": "Quel roman de Cervantes raconte l'histoire d'un homme qui se prend pour un chevalier ?",
+   "choix": [
+    "La Célestine",
+    "Le Cid",
+    "Lazarillo de Tormes",
+    "Don Quichotte"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Publié en deux parties, en 1605 et 1615, il est souvent considéré comme le premier roman moderne. L'expression « se battre contre des moulins à vent » en est tirée.",
+   "source": {
+    "titre": "Wikipédia, Don Quichotte",
+    "url": "https://fr.wikipedia.org/wiki/Don_Quichotte"
+   },
+   "id": "q189"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "moyen",
+   "question": "Quelle autrice a créé le détective Hercule Poirot ?",
+   "choix": [
+    "Agatha Christie",
+    "Patricia Highsmith",
+    "P. D. James",
+    "Mary Higgins Clark"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le détective belge apparaît en 1920 dans « La Mystérieuse Affaire de Styles ». Agatha Christie a aussi imaginé Miss Marple et le roman « Ils étaient dix ».",
+   "source": {
+    "titre": "Wikipédia, Hercule Poirot",
+    "url": "https://fr.wikipedia.org/wiki/Hercule_Poirot"
+   },
+   "id": "q190"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "facile",
+   "question": "Quelle famille ennemie s'oppose aux Capulet dans « Roméo et Juliette » ?",
+   "choix": [
+    "Les Borgia",
+    "Les Montaigu",
+    "Les Sforza",
+    "Les Médicis"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Shakespeare situe cette tragédie à Vérone. Il s'inspire d'un récit italien déjà connu à son époque.",
+   "source": {
+    "titre": "Wikipédia, Roméo et Juliette",
+    "url": "https://fr.wikipedia.org/wiki/Rom%C3%A9o_et_Juliette"
+   },
+   "id": "q191"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "moyen",
+   "question": "Quel pseudonyme a pris l'écrivaine Aurore Dupin ?",
+   "choix": [
+    "Colette",
+    "Gyp",
+    "George Sand",
+    "Daniel Stern"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Autrice de « La Mare au diable » et de « La Petite Fadette », George Sand défend aussi la liberté des femmes. Sa liaison avec Chopin dure une dizaine d'années.",
+   "source": {
+    "titre": "Wikipédia, George Sand",
+    "url": "https://fr.wikipedia.org/wiki/George_Sand"
+   },
+   "id": "q192"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "difficile",
+   "question": "Quel écrivain a obtenu deux fois le prix Goncourt, la seconde sous le nom d'Émile Ajar ?",
+   "choix": [
+    "Joseph Kessel",
+    "Michel Tournier",
+    "Boris Vian",
+    "Romain Gary"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Il le reçoit en 1956 pour « Les Racines du ciel », puis en 1975 pour « La Vie devant soi ». Le secret n'est révélé qu'après sa mort.",
+   "source": {
+    "titre": "Wikipédia, Romain Gary",
+    "url": "https://fr.wikipedia.org/wiki/Romain_Gary"
+   },
+   "id": "q193"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "moyen",
+   "question": "Quelle autrice française a reçu le prix Nobel de littérature en 2022 ?",
+   "choix": [
+    "Marie NDiaye",
+    "Annie Ernaux",
+    "Leïla Slimani",
+    "Virginie Despentes"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Dans « La Place » ou « Les Années », elle part de sa propre vie pour raconter une époque et un milieu social. Elle est la première Française à recevoir ce prix en littérature.",
+   "source": {
+    "titre": "Wikipédia, Annie Ernaux",
+    "url": "https://fr.wikipedia.org/wiki/Annie_Ernaux"
+   },
+   "id": "q194"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "difficile",
+   "question": "Dans « La Métamorphose » de Kafka, que découvre Gregor Samsa à son réveil ?",
+   "choix": [
+    "Il est devenu vieux",
+    "Il a perdu la mémoire",
+    "Il est devenu un insecte",
+    "Il est devenu invisible"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Publiée en 1915, cette histoire raconte comment sa famille se détourne peu à peu de lui. Kafka vivait à Prague et écrivait en allemand.",
+   "source": {
+    "titre": "Wikipédia, La Métamorphose",
+    "url": "https://fr.wikipedia.org/wiki/La_M%C3%A9tamorphose"
+   },
+   "id": "q195"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "moyen",
+   "question": "Quel poète a écrit « Le Bateau ivre » à 16 ans ?",
+   "choix": [
+    "Paul Verlaine",
+    "Stéphane Mallarmé",
+    "Alfred de Musset",
+    "Arthur Rimbaud"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Rimbaud écrit ce poème en 1871, sans avoir encore vu la mer. Il abandonne la poésie vers 20 ans et finit sa vie comme négociant en Afrique et en Arabie.",
+   "source": {
+    "titre": "Wikipédia, Arthur Rimbaud",
+    "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+   },
+   "id": "q196"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "difficile",
+   "question": "Quel roman de Marguerite Duras a reçu le prix Goncourt en 1984 ?",
+   "choix": [
+    "Moderato cantabile",
+    "L'Amant",
+    "Un barrage contre le Pacifique",
+    "La Douleur"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Elle y évoque son adolescence en Indochine et sa liaison avec un homme riche plus âgé qu'elle. Jean-Jacques Annaud en a tiré un film en 1992.",
+   "source": {
+    "titre": "Larousse, L'Amant",
+    "url": "https://www.larousse.fr/encyclopedie/oeuvre/Amant/103490"
+   },
+   "id": "q197"
+  },
+  {
+   "theme": "Art",
+   "niveau": "facile",
+   "question": "Qui a peint « La Joconde » ?",
+   "choix": [
+    "Le Caravage",
+    "Léonard de Vinci",
+    "Michel-Ange",
+    "Raphaël"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le portrait est sans doute celui de Lisa Gherardini, épouse d'un marchand florentin. Son vol au Louvre, en 1911, a beaucoup contribué à sa célébrité.",
+   "source": {
+    "titre": "Wikipédia, La Joconde",
+    "url": "https://fr.wikipedia.org/wiki/La_Joconde"
+   },
+   "id": "q198"
+  },
+  {
+   "theme": "Art",
+   "niveau": "facile",
+   "question": "Quelle fleur Claude Monet a-t-il peinte dans environ 250 tableaux de son jardin de Giverny ?",
+   "choix": [
+    "Le tournesol",
+    "La rose",
+    "L'iris",
+    "Le nymphéa"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Monet a lui-même fait aménager l'étang qu'il peignait. Les plus grands panneaux sont présentés au musée de l'Orangerie, à Paris.",
+   "source": {
+    "titre": "Wikipédia, Les Nymphéas",
+    "url": "https://fr.wikipedia.org/wiki/Les_Nymph%C3%A9as"
+   },
+   "id": "q199"
+  },
+  {
+   "theme": "Art",
+   "niveau": "moyen",
+   "question": "Quel mouvement Picasso et Braque ont-ils lancé vers 1907 ?",
+   "choix": [
+    "Le fauvisme",
+    "Le cubisme",
+    "Le futurisme",
+    "Le surréalisme"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les cubistes montrent un objet sous plusieurs angles à la fois et le décomposent en formes géométriques. « Les Demoiselles d'Avignon », de Picasso, en est souvent vu comme le point de départ.",
+   "source": {
+    "titre": "Wikipédia, Cubisme",
+    "url": "https://fr.wikipedia.org/wiki/Cubisme"
+   },
+   "id": "q200"
+  },
+  {
+   "theme": "Art",
+   "niveau": "moyen",
+   "question": "Quelle artiste a créé les araignées géantes appelées « Maman » ?",
+   "choix": [
+    "Germaine Richier",
+    "Louise Bourgeois",
+    "Niki de Saint Phalle",
+    "Annette Messager"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'araignée représente pour elle sa mère, qui restaurait des tapisseries. La sculpture mesure environ 9 mètres de haut, et l'une d'elles se dresse devant le musée Guggenheim de Bilbao.",
+   "source": {
+    "titre": "Musée Guggenheim Bilbao, Maman",
+    "url": "https://guggenheim-bilbao.eus/en/learn/schools/teachers-guides/maman"
+   },
+   "id": "q201"
+  },
+  {
+   "theme": "Art",
+   "niveau": "difficile",
+   "question": "Quel tableau d'Édouard Manet fait scandale au Salon de 1865 ?",
+   "choix": [
+    "Un bar aux Folies Bergère",
+    "Le Balcon",
+    "Le Fifre",
+    "Olympia"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Manet y peint une femme nue qui regarde le spectateur en face, sans prétexte mythologique. Le tableau est aujourd'hui au musée d'Orsay.",
+   "source": {
+    "titre": "Wikipédia, Olympia",
+    "url": "https://fr.wikipedia.org/wiki/Olympia_(Manet)"
+   },
+   "id": "q202"
+  },
+  {
+   "theme": "Art",
+   "niveau": "facile",
+   "question": "Quelle Vénus sans bras est exposée au Louvre ?",
+   "choix": [
+    "La Vénus d'Arles",
+    "La Vénus de Milo",
+    "La Vénus de Willendorf",
+    "La Vénus de Médicis"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Cette statue grecque, sculptée au IIe siècle avant notre ère, a été découverte en 1820 sur l'île de Milo. On ignore toujours la position exacte de ses bras.",
+   "source": {
+    "titre": "Wikipédia, Vénus de Milo",
+    "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_de_Milo"
+   },
+   "id": "q203"
+  },
+  {
+   "theme": "Art",
+   "niveau": "moyen",
+   "question": "Quel artiste américain a peint des boîtes de soupe Campbell ?",
+   "choix": [
+    "Roy Lichtenstein",
+    "Keith Haring",
+    "Jasper Johns",
+    "Andy Warhol"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Warhol expose 32 toiles en 1962, une par variété de soupe. Figure du pop art, il transforme les objets de consommation et les vedettes en œuvres d'art.",
+   "source": {
+    "titre": "Wikipédia, Andy Warhol",
+    "url": "https://fr.wikipedia.org/wiki/Andy_Warhol"
+   },
+   "id": "q204"
+  },
+  {
+   "theme": "Art",
+   "niveau": "moyen",
+   "question": "Quel architecte a conçu la pyramide du Louvre ?",
+   "choix": [
+    "Jean Nouvel",
+    "Ieoh Ming Pei",
+    "Renzo Piano",
+    "Norman Foster"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Très critiquée au départ, la pyramide de verre est inaugurée en 1989. L'architecte sino-américain a aussi dessiné une aile de la National Gallery de Washington.",
+   "source": {
+    "titre": "Wikipédia, Ieoh Ming Pei",
+    "url": "https://fr.wikipedia.org/wiki/Ieoh_Ming_Pei"
+   },
+   "id": "q205"
+  },
+  {
+   "theme": "Art",
+   "niveau": "moyen",
+   "question": "Quel peintre hollandais a réalisé « La Ronde de nuit » ?",
+   "choix": [
+    "Frans Hals",
+    "Johannes Vermeer",
+    "Rembrandt",
+    "Jan Steen"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Peint en 1642, ce portrait de miliciens est au Rijksmuseum d'Amsterdam. La scène se passe en réalité de jour : la toile s'est assombrie avec le temps, d'où son surnom.",
+   "source": {
+    "titre": "Wikipédia, La Ronde de nuit",
+    "url": "https://fr.wikipedia.org/wiki/La_Ronde_de_nuit"
+   },
+   "id": "q206"
+  },
+  {
+   "theme": "Art",
+   "niveau": "moyen",
+   "question": "Quel peintre japonais a créé « La Grande Vague de Kanagawa » ?",
+   "choix": [
+    "Hokusai",
+    "Hiroshige",
+    "Utamaro",
+    "Kuniyoshi"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Cette estampe du début des années 1830 appartient à la série des « Trente-six vues du mont Fuji ». Les estampes japonaises ont beaucoup inspiré Monet et Van Gogh.",
+   "source": {
+    "titre": "Wikipédia, La Grande Vague de Kanagawa",
+    "url": "https://fr.wikipedia.org/wiki/La_Grande_Vague_de_Kanagawa"
+   },
+   "id": "q207"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "facile",
+   "question": "Quel film raconte l'histoire d'une serveuse de Montmartre qui aide les autres en secret ?",
+   "choix": [
+    "Le Fabuleux Destin d'Amélie Poulain",
+    "Paris, je t'aime",
+    "Chacun cherche son chat",
+    "Le Dernier Métro"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Jean-Pierre Jeunet réalise ce film sorti en 2001, avec Audrey Tautou. La musique de Yann Tiersen a contribué à son immense succès.",
+   "source": {
+    "titre": "Larousse, Le Fabuleux Destin d'Amélie Poulain",
+    "url": "https://www.larousse.fr/encyclopedie/film/le_Fabuleux_Destin_dAm%C3%A9lie_Poulain/4148"
+   },
+   "id": "q208"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "facile",
+   "question": "Qui a réalisé « E.T. » et « Jurassic Park » ?",
+   "choix": [
+    "James Cameron",
+    "Steven Spielberg",
+    "Robert Zemeckis",
+    "George Lucas"
+   ],
+   "bonne_reponse": 1,
+   "explication": "« Jurassic Park » sort en 1993, la même année que « La Liste de Schindler ». Ce dernier film lui vaut son premier Oscar du meilleur réalisateur.",
+   "source": {
+    "titre": "Wikipédia, Steven Spielberg",
+    "url": "https://fr.wikipedia.org/wiki/Steven_Spielberg"
+   },
+   "id": "q209"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "moyen",
+   "question": "Quel réalisateur a tourné « 2001, l'Odyssée de l'espace » ?",
+   "choix": [
+    "Andreï Tarkovski",
+    "Ridley Scott",
+    "George Lucas",
+    "Stanley Kubrick"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Sorti en 1968, un an avant les premiers pas sur la Lune, le film a été écrit avec Arthur C. Clarke. L'ordinateur de bord, HAL 9000, y devient une menace.",
+   "source": {
+    "titre": "Cinémathèque française, 2001 : l'Odyssée de l'espace",
+    "url": "https://www.cinematheque.fr/film/2001-l-odyssee-de-l-espace-54223"
+   },
+   "id": "q210"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "moyen",
+   "question": "Quelle actrice joue dans « Et Dieu… créa la femme », en 1956 ?",
+   "choix": [
+    "Simone Signoret",
+    "Catherine Deneuve",
+    "Jeanne Moreau",
+    "Brigitte Bardot"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le film de Roger Vadim, tourné à Saint-Tropez, fait d'elle une vedette mondiale. Elle arrête le cinéma en 1973 et se consacre ensuite à la défense des animaux.",
+   "source": {
+    "titre": "Wikipédia, Brigitte Bardot",
+    "url": "https://fr.wikipedia.org/wiki/Brigitte_Bardot"
+   },
+   "id": "q211"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "moyen",
+   "question": "Qui a réalisé « Les Enfants du paradis » pendant l'Occupation ?",
+   "choix": [
+    "Marcel Carné",
+    "Julien Duvivier",
+    "Jean Renoir",
+    "René Clair"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le scénario et les dialogues sont de Jacques Prévert. Sorti en 1945, le film réunit Arletty et Jean-Louis Barrault dans le Paris théâtral du XIXe siècle.",
+   "source": {
+    "titre": "Wikipédia, Les Enfants du paradis",
+    "url": "https://fr.wikipedia.org/wiki/Les_Enfants_du_paradis"
+   },
+   "id": "q212"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "moyen",
+   "question": "Quel film muet français a reçu l'Oscar du meilleur film en 2012 ?",
+   "choix": [
+    "Hugo Cabret",
+    "The Artist",
+    "Intouchables",
+    "La Môme"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Michel Hazanavicius y rend hommage au Hollywood des années 1920. Jean Dujardin est le premier acteur français à recevoir l'Oscar du meilleur acteur.",
+   "source": {
+    "titre": "Wikipédia, The Artist",
+    "url": "https://fr.wikipedia.org/wiki/The_Artist"
+   },
+   "id": "q213"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "difficile",
+   "question": "Quel cinéaste russe a réalisé « Le Cuirassé Potemkine » ?",
+   "choix": [
+    "Sergueï Eisenstein",
+    "Dziga Vertov",
+    "Vsevolod Poudovkine",
+    "Andreï Tarkovski"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Sorti en 1925, le film raconte une mutinerie de 1905. La scène du landau dévalant les escaliers d'Odessa a été reprise par de nombreux cinéastes.",
+   "source": {
+    "titre": "Wikipédia, Le Cuirassé Potemkine",
+    "url": "https://fr.wikipedia.org/wiki/Le_Cuirass%C3%A9_Potemkine"
+   },
+   "id": "q214"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "facile",
+   "question": "Quel acteur incarne le parrain Vito Corleone dans « Le Parrain », en 1972 ?",
+   "choix": [
+    "James Caan",
+    "Robert De Niro",
+    "Marlon Brando",
+    "Al Pacino"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Marlon Brando reçoit l'Oscar pour ce rôle mais le refuse, pour protester contre la façon dont Hollywood traite les Amérindiens. Robert De Niro joue Vito jeune dans le deuxième volet.",
+   "source": {
+    "titre": "Wikipédia, Marlon Brando",
+    "url": "https://fr.wikipedia.org/wiki/Marlon_Brando"
+   },
+   "id": "q215"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "facile",
+   "question": "Quel est le premier long métrage d'animation de Walt Disney ?",
+   "choix": [
+    "Fantasia",
+    "Blanche-Neige et les Sept Nains",
+    "Pinocchio",
+    "Cendrillon"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Sorti en 1937, le film était surnommé « la folie de Disney » avant son triomphe. Walt Disney reçoit pour lui un Oscar d'honneur particulier : une grande statuette et sept petites.",
+   "source": {
+    "titre": "RTBF, Les 85 ans de Blanche-Neige",
+    "url": "https://www.rtbf.be/article/un-jour-son-prince-est-venu-c-etait-il-y-a-85-ans-11127724"
+   },
+   "id": "q216"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "difficile",
+   "question": "Quelle réalisatrice est la première à avoir reçu l'Oscar de la meilleure réalisation ?",
+   "choix": [
+    "Chloé Zhao",
+    "Jane Campion",
+    "Sofia Coppola",
+    "Kathryn Bigelow"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Elle l'obtient en 2010 pour « Démineurs », qui suit une équipe de déminage en Irak. Le film remporte aussi l'Oscar du meilleur film.",
+   "source": {
+    "titre": "Wikipédia, Kathryn Bigelow",
+    "url": "https://fr.wikipedia.org/wiki/Kathryn_Bigelow"
+   },
+   "id": "q217"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "facile",
+   "question": "Quelle est la capitale du Brésil ?",
+   "choix": [
+    "Salvador",
+    "Rio de Janeiro",
+    "Brasilia",
+    "São Paulo"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Construite en quelques années au centre du pays, Brasilia devient la capitale en 1960. Ses bâtiments d'Oscar Niemeyer lui valent d'être inscrite au patrimoine mondial.",
+   "source": {
+    "titre": "Wikipédia, Brasilia",
+    "url": "https://fr.wikipedia.org/wiki/Brasilia"
+   },
+   "id": "q218"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "facile",
+   "question": "Quel est le plus haut sommet des Alpes ?",
+   "choix": [
+    "Le mont Blanc",
+    "Le Cervin",
+    "Le mont Rose",
+    "La Barre des Écrins"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Il culmine à un peu plus de 4 800 mètres, une altitude qui varie avec l'épaisseur de sa calotte de glace. Il est gravi pour la première fois en 1786 par Jacques Balmat et Michel Paccard.",
+   "source": {
+    "titre": "Wikipédia, Mont Blanc",
+    "url": "https://fr.wikipedia.org/wiki/Mont_Blanc"
+   },
+   "id": "q219"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "facile",
+   "question": "Dans quel pays se trouve le Machu Picchu ?",
+   "choix": [
+    "La Bolivie",
+    "Le Pérou",
+    "L'Équateur",
+    "Le Chili"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Cette cité inca du XVe siècle est perchée à plus de 2 400 mètres d'altitude. Elle est devenue mondialement connue après l'expédition de Hiram Bingham en 1911.",
+   "source": {
+    "titre": "Wikipédia, Machu Picchu",
+    "url": "https://fr.wikipedia.org/wiki/Machu_Picchu"
+   },
+   "id": "q220"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "moyen",
+   "question": "Quel canal relie l'Atlantique et le Pacifique ?",
+   "choix": [
+    "Le canal de Panama",
+    "Le canal de Kiel",
+    "Le canal de Corinthe",
+    "Le canal de Suez"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Ouvert en 1914, il évite aux navires de contourner l'Amérique du Sud. Des écluses hissent les bateaux jusqu'à un lac situé à 26 mètres au-dessus de la mer.",
+   "source": {
+    "titre": "Wikipédia, Canal de Panama",
+    "url": "https://fr.wikipedia.org/wiki/Canal_de_Panama"
+   },
+   "id": "q221"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "moyen",
+   "question": "Quelle est la plus grande île de la Méditerranée ?",
+   "choix": [
+    "La Sicile",
+    "La Crète",
+    "La Corse",
+    "La Sardaigne"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La Sicile est séparée de l'Italie continentale par le détroit de Messine. L'Etna, l'un des volcans les plus actifs du monde, y dépasse 3 000 mètres.",
+   "source": {
+    "titre": "Wikipédia, Sicile",
+    "url": "https://fr.wikipedia.org/wiki/Sicile"
+   },
+   "id": "q222"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "moyen",
+   "question": "Quelle est la capitale de la Turquie ?",
+   "choix": [
+    "Ankara",
+    "Izmir",
+    "Antalya",
+    "Istanbul"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Ankara devient la capitale en 1923, à la place d'Istanbul, pourtant plus grande. Sa position centrale la rendait plus facile à défendre.",
+   "source": {
+    "titre": "Wikipédia, Ankara",
+    "url": "https://fr.wikipedia.org/wiki/Ankara"
+   },
+   "id": "q223"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "difficile",
+   "question": "Quel est le pays le plus vaste d'Afrique ?",
+   "choix": [
+    "La Libye",
+    "La République démocratique du Congo",
+    "Le Soudan",
+    "L'Algérie"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'Algérie s'étend sur près de 2,4 millions de km², en grande partie dans le Sahara. Elle occupe la première place depuis la partition du Soudan, en 2011.",
+   "source": {
+    "titre": "Wikipédia, Algérie",
+    "url": "https://fr.wikipedia.org/wiki/Alg%C3%A9rie"
+   },
+   "id": "q224"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "moyen",
+   "question": "Quel massif montagneux marque une limite traditionnelle entre l'Europe et l'Asie ?",
+   "choix": [
+    "L'Altaï",
+    "Les Carpates",
+    "L'Oural",
+    "L'Himalaya"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Cette chaîne s'étire du nord au sud de la Russie sur plus de 2 000 kilomètres. Elle est ancienne et peu élevée : son plus haut sommet n'atteint pas 1 900 mètres.",
+   "source": {
+    "titre": "Wikipédia, Oural",
+    "url": "https://fr.wikipedia.org/wiki/Oural"
+   },
+   "id": "q225"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "difficile",
+   "question": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "choix": [
+    "Hamilton",
+    "Auckland",
+    "Wellington",
+    "Christchurch"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Wellington remplace Auckland comme capitale en 1865, car elle est plus centrale. Elle se trouve à la pointe sud de l'île du Nord.",
+   "source": {
+    "titre": "Wikipédia, Wellington",
+    "url": "https://fr.wikipedia.org/wiki/Wellington"
+   },
+   "id": "q226"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "difficile",
+   "question": "Quel est le département français le plus vaste ?",
+   "choix": [
+    "La Guyane",
+    "La Gironde",
+    "Les Landes",
+    "La Dordogne"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La Guyane couvre environ 84 000 km², dont l'essentiel est recouvert par la forêt amazonienne. En métropole, la Gironde arrive en tête avec environ 10 000 km².",
+   "source": {
+    "titre": "Wikipédia, Guyane",
+    "url": "https://fr.wikipedia.org/wiki/Guyane"
+   },
+   "id": "q227"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "moyen",
+   "question": "Quelle mer sépare l'Arabie de l'Afrique ?",
+   "choix": [
+    "La mer Caspienne",
+    "La mer d'Oman",
+    "La mer Noire",
+    "La mer Rouge"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Elle s'élargit très lentement, car deux plaques terrestres s'y écartent. Le détroit de Bab el-Mandeb la relie au golfe d'Aden.",
+   "source": {
+    "titre": "Wikipédia, Mer Rouge",
+    "url": "https://fr.wikipedia.org/wiki/Mer_Rouge"
+   },
+   "id": "q228"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "facile",
+   "question": "Quelle ville italienne est bâtie sur plus de cent îlots ?",
+   "choix": [
+    "Gênes",
+    "Venise",
+    "Trieste",
+    "Naples"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Ses bâtiments reposent sur des pieux de bois enfoncés dans la vase. Venise fut pendant des siècles une grande république marchande, dirigée par un doge.",
+   "source": {
+    "titre": "Wikipédia, Venise",
+    "url": "https://fr.wikipedia.org/wiki/Venise"
+   },
+   "id": "q229"
+  },
+  {
+   "theme": "Science",
+   "niveau": "facile",
+   "question": "Quelle planète est la plus grosse du système solaire ?",
+   "choix": [
+    "Neptune",
+    "Saturne",
+    "Jupiter",
+    "Uranus"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Jupiter est plus de deux fois plus massive que toutes les autres planètes réunies. Galilée a découvert ses quatre plus grandes lunes en 1610.",
+   "source": {
+    "titre": "Wikipédia, Jupiter",
+    "url": "https://fr.wikipedia.org/wiki/Jupiter_(plan%C3%A8te)"
+   },
+   "id": "q230"
+  },
+  {
+   "theme": "Science",
+   "niveau": "facile",
+   "question": "Qui est le premier homme à avoir marché sur la Lune ?",
+   "choix": [
+    "Neil Armstrong",
+    "Michael Collins",
+    "Youri Gagarine",
+    "Buzz Aldrin"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Il pose le pied sur la Lune en juillet 1969, lors de la mission Apollo 11. Buzz Aldrin le rejoint, tandis que Michael Collins reste en orbite.",
+   "source": {
+    "titre": "Wikipédia, Neil Armstrong",
+    "url": "https://fr.wikipedia.org/wiki/Neil_Armstrong"
+   },
+   "id": "q231"
+  },
+  {
+   "theme": "Science",
+   "niveau": "facile",
+   "question": "Quelle est la formule chimique de l'eau ?",
+   "choix": [
+    "O₂",
+    "CO₂",
+    "H₂O",
+    "NaCl"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Une molécule d'eau réunit deux atomes d'hydrogène et un atome d'oxygène. Fait rare, l'eau est moins dense une fois gelée : c'est pourquoi les glaçons flottent.",
+   "source": {
+    "titre": "Wikipédia, Eau",
+    "url": "https://fr.wikipedia.org/wiki/Eau"
+   },
+   "id": "q232"
+  },
+  {
+   "theme": "Science",
+   "niveau": "moyen",
+   "question": "Quel savant a établi la formule E = mc² ?",
+   "choix": [
+    "Max Planck",
+    "Niels Bohr",
+    "Albert Einstein",
+    "Isaac Newton"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Il la publie en 1905 : la masse est une forme d'énergie. Son prix Nobel récompense pourtant un autre travail, sur l'effet photoélectrique.",
+   "source": {
+    "titre": "Wikipédia, Albert Einstein",
+    "url": "https://fr.wikipedia.org/wiki/Albert_Einstein"
+   },
+   "id": "q233"
+  },
+  {
+   "theme": "Science",
+   "niveau": "moyen",
+   "question": "Quel astronome a placé le Soleil au centre du monde dans un livre publié en 1543 ?",
+   "choix": [
+    "Galilée",
+    "Tycho Brahe",
+    "Nicolas Copernic",
+    "Johannes Kepler"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le chanoine polonais fait paraître son ouvrage l'année de sa mort. Galilée défendra ses idées au siècle suivant et sera condamné par l'Église en 1633.",
+   "source": {
+    "titre": "Wikipédia, Nicolas Copernic",
+    "url": "https://fr.wikipedia.org/wiki/Nicolas_Copernic"
+   },
+   "id": "q234"
+  },
+  {
+   "theme": "Science",
+   "niveau": "moyen",
+   "question": "Quel est le groupe sanguin dit « donneur universel » pour les globules rouges ?",
+   "choix": [
+    "O négatif",
+    "B négatif",
+    "A positif",
+    "AB positif"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Ces globules rouges ne portent ni antigène A, ni B, ni Rhésus D, et peuvent être donnés à presque tout le monde. Karl Landsteiner a découvert les groupes ABO au début du XXe siècle.",
+   "source": {
+    "titre": "Wikipédia, Groupe sanguin",
+    "url": "https://fr.wikipedia.org/wiki/Groupe_sanguin"
+   },
+   "id": "q235"
+  },
+  {
+   "theme": "Science",
+   "niveau": "moyen",
+   "question": "Quel est l'os le plus long du corps humain ?",
+   "choix": [
+    "L'humérus",
+    "La fibula",
+    "Le tibia",
+    "Le fémur"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'os de la cuisse représente environ un quart de la taille d'une personne. C'est pourquoi les archéologues s'en servent pour estimer la taille d'un squelette.",
+   "source": {
+    "titre": "Wikipédia, Fémur",
+    "url": "https://fr.wikipedia.org/wiki/F%C3%A9mur"
+   },
+   "id": "q236"
+  },
+  {
+   "theme": "Science",
+   "niveau": "moyen",
+   "question": "Quelle mathématicienne écrit au XIXe siècle ce qui est vu comme le premier programme informatique ?",
+   "choix": [
+    "Sophie Germain",
+    "Émilie du Châtelet",
+    "Grace Hopper",
+    "Ada Lovelace"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Fille du poète Lord Byron, elle travaille en 1843 sur la machine analytique imaginée par Charles Babbage. Le langage de programmation Ada porte son nom.",
+   "source": {
+    "titre": "Wikipédia, Ada Lovelace",
+    "url": "https://fr.wikipedia.org/wiki/Ada_Lovelace"
+   },
+   "id": "q237"
+  },
+  {
+   "theme": "Science",
+   "niveau": "facile",
+   "question": "Quel animal est le plus gros ayant jamais existé, selon les connaissances actuelles ?",
+   "choix": [
+    "La baleine bleue",
+    "Le mammouth laineux",
+    "Le mégalodon",
+    "L'argentinosaure"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Une baleine bleue peut atteindre une trentaine de mètres et peser plus de 150 tonnes. Elle se nourrit pourtant surtout de krill, de minuscules crustacés.",
+   "source": {
+    "titre": "Wikipédia, Baleine bleue",
+    "url": "https://fr.wikipedia.org/wiki/Baleine_bleue"
+   },
+   "id": "q238"
+  },
+  {
+   "theme": "Science",
+   "niveau": "difficile",
+   "question": "Quelle couche de l'atmosphère contient la plus grande partie de l'ozone ?",
+   "choix": [
+    "La stratosphère",
+    "La troposphère",
+    "La mésosphère",
+    "La thermosphère"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'ozone y filtre une grande partie des rayons ultraviolets du Soleil. Le protocole de Montréal, signé en 1987, a permis de réduire les gaz qui le détruisaient.",
+   "source": {
+    "titre": "Gouvernement du Canada, La couche d'ozone",
+    "url": "https://www.canada.ca/fr/environnement-changement-climatique/services/pollution-atmospherique/enjeux/couche-ozone/appauvrissement-consequences/a-propos.html"
+   },
+   "id": "q239"
+  },
+  {
+   "theme": "Science",
+   "niveau": "difficile",
+   "question": "Quel médecin a montré en 1847 que se laver les mains évitait des décès à la maternité ?",
+   "choix": [
+    "Edward Jenner",
+    "Joseph Lister",
+    "Ignace Semmelweis",
+    "Robert Koch"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Ce médecin hongrois travaillait à Vienne, où la fièvre puerpérale tuait de nombreuses accouchées. Ses confrères ont longtemps rejeté ses conclusions.",
+   "source": {
+    "titre": "Wikipédia, Ignace Philippe Semmelweis",
+    "url": "https://fr.wikipedia.org/wiki/Ignace_Philippe_Semmelweis"
+   },
+   "id": "q240"
+  },
+  {
+   "theme": "Science",
+   "niveau": "facile",
+   "question": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+   "choix": [
+    "Le méthane",
+    "L'hydrogène",
+    "Le dioxyde de carbone",
+    "L'azote"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Avec l'eau et la lumière, elles en font des sucres et rejettent de l'oxygène. C'est la chlorophylle, le pigment vert des feuilles, qui capte la lumière.",
+   "source": {
+    "titre": "Wikipédia, Photosynthèse",
+    "url": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se"
+   },
+   "id": "q241"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "facile",
+   "question": "Quel est le jour de la fête nationale française ?",
+   "choix": [
+    "Le 8 mai",
+    "Le 1er mai",
+    "Le 11 novembre",
+    "Le 14 juillet"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La date rappelle la prise de la Bastille, en 1789, et la Fête de la Fédération, en 1790. Elle devient fête nationale par une loi de 1880.",
+   "source": {
+    "titre": "Wikipédia, Fête nationale française",
+    "url": "https://fr.wikipedia.org/wiki/F%C3%AAte_nationale_fran%C3%A7aise"
+   },
+   "id": "q242"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "facile",
+   "question": "Où siège le Sénat français ?",
+   "choix": [
+    "Au Palais-Royal",
+    "Au palais Bourbon",
+    "Au palais de l'Élysée",
+    "Au palais du Luxembourg"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le palais a été construit au XVIIe siècle pour Marie de Médicis. L'Assemblée nationale, elle, siège au palais Bourbon.",
+   "source": {
+    "titre": "Wikipédia, Palais du Luxembourg",
+    "url": "https://fr.wikipedia.org/wiki/Palais_du_Luxembourg"
+   },
+   "id": "q243"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "moyen",
+   "question": "Quel président de la République a exercé le plus long mandat sous la Ve République ?",
+   "choix": [
+    "Valéry Giscard d'Estaing",
+    "Jacques Chirac",
+    "Charles de Gaulle",
+    "François Mitterrand"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Élu en 1981 puis réélu en 1988, il est resté quatorze ans à l'Élysée. Il était le premier président socialiste de la Ve République.",
+   "source": {
+    "titre": "Wikipédia, François Mitterrand",
+    "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand"
+   },
+   "id": "q244"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "moyen",
+   "question": "Quelle femme a été la première à diriger un gouvernement français ?",
+   "choix": [
+    "Ségolène Royal",
+    "Édith Cresson",
+    "Élisabeth Borne",
+    "Simone Veil"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Elle est nommée Première ministre par François Mitterrand en mai 1991 et reste un peu moins d'un an. Élisabeth Borne est la deuxième, en 2022.",
+   "source": {
+    "titre": "Wikipédia, Édith Cresson",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89dith_Cresson"
+   },
+   "id": "q245"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "moyen",
+   "question": "Depuis quelle année la majorité est-elle fixée à 18 ans en France ?",
+   "choix": [
+    "1945",
+    "1968",
+    "1974",
+    "1981"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Elle était auparavant de 21 ans. La réforme, au début du mandat de Valéry Giscard d'Estaing, a donné le droit de vote à des millions de jeunes.",
+   "source": {
+    "titre": "Ined, Le droit de vote à 18 ans",
+    "url": "https://ined.fr/en/everything_about_population/demographic-facts-sheets/faq/the-right-to-vote-at-age-18-the-new-french-citizens-of-1974"
+   },
+   "id": "q246"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "difficile",
+   "question": "Quelle institution juge les litiges entre les citoyens et l'administration, en dernier recours ?",
+   "choix": [
+    "Le Conseil constitutionnel",
+    "Le Conseil d'État",
+    "La Cour de cassation",
+    "La Cour des comptes"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Il conseille aussi le gouvernement sur ses projets de loi. Bonaparte l'a créé en 1799.",
+   "source": {
+    "titre": "Conseil d'État",
+    "url": "https://www.conseil-etat.fr/qui-sommes-nous/le-conseil-d-etat"
+   },
+   "id": "q247"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "facile",
+   "question": "Combien d'étoiles compte le drapeau européen ?",
+   "choix": [
+    "12",
+    "15",
+    "27",
+    "28"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Ce nombre ne correspond pas au nombre de pays membres : il symbolise la perfection et l'unité. Le drapeau a été créé en 1955 pour le Conseil de l'Europe.",
+   "source": {
+    "titre": "Wikipédia, Drapeau européen",
+    "url": "https://fr.wikipedia.org/wiki/Drapeau_europ%C3%A9en"
+   },
+   "id": "q248"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "moyen",
+   "question": "Quelle institution contrôle l'usage de l'argent public en France ?",
+   "choix": [
+    "Le Conseil d'État",
+    "L'Insee",
+    "La Banque de France",
+    "La Cour des comptes"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Créée par Napoléon en 1807, elle est indépendante du gouvernement et du Parlement. Son rapport public annuel est très suivi par la presse.",
+   "source": {
+    "titre": "Wikipédia, Cour des comptes",
+    "url": "https://fr.wikipedia.org/wiki/Cour_des_comptes_(France)"
+   },
+   "id": "q249"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "facile",
+   "question": "Quelle ville était le siège du gouvernement français dirigé par le maréchal Pétain ?",
+   "choix": [
+    "Bordeaux",
+    "Tours",
+    "Vichy",
+    "Clermont-Ferrand"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le gouvernement s'installe dans cette ville thermale en juillet 1940, notamment pour ses nombreux hôtels. Il y mène une politique de collaboration avec l'Allemagne nazie.",
+   "source": {
+    "titre": "Wikipédia, Régime de Vichy",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_de_Vichy"
+   },
+   "id": "q250"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "facile",
+   "question": "Quel texte de 1789 affirme que « les hommes naissent et demeurent libres et égaux en droits » ?",
+   "choix": [
+    "Le Contrat social",
+    "Le Code civil",
+    "La Constitution de 1791",
+    "La Déclaration des droits de l'homme et du citoyen"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Voté du 20 au 26 août 1789, ce texte a toujours une valeur juridique en France. Le Conseil constitutionnel s'y réfère pour juger les lois.",
+   "source": {
+    "titre": "Élysée, La Déclaration des droits de l'homme et du citoyen",
+    "url": "https://www.elysee.fr/la-presidence/la-declaration-des-droits-de-l-homme-et-du-citoyen"
+   },
+   "id": "q251"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "facile",
+   "question": "De quelle ville viennent les Beatles ?",
+   "choix": [
+    "Liverpool",
+    "Londres",
+    "Manchester",
+    "Birmingham"
+   ],
+   "bonne_reponse": 0,
+   "explication": "John Lennon, Paul McCartney, George Harrison et Ringo Starr y ont débuté au Cavern Club. Le groupe se sépare en 1970, après moins de dix ans de succès.",
+   "source": {
+    "titre": "Wikipédia, The Beatles",
+    "url": "https://fr.wikipedia.org/wiki/The_Beatles"
+   },
+   "id": "q252"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "facile",
+   "question": "Quel compositeur est devenu sourd et a pourtant continué à écrire des chefs-d'œuvre ?",
+   "choix": [
+    "Franz Schubert",
+    "Joseph Haydn",
+    "Ludwig van Beethoven",
+    "Frédéric Chopin"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Ses premiers troubles apparaissent avant ses 30 ans. À la création de sa Neuvième Symphonie, en 1824, il n'entend plus les applaudissements.",
+   "source": {
+    "titre": "Wikipédia, Ludwig van Beethoven",
+    "url": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven"
+   },
+   "id": "q253"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "moyen",
+   "question": "Pour quel instrument Frédéric Chopin a-t-il surtout composé ?",
+   "choix": [
+    "Le piano",
+    "L'orgue",
+    "Le violon",
+    "La flûte"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Né en Pologne, Chopin s'installe à Paris au début des années 1830. Ses valses, mazurkas et nocturnes ont transformé le jeu du piano.",
+   "source": {
+    "titre": "Wikipédia, Frédéric Chopin",
+    "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+   },
+   "id": "q254"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "moyen",
+   "question": "Quel compositeur a écrit « Le Lac des cygnes » ?",
+   "choix": [
+    "Sergueï Prokofiev",
+    "Piotr Ilitch Tchaïkovski",
+    "Sergueï Rachmaninov",
+    "Modeste Moussorgski"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Créé à Moscou en 1877, le ballet est d'abord mal accueilli. On lui doit aussi « La Belle au bois dormant » et « Casse-Noisette ».",
+   "source": {
+    "titre": "Wikipédia, Le Lac des cygnes",
+    "url": "https://fr.wikipedia.org/wiki/Le_Lac_des_cygnes"
+   },
+   "id": "q255"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "facile",
+   "question": "Quel chanteur belge a écrit « Ne me quitte pas » ?",
+   "choix": [
+    "Stromae",
+    "Arno",
+    "Adamo",
+    "Jacques Brel"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La chanson date de 1959 et a été reprise dans de nombreuses langues, notamment par Nina Simone. Brel arrête la scène en 1967 et finit sa vie aux îles Marquises.",
+   "source": {
+    "titre": "Wikipédia, Ne me quitte pas",
+    "url": "https://fr.wikipedia.org/wiki/Ne_me_quitte_pas"
+   },
+   "id": "q256"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "moyen",
+   "question": "Quelle chanteuse surnomme-t-on « The Queen of Soul » ?",
+   "choix": [
+    "Aretha Franklin",
+    "Etta James",
+    "Tina Turner",
+    "Diana Ross"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Elle débute dans l'église de son père, pasteur à Detroit. Sa version de « Respect », en 1967, est devenue un hymne pour les droits des femmes et des Noirs américains.",
+   "source": {
+    "titre": "Wikipédia, Aretha Franklin",
+    "url": "https://fr.wikipedia.org/wiki/Aretha_Franklin"
+   },
+   "id": "q257"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "moyen",
+   "question": "Quelle famille d'instruments regroupe la clarinette, le hautbois et la flûte ?",
+   "choix": [
+    "Les cuivres",
+    "Les percussions",
+    "Les cordes",
+    "Les bois"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Leur nom vient du matériau d'origine, même si les flûtes modernes sont souvent en métal. Le saxophone, en laiton, en fait partie lui aussi, car il se joue avec une anche.",
+   "source": {
+    "titre": "Wikipédia, Bois",
+    "url": "https://fr.wikipedia.org/wiki/Bois_(musique)"
+   },
+   "id": "q258"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "difficile",
+   "question": "Quel compositeur français a écrit « Prélude à l'après-midi d'un faune » ?",
+   "choix": [
+    "Gabriel Fauré",
+    "Claude Debussy",
+    "Erik Satie",
+    "Maurice Ravel"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Créée en 1894, l'œuvre s'inspire d'un poème de Mallarmé. Elle est souvent vue comme l'un des débuts de la musique moderne.",
+   "source": {
+    "titre": "Wikipédia, Claude Debussy",
+    "url": "https://fr.wikipedia.org/wiki/Claude_Debussy"
+   },
+   "id": "q259"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "moyen",
+   "question": "Quel compositeur a écrit les « Concertos brandebourgeois » ?",
+   "choix": [
+    "Jean-Sébastien Bach",
+    "Georg Philipp Telemann",
+    "Johannes Brahms",
+    "Joseph Haydn"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Bach dédie ces six concertos au margrave de Brandebourg en 1721. Plusieurs de ses enfants sont aussi devenus compositeurs.",
+   "source": {
+    "titre": "Wikipédia, Concertos brandebourgeois",
+    "url": "https://fr.wikipedia.org/wiki/Concertos_brandebourgeois"
+   },
+   "id": "q260"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "moyen",
+   "question": "Dans quel pays est né le fado ?",
+   "choix": [
+    "L'Espagne",
+    "Le Brésil",
+    "Le Portugal",
+    "L'Italie"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Ce chant mélancolique apparaît à Lisbonne au XIXe siècle, accompagné par une guitare portugaise. Amália Rodrigues l'a fait connaître dans le monde entier.",
+   "source": {
+    "titre": "Wikipédia, Fado",
+    "url": "https://fr.wikipedia.org/wiki/Fado"
+   },
+   "id": "q261"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "facile",
+   "question": "Quelle organisation humanitaire a été fondée à l'initiative d'Henry Dunant ?",
+   "choix": [
+    "Amnesty International",
+    "Médecins sans frontières",
+    "La Croix-Rouge",
+    "Oxfam"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Il est bouleversé par les blessés abandonnés après la bataille de Solférino, en 1859. Il reçoit le premier prix Nobel de la paix, en 1901, avec Frédéric Passy.",
+   "source": {
+    "titre": "Wikipédia, Henry Dunant",
+    "url": "https://fr.wikipedia.org/wiki/Henry_Dunant"
+   },
+   "id": "q262"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "facile",
+   "question": "Quels pays la « zone démilitarisée » du 38e parallèle sépare-t-elle ?",
+   "choix": [
+    "La Chine et Taïwan",
+    "L'Inde et le Pakistan",
+    "Israël et le Liban",
+    "Les deux Corées"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Large d'environ 4 kilomètres, elle date de l'armistice de 1953. Aucun traité de paix n'a jamais mis fin officiellement à la guerre de Corée.",
+   "source": {
+    "titre": "Wikipédia, Zone coréenne démilitarisée",
+    "url": "https://fr.wikipedia.org/wiki/Zone_cor%C3%A9enne_d%C3%A9militaris%C3%A9e"
+   },
+   "id": "q263"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "moyen",
+   "question": "Quels dirigeants signent le traité de l'Élysée en 1963 ?",
+   "choix": [
+    "Pompidou et Brandt",
+    "De Gaulle et Adenauer",
+    "Mitterrand et Kohl",
+    "Giscard d'Estaing et Schmidt"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le texte scelle la réconciliation entre la France et l'Allemagne de l'Ouest. Il donne naissance la même année à l'Office franco-allemand pour la jeunesse.",
+   "source": {
+    "titre": "Toute l'Europe, Le traité de l'Élysée",
+    "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/qu-est-ce-que-le-traite-de-l-elysee/"
+   },
+   "id": "q264"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "moyen",
+   "question": "Quel président sud-africain a reçu le prix Nobel de la paix avec Nelson Mandela en 1993 ?",
+   "choix": [
+    "Pieter Botha",
+    "Desmond Tutu",
+    "Thabo Mbeki",
+    "Frederik de Klerk"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Il avait fait libérer Mandela en 1990 et engagé la fin de l'apartheid. Mandela est élu président en 1994, lors du premier scrutin ouvert à tous.",
+   "source": {
+    "titre": "Wikipédia, Frederik de Klerk",
+    "url": "https://fr.wikipedia.org/wiki/Frederik_de_Klerk"
+   },
+   "id": "q265"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "moyen",
+   "question": "Quel traité de 1968 vise à limiter la diffusion de l'arme nucléaire ?",
+   "choix": [
+    "Le traité de Maastricht",
+    "Le traité de non-prolifération",
+    "Le traité de Varsovie",
+    "Le traité de l'Antarctique"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Il reconnaît cinq États dotés de l'arme : les États-Unis, la Russie, le Royaume-Uni, la France et la Chine. L'Inde, le Pakistan et Israël ne l'ont pas signé.",
+   "source": {
+    "titre": "Wikipédia, Traité sur la non-prolifération des armes nucléaires",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_la_non-prolif%C3%A9ration_des_armes_nucl%C3%A9aires"
+   },
+   "id": "q266"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "difficile",
+   "question": "Quelle alliance militaire réunissait l'URSS et ses alliés d'Europe de l'Est ?",
+   "choix": [
+    "Le pacte de Varsovie",
+    "Le Kominform",
+    "L'Entente cordiale",
+    "Le Comecon"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Il est créé en 1955, peu après l'entrée de l'Allemagne de l'Ouest dans l'OTAN. Il disparaît en 1991.",
+   "source": {
+    "titre": "Wikipédia, Pacte de Varsovie",
+    "url": "https://fr.wikipedia.org/wiki/Pacte_de_Varsovie"
+   },
+   "id": "q267"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "difficile",
+   "question": "Quelle région est au cœur d'un conflit entre l'Inde et le Pakistan depuis 1947 ?",
+   "choix": [
+    "Le Sikkim",
+    "Le Pendjab",
+    "Le Cachemire",
+    "Le Bengale"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les deux pays la revendiquent depuis la partition de l'Inde britannique. La Chine en contrôle aussi une partie.",
+   "source": {
+    "titre": "Wikipédia, Conflit du Cachemire",
+    "url": "https://fr.wikipedia.org/wiki/Conflit_du_Cachemire"
+   },
+   "id": "q268"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "moyen",
+   "question": "Quel traité signé en 1992 a créé l'Union européenne ?",
+   "choix": [
+    "Le traité de Maastricht",
+    "Le traité de Nice",
+    "Le traité de Lisbonne",
+    "Le traité d'Amsterdam"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Il prévoit aussi une monnaie unique et une citoyenneté européenne. En France, il est approuvé par référendum, avec 51 % de oui.",
+   "source": {
+    "titre": "Wikipédia, Traité de Maastricht",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Maastricht"
+   },
+   "id": "q269"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "difficile",
+   "question": "Qui étaient les deux principaux négociateurs des accords d'Oslo, signés à Washington en 1993 ?",
+   "choix": [
+    "L'Iran et l'Irak",
+    "Israël et l'OLP",
+    "L'Égypte et la Syrie",
+    "La Serbie et la Croatie"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La poignée de main entre Yitzhak Rabin et Yasser Arafat, devant Bill Clinton, a fait le tour du monde. Rabin est assassiné en 1995 par un extrémiste israélien.",
+   "source": {
+    "titre": "Larousse, Accords de Washington ou d'Oslo",
+    "url": "https://www.larousse.fr/encyclopedie/divers/accords_de_Washington/149545"
+   },
+   "id": "q270"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "facile",
+   "question": "Dans quel pays se tient la conférence de Yalta, en février 1945 ?",
+   "choix": [
+    "La Pologne",
+    "L'Iran",
+    "La Turquie",
+    "L'URSS"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La station balnéaire de Yalta se trouve en Crimée. Churchill, Roosevelt et Staline y préparent la fin de la guerre et l'organisation de l'Europe, en l'absence du général de Gaulle.",
+   "source": {
+    "titre": "Wikipédia, Conférence de Yalta",
+    "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Yalta"
+   },
+   "id": "q271"
+  },
+  {
+   "theme": "Actualité",
+   "niveau": "moyen",
+   "question": "Qui a reçu le prix Nobel de la paix en octobre 2026 ?",
+   "choix": [
+    "Navi Pillay",
+    "Greta Thunberg",
+    "Fatou Bensouda",
+    "Ban Ki-moon"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Cette juriste sud-africaine est récompensée pour son action en faveur de la paix et du droit international. Elle a été haute-commissaire de l'ONU aux droits de l'homme.",
+   "source": {
+    "titre": "La culture générale, Prix Nobel 2026",
+    "url": "https://www.laculturegenerale.com/?p=91009"
+   },
+   "verifie_le": "2026-12-26",
+   "id": "q272"
+  },
+  {
+   "theme": "Actualité",
+   "niveau": "difficile",
+   "question": "Quelle poétesse canadienne a reçu le prix Nobel de littérature en octobre 2026 ?",
+   "choix": [
+    "Margaret Atwood",
+    "Nancy Huston",
+    "Anne Carson",
+    "Rupi Kaur"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le jury salue une œuvre audacieuse qui dialogue avec la tradition classique. Anne Carson est aussi connue pour ses traductions du grec ancien.",
+   "source": {
+    "titre": "La culture générale, Prix Nobel 2026",
+    "url": "https://www.laculturegenerale.com/?p=91009"
+   },
+   "verifie_le": "2026-12-26",
+   "id": "q273"
+  },
+  {
+   "theme": "Actualité",
+   "niveau": "facile",
+   "question": "Quel pape a effectué une visite de quatre jours en France en septembre 2026 ?",
+   "choix": [
+    "Léon XIV",
+    "François",
+    "Pie XIII",
+    "Benoît XVI"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Il s'est rendu notamment à Paris et à Lourdes, du 25 au 28 septembre 2026. Élu en 2025, il est le premier pape né aux États-Unis.",
+   "source": {
+    "titre": "Vatican, Voyage en France",
+    "url": "https://www.vatican.va/content/leo-xiv/fr/travels/2026/documents/francia-25-28settembre2026.html"
+   },
+   "verifie_le": "2026-12-26",
+   "id": "q274"
   }
  ]
 }
