@@ -46,6 +46,7 @@ li{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid 
 li span:nth-child(2){flex:1;overflow-wrap:anywhere}li b{font-size:21px;white-space:nowrap}
 small{font-size:15px}.msg{font-weight:700}.msg:empty{margin:0}
 .nums{display:flex;gap:8px;text-align:center}.nums div{flex:1;font-size:15px}.nums b{display:block;font:400 38px/1.1 "Lilita One",sans-serif}.seg{display:flex;gap:8px}.seg button{font-size:16px;padding:8px}.th{margin-top:14px}select{width:100%;font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-height:48px}
+.bars li{display:block}.bars li>div:first-child{display:flex;justify-content:space-between;gap:12px;font-weight:500}.bar{height:12px;border-radius:6px;background:var(--bg);overflow:hidden;margin:6px 0 4px}.bar i{display:block;height:100%;border-radius:6px;background:var(--btn)}:root .weak .bar i{background:#d8432b}
 .review li{align-items:flex-start}.review b{font-size:16px}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -106,6 +107,11 @@ const due=()=>Object.keys(S.rev).filter(i=>S.rev[i].d<=today()&&inT(Q[i]));
 // Les questions des défis passés rejoignent le mode libre ; celles des défis à venir restent secrètes.
 const fresh=()=>[...L,...D.slice(0,today()-1).flatMap(d=>d.questions)].filter(q=>inT(q)&&!S.rev[q.id]&&!S.ok[q.id]);
 const deal=()=>{const d=due(),f=fresh(),id=d.length?d[0]:f.length?f[Math.floor(Math.random()*f.length)].id:null;cur=id&&{id,rev:!!d.length,o:[0,1,2,3].map(v=>[Math.random(),v]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}};
+// Bilan : pour chaque question déjà vue, seule la dernière réponse compte. Une révision réussie fait donc monter le thème.
+const stats=()=>{const T={};for(const q of Object.values(Q)){const o=T[q.theme]??={t:q.theme,n:0,ok:0,left:0},v=S.rev[q.id];if(S.ok[q.id]||v){o.n++;if(!v||v.s>0)o.ok++}}
+const keepT=theme;for(const o of Object.values(T)){theme=o.t;o.left=due().length+fresh().length;o.p=o.n?Math.round(100*o.ok/o.n):null}theme=keepT;
+return Object.values(T).sort((a,b)=>(b.p??-1)-(a.p??-1)||b.n-a.n)};
+const weak=L=>L.filter(o=>o.n>=3&&o.p<100&&o.left).sort((a,b)=>a.p-b.p||b.n-a.n)[0];
 const weasel=(m,x='')=>`<use href="#w"/><use href="#g"/><use href="#e"/><use href="#${m}"/>${x}`;
 const peek=m=>`<svg class="peek" viewBox="0 0 160 112" aria-hidden="true">${weasel(m)}</svg>`;
 const hat='<path d="M80-14 140 8 80 30 20 8z" fill="#2b1407"/><path d="M128 10v26" stroke="#d8432b" stroke-width="5"/><circle cx="128" cy="38" r="6" fill="#d8432b"/>';
@@ -127,8 +133,13 @@ return `<h1 tabindex="-1">Les smart belettes</h1>${hero}<section class="card"><l
 ${t>D.length?'<p><small>La réserve de défis est épuisée : celui-ci a déjà été proposé.</small></p>':''}
 <button data-a="${d?'result':'play'}" data-n="${t}">${d?`Revoir mon score : ${score(t)}/${qs(t).length}`:a?`Reprendre à la question ${a+1}`:'Jouer le défi'}</button><button class="alt" data-a="board">Classement</button></section>
 <section class="card"><h2>Mode libre</h2><p>Autant de questions que tu veux. Celles que tu rates reviennent le lendemain, puis de plus en plus tard.</p>
-<div class="nums"><div><b>${R}</b>à revoir</div><div><b>${F}</b>nouvelle${F>1?'s':''}</div><div><b>${Object.keys(S.ok).length}</b>acquises</div></div><button data-a="free">${R?'Réviser et apprendre':'S’entraîner'}</button></section>
+<div class="nums"><div><b>${R}</b>à revoir</div><div><b>${F}</b>nouvelle${F>1?'s':''}</div><div><b>${Object.keys(S.ok).length}</b>acquises</div></div><button data-a="free">${R?'Réviser et apprendre':'S’entraîner'}</button><button class="alt" data-a="stats">Mon bilan par thème</button></section>
 ${saved?'':'<p>Ce navigateur ne garde pas les parties en mémoire : copie ton résultat avant de fermer.</p>'}`},
+stats(){const L=stats(),seen=L.reduce((s,o)=>s+o.n,0),w=weak(L);
+return `<div class="top"><span>${seen} question${seen>1?'s':''} vue${seen>1?'s':''}</span><button class="alt" data-a="home">Accueil</button></div>${peek(seen?'joie':'calme')}<section class="card"><h2 tabindex="-1">Mon bilan par thème</h2>
+${seen?`<ul class="bars">${L.map(o=>`<li class="${o===w?'weak':''}"><div><span>${esc(o.t)}</span><b>${o.n?o.p+' %':'à découvrir'}</b></div><div class="bar" aria-hidden="true"><i style="width:${o.p||0}%"></i></div><small>${o.n?`${o.ok} bonne${o.ok>1?'s':''} réponse${o.ok>1?'s':''} sur ${o.n}`:'Aucune question vue'}</small></li>`).join('')}</ul>`:'<p>Réponds à quelques questions, et tes points forts apparaîtront ici.</p>'}
+${w?`<p>Ton point faible du moment : <b>${esc(w.t)}</b>.</p><button data-a="train" data-t="${esc(w.t)}">Travailler ce thème</button>`:seen?'<p>Pas de point faible à travailler pour l’instant. Joue encore quelques questions par thème pour affiner ton bilan.</p>':''}</section>
+<p><small>Seule ta dernière réponse à chaque question compte : une erreur corrigée en révision fait monter ton score. Ce bilan n’est visible que par toi.</small></p>`},
 free(){const top=`<div class="top"><span>Mode libre${tally[1]?` : ${tally[0]} sur ${tally[1]}`:''}</span><button class="alt" data-a="home">Accueil</button></div><label for="theme" class="th">Thème</label><select id="theme"><option value="">Tous les thèmes</option>${[...new Set(Object.values(Q).map(q=>q.theme))].map(t=>`<option ${t===theme?'selected':''}>${esc(t)}</option>`).join('')}</select>`;
 if(!cur){const w=Object.keys(S.rev).filter(i=>inT(Q[i])).map(i=>S.rev[i].d),m=Math.min(...w);return top+peek('joie')+`<section class="card"><h2 tabindex="-1">Tout est vu pour aujourd’hui</h2><p>${w.length?`Prochaine révision le ${dateOf(m)}, avec ${w.filter(x=>x===m).length} question${w.filter(x=>x===m).length>1?'s':''}.`:'Aucune révision prévue ici.'} Les questions du défi du jour arrivent ici le lendemain.</p><button data-a="home">Retour à l’accueil</button></section>`}
 return top+ask(Q[cur.id],cur.a,cur.o,cur.rev?'À revoir':'Nouvelle question',cur.a===undefined?'':S.rev[cur.id]?`Cette question reviendra le ${dateOf(S.rev[cur.id].d)}.`:cur.rev?'Question acquise, elle ne reviendra plus.':'','Question suivante','deal')},
@@ -159,7 +170,9 @@ async invite(){copy(link())},
 play(b){if(!keep()){say('Choisis d’abord un pseudo.');document.getElementById('nom').focus();return}n=+b.dataset.n;shown=ans(n).length;go('quiz')},
 result(b){keep();n=+b.dataset.n;go('result')},
 per(b){per=b.dataset.p;draw()},
-free(){keep();tally=[0,0];deal();go('free')},deal(){deal();go('free')},
+stats(){keep();go('stats')},
+train(b){tally=[0,0];theme=b.dataset.t;deal();go('free')},
+free(){keep();theme='';tally=[0,0];deal();go('free')},deal(){deal();go('free')},
 pick(b){if(view==='free'){if(cur.a!==undefined)return;cur.a=+b.dataset.i;tally[1]++;if(cur.a===Q[cur.id].bonne_reponse){tally[0]++;hit(cur.id)}else miss(cur.id);save();draw('#exp h2');return}
 if(ans(n)[shown]!==undefined)return;(S.games[n]??=[])[shown]=+b.dataset.i;sync();if(done(n)){record(n,S.name,score(n),qs(n).length);flush().catch(()=>{})}save();draw('#exp h2')},
 next(){if(done(n))go('result');else{shown++;go('quiz')}},
