@@ -1,0 +1,3206 @@
+{
+ "defis": [
+  {
+   "jour": 1,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "question": "Quel texte, signé par Henri IV en 1598, accorde aux protestants une liberté de culte limitée ?",
+     "choix": [
+      "L'édit de Fontainebleau",
+      "Le concordat de Bologne",
+      "L'édit de Nantes",
+      "L'ordonnance de Villers-Cotterêts"
+     ],
+     "bonne_reponse": 2,
+     "explication": "L'édit de Nantes tente de refermer les guerres de Religion. Louis XIV le révoque en 1685 par l'édit de Fontainebleau : 200 000 à 300 000 protestants quittent alors la France.",
+     "source": {
+      "titre": "Larousse",
+      "url": "https://www.larousse.fr/encyclopedie/divers/r%C3%A9vocation_de_l%C3%A9dit_de_Nantes/186072"
+     },
+     "id": "q001"
+    },
+    {
+     "theme": "Littérature",
+     "question": "Quel roman d'Émile Zola raconte une grève de mineurs dans le nord de la France ?",
+     "choix": [
+      "Germinal",
+      "L'Assommoir",
+      "Au Bonheur des Dames",
+      "La Bête humaine"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Publié en 1885, Germinal suit Étienne Lantier dans les mines de Montsou. C'est le treizième des vingt romans du cycle des Rougon-Macquart.",
+     "source": {
+      "titre": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Germinal_(novel)"
+     },
+     "id": "q002"
+    },
+    {
+     "theme": "Art",
+     "question": "Dans quelle ville peut-on voir Guernica, le grand tableau de Picasso ?",
+     "choix": [
+      "Barcelone",
+      "Paris",
+      "New York",
+      "Madrid"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Guernica est au musée Reina Sofía. Confié au MoMA de New York en 1939, il n'est arrivé en Espagne qu'en 1981 : Picasso exigeait d'abord le retour des libertés démocratiques.",
+     "source": {
+      "titre": "Universalis",
+      "url": "https://www.universalis.fr/evenement/10-septembre-1981-arrivee-du-guernica-de-picasso-a-madrid/"
+     },
+     "id": "q003"
+    },
+    {
+     "theme": "Cinéma",
+     "question": "Quel est le premier film non anglophone à avoir reçu l'Oscar du meilleur film ?",
+     "choix": [
+      "La vie est belle",
+      "Parasite",
+      "Amour",
+      "Tigre et Dragon"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Le film sud-coréen de Bong Joon-ho a remporté quatre Oscars en 2020. Il avait déjà reçu la Palme d'or à Cannes en 2019, un doublé que seul Marty avait réussi, en 1955.",
+     "source": {
+      "titre": "Festival de Cannes",
+      "url": "https://www.festival-cannes.com/presse/communiques/parasite-la-palme-d-or-2019-triomphe-aux-oscars-2020/"
+     },
+     "id": "q004"
+    },
+    {
+     "theme": "Géographie",
+     "question": "Quelle est la capitale de l'Australie ?",
+     "choix": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+     ],
+     "bonne_reponse": 2,
+     "explication": "La Constitution imposait une capitale à au moins 160 km de Sydney, et le Parlement siégeait à Melbourne en attendant. Le site de Canberra a été retenu en 1908, et la ville a reçu son nom en 1913.",
+     "source": {
+      "titre": "Agence nationale de la capitale (en anglais)",
+      "url": "https://www.nca.gov.au/siting-and-naming-canberra"
+     },
+     "id": "q005"
+    },
+    {
+     "theme": "Science",
+     "question": "Quelle est la planète la plus chaude du système solaire ?",
+     "choix": [
+      "Vénus",
+      "Mercure",
+      "Mars",
+      "Jupiter"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Mercure est plus proche du Soleil, mais Vénus la dépasse avec environ 470 °C en surface. Son atmosphère, faite à 96 % de CO₂, retient la chaleur par un puissant effet de serre.",
+     "source": {
+      "titre": "CNES",
+      "url": "https://cnes.fr/dossiers/planete-venus"
+     },
+     "id": "q006"
+    },
+    {
+     "theme": "Politique",
+     "question": "Combien de parrainages d'élus faut-il réunir pour se présenter à l'élection présidentielle française ?",
+     "choix": [
+      "100",
+      "300",
+      "1 000",
+      "500"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Ces 500 signatures doivent venir d'au moins 30 départements ou collectivités d'outre-mer différents, avec 50 au maximum pour un même territoire.",
+     "source": {
+      "titre": "Gouvernement français",
+      "url": "https://www.info.gouv.fr/actualite/quelles-sont-les-conditions-pour-etre-candidat-a-l-election-presidentielle"
+     },
+     "id": "q007"
+    },
+    {
+     "theme": "Musique",
+     "question": "Qui a composé le Boléro, créé à l'Opéra de Paris en 1928 ?",
+     "choix": [
+      "Claude Debussy",
+      "Maurice Ravel",
+      "Georges Bizet",
+      "Erik Satie"
+     ],
+     "bonne_reponse": 1,
+     "explication": "C'est une commande de la danseuse Ida Rubinstein. La caisse claire répète le même rythme du début à la fin, pendant que les instruments s'ajoutent en un long crescendo.",
+     "source": {
+      "titre": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/Bol%C3%A9ro"
+     },
+     "id": "q008"
+    },
+    {
+     "theme": "Relations internationales",
+     "question": "Lequel de ces pays n'est pas membre permanent du Conseil de sécurité de l'ONU ?",
+     "choix": [
+      "La France",
+      "La Chine",
+      "L'Allemagne",
+      "Le Royaume-Uni"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Les cinq permanents sont la Chine, les États-Unis, la France, le Royaume-Uni et la Russie. Chacun peut bloquer une résolution par son veto. Dix autres pays siègent pour deux ans.",
+     "source": {
+      "titre": "Vie publique",
+      "url": "https://www.vie-publique.fr/fiches/38167-comment-fonctionne-le-conseil-de-securite-de-lonu"
+     },
+     "id": "q009"
+    },
+    {
+     "theme": "Actualité",
+     "question": "Quelle équipe a remporté la Coupe du monde masculine de football le 19 juillet 2026 ?",
+     "choix": [
+      "L'Argentine",
+      "L'Espagne",
+      "La France",
+      "L'Angleterre"
+     ],
+     "bonne_reponse": 1,
+     "explication": "L'Espagne a battu l'Argentine 1 à 0 après prolongation, sur un but de Ferran Torres. Elle est la première nation à détenir en même temps les titres mondiaux masculin et féminin.",
+     "source": {
+      "titre": "FIFA",
+      "url": "https://inside.fifa.com/fr/organisation/news/espagne-remporte-coupe-du-monde-2026-new-york-new-jersey"
+     },
+     "id": "q010"
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "question": "En quelle année les Françaises ont-elles voté pour la première fois ?",
+     "choix": [
+      "1936",
+      "1945",
+      "1919",
+      "1958"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Le droit de vote leur est reconnu par l'ordonnance du 21 avril 1944. Elles l'exercent un an plus tard, le 29 avril 1945, aux élections municipales.",
+     "source": {
+      "titre": "Éduscol",
+      "url": "https://eduscol.education.gouv.fr/6594/le-29-avril-1945-les-francaises-votent"
+     },
+     "id": "q011"
+    },
+    {
+     "theme": "Littérature",
+     "question": "Qui a reçu le tout premier prix Nobel de littérature, en 1901 ?",
+     "choix": [
+      "Émile Zola",
+      "Anatole France",
+      "Léon Tolstoï",
+      "Sully Prudhomme"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Le poète français Sully Prudhomme est récompensé pour l'idéalisme élevé et la perfection artistique de son œuvre. Tolstoï, lui, ne l'a jamais reçu.",
+     "source": {
+      "titre": "Fondation Nobel (en anglais)",
+      "url": "https://www.nobelprize.org/prizes/literature/1901/summary/"
+     },
+     "id": "q012"
+    },
+    {
+     "theme": "Art",
+     "question": "Quel tableau de Claude Monet a donné son nom à l'impressionnisme ?",
+     "choix": [
+      "Impression, soleil levant",
+      "Les Nymphéas",
+      "La Gare Saint-Lazare",
+      "Les Coquelicots"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Monet y peint le port du Havre en 1872. Exposé en 1874, le tableau inspire au critique Louis Leroy un article moqueur, et le mot est resté. Il appartient au musée Marmottan Monet, à Paris.",
+     "source": {
+      "titre": "RTBF",
+      "url": "https://www.rtbf.be/article/impression-soleil-levant-de-monet-comment-un-tableau-moque-est-devenu-le-symbole-d-une-revolution-artistique-11766429"
+     },
+     "id": "q013"
+    },
+    {
+     "theme": "Cinéma",
+     "question": "Qui a réalisé Le Voyage dans la Lune, en 1902 ?",
+     "choix": [
+      "Louis Lumière",
+      "Alice Guy",
+      "Georges Méliès",
+      "Louis Feuillade"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Ce film de 16 minutes envoie six savants sur la Lune dans un obus tiré par un canon géant. Ils y rencontrent les Sélénites avant de retomber en mer.",
+     "source": {
+      "titre": "Festival de Cannes",
+      "url": "https://www.festival-cannes.com/fr/films/le-voyage-dans-la-lune"
+     },
+     "id": "q014"
+    },
+    {
+     "theme": "Géographie",
+     "question": "Quel pays s'étend sur le plus grand nombre de fuseaux horaires ?",
+     "choix": [
+      "La Russie",
+      "La France",
+      "Les États-Unis",
+      "Le Royaume-Uni"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Grâce à ses territoires d'outre-mer, de la Polynésie à Wallis-et-Futuna, la France en compte 12, et même 13 une partie de l'année. La Russie en a 11.",
+     "source": {
+      "titre": "Guinness World Records (en anglais)",
+      "url": "https://www.guinnessworldrecords.com/world-records/584626-country-with-the-most-time-zones"
+     },
+     "id": "q015"
+    },
+    {
+     "theme": "Science",
+     "question": "Dans quelles disciplines Marie Curie a-t-elle reçu ses deux prix Nobel ?",
+     "choix": [
+      "Physique et médecine",
+      "Chimie et médecine",
+      "Physique et paix",
+      "Physique et chimie"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Elle partage celui de physique en 1903 avec Pierre Curie et Henri Becquerel, pour leurs travaux sur la radioactivité. Elle reçoit seule celui de chimie en 1911.",
+     "source": {
+      "titre": "Fondation Nobel (en anglais)",
+      "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts"
+     },
+     "id": "q016"
+    },
+    {
+     "theme": "Politique",
+     "question": "En France, qui assure l'intérim si le président de la République démissionne ?",
+     "choix": [
+      "Le président du Sénat",
+      "Le Premier ministre",
+      "Le président de l'Assemblée nationale",
+      "Le président du Conseil constitutionnel"
+     ],
+     "bonne_reponse": 0,
+     "explication": "C'est arrivé deux fois, toujours avec Alain Poher : en 1969 après la démission de De Gaulle, et en 1974 après la mort de Georges Pompidou.",
+     "source": {
+      "titre": "Vie publique",
+      "url": "https://www.vie-publique.fr/fiches/19434-linterim-apres-le-deces-ou-la-demission-du-president-de-la-republique"
+     },
+     "id": "q017"
+    },
+    {
+     "theme": "Musique",
+     "question": "Quel opéra de Verdi s'inspire de La Dame aux camélias ?",
+     "choix": [
+      "Aïda",
+      "Rigoletto",
+      "La Traviata",
+      "Nabucco"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Verdi adapte la pièce d'Alexandre Dumas fils. La première, à Venise en 1853, est mal accueillie : « La Traviata hier soir, un échec », écrit-il le lendemain.",
+     "source": {
+      "titre": "Wikipédia (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/La_traviata"
+     },
+     "id": "q018"
+    },
+    {
+     "theme": "Relations internationales",
+     "question": "Quel pays est devenu le 32e membre de l'OTAN, en mars 2024 ?",
+     "choix": [
+      "La Finlande",
+      "L'Ukraine",
+      "L'Autriche",
+      "La Suède"
+     ],
+     "bonne_reponse": 3,
+     "explication": "La Suède rompt ainsi avec une longue tradition de neutralité. La Finlande l'avait précédée en avril 2023. Les deux pays avaient déposé leur demande en mai 2022.",
+     "source": {
+      "titre": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/la-suede-devient-officiellement-le-32e-membre-de-l-otan/"
+     },
+     "id": "q019"
+    },
+    {
+     "theme": "Actualité",
+     "question": "Qui a été nommée secrétaire générale de l'ONU par intérim en décembre 2026 ?",
+     "choix": [
+      "Catherine Pollard",
+      "Michelle Bachelet",
+      "Rebeca Grynspan",
+      "Amina Mohammed"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Faute d'accord sur le successeur d'António Guterres, cette Guyanienne assure l'intérim du 1er janvier au 28 février 2027. C'est la première femme à occuper ce poste depuis 1945.",
+     "source": {
+      "titre": "Vie publique",
+      "url": "https://www.vie-publique.fr/en-bref/305866-onu-nomination-de-la-secretaire-generale-par-interim"
+     },
+     "id": "q020"
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "moyen",
+     "question": "Qui est à l'origine du décret d'avril 1848 qui abolit définitivement l'esclavage en France ?",
+     "choix": [
+      "Alphonse de Lamartine",
+      "Victor Hugo",
+      "L'abbé Grégoire",
+      "Victor Schœlcher"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Sous-secrétaire d'État à la Marine et aux Colonies, Victor Schœlcher préside la commission qui prépare le décret du 27 avril 1848. Il repose au Panthéon depuis 1949.",
+     "source": {
+      "titre": "Wikipédia, Victor Schœlcher",
+      "url": "https://fr.wikipedia.org/wiki/Victor_Sch%C5%93lcher"
+     },
+     "id": "q021"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "facile",
+     "question": "Dans « Les Misérables » de Victor Hugo, quel policier traque Jean Valjean ?",
+     "choix": [
+      "Javert",
+      "Thénardier",
+      "Enjolras",
+      "Marius"
+     ],
+     "bonne_reponse": 0,
+     "explication": "L'inspecteur Javert poursuit sans relâche l'ancien forçat. Quand Jean Valjean lui laisse la vie sauve, ses certitudes s'effondrent et il se jette dans la Seine. Le roman paraît en 1862.",
+     "source": {
+      "titre": "Wikipédia, Javert",
+      "url": "https://fr.wikipedia.org/wiki/Javert"
+     },
+     "id": "q022"
+    },
+    {
+     "theme": "Art",
+     "niveau": "difficile",
+     "question": "Où Van Gogh a-t-il peint « La Nuit étoilée » en juin 1889 ?",
+     "choix": [
+      "À Arles",
+      "À Auvers-sur-Oise",
+      "À Paris",
+      "À Saint-Rémy-de-Provence"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Van Gogh séjourne alors à l'asile de Saint-Paul-de-Mausole, à Saint-Rémy-de-Provence, et s'inspire de la vue depuis sa chambre. Le tableau est aujourd'hui au MoMA, à New York.",
+     "source": {
+      "titre": "Wikipédia, La Nuit étoilée",
+      "url": "https://fr.wikipedia.org/wiki/La_Nuit_%C3%A9toil%C3%A9e"
+     },
+     "id": "q023"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "moyen",
+     "question": "À Paris, où les frères Lumière organisent-ils leur première projection publique payante, le 28 décembre 1895 ?",
+     "choix": [
+      "Au Grand Palais",
+      "Au Grand Café",
+      "Au Moulin Rouge",
+      "À l'Opéra Garnier"
+     ],
+     "bonne_reponse": 1,
+     "explication": "La séance a lieu dans le Salon indien, au sous-sol du Grand Café, boulevard des Capucines. Une trentaine de spectateurs seulement paient leur place, à un franc chacun.",
+     "source": {
+      "titre": "Paris ZigZag, La première séance de cinéma",
+      "url": "https://www.pariszigzag.fr/insolite/histoire-insolite-paris/la-premiere-seance-de-cinema-au-grand-cafe-capucines/"
+     },
+     "id": "q024"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "facile",
+     "question": "Quel détroit sépare l'Espagne du Maroc ?",
+     "choix": [
+      "Le détroit de Messine",
+      "Le détroit de Béring",
+      "Le détroit de Gibraltar",
+      "Le Bosphore"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Le détroit de Gibraltar relie l'océan Atlantique à la mer Méditerranée. À son point le plus étroit, un peu plus de 14 kilomètres seulement séparent l'Europe de l'Afrique.",
+     "source": {
+      "titre": "Wikipédia, Détroit de Gibraltar",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Gibraltar"
+     },
+     "id": "q025"
+    },
+    {
+     "theme": "Science",
+     "niveau": "facile",
+     "question": "Quel gaz est le plus abondant dans l'air que nous respirons ?",
+     "choix": [
+      "L'azote",
+      "Le dioxyde de carbone",
+      "L'argon",
+      "L'oxygène"
+     ],
+     "bonne_reponse": 0,
+     "explication": "L'air sec contient environ 78 % d'azote et 21 % d'oxygène. Le dioxyde de carbone n'en représente qu'environ 0,04 %, bien moins que l'argon (0,93 %).",
+     "source": {
+      "titre": "Wikipédia, Atmosphère terrestre",
+      "url": "https://fr.wikipedia.org/wiki/Atmosph%C3%A8re_terrestre"
+     },
+     "id": "q026"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "moyen",
+     "question": "En 2000, comment les Français ont-ils approuvé le passage du mandat présidentiel de sept à cinq ans ?",
+     "choix": [
+      "Par référendum",
+      "Par une décision du Conseil constitutionnel",
+      "Par une ordonnance",
+      "Par un vote du Congrès à Versailles"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Le référendum du 24 septembre 2000 approuve le quinquennat avec plus de 73 % des suffrages exprimés. Le mandat de sept ans était en vigueur depuis 1873.",
+     "source": {
+      "titre": "Vie publique, Le quinquennat",
+      "url": "https://www.vie-publique.fr/fiches/19599-le-quinquennat"
+     },
+     "id": "q027"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "facile",
+     "question": "Qui a composé « Les Quatre Saisons » ?",
+     "choix": [
+      "Georg Friedrich Haendel",
+      "Antonio Vivaldi",
+      "Jean-Sébastien Bach",
+      "Arcangelo Corelli"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Ce sont quatre concertos pour violon, un par saison, publiés à Amsterdam en 1725. Chacun est accompagné d'un sonnet, attribué à Vivaldi, qui décrit les scènes que la musique évoque.",
+     "source": {
+      "titre": "Wikipédia, Les Quatre Saisons",
+      "url": "https://fr.wikipedia.org/wiki/Les_Quatre_Saisons"
+     },
+     "id": "q028"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "moyen",
+     "question": "Quel président égyptien nationalise le canal de Suez en 1956 ?",
+     "choix": [
+      "Gamal Abdel Nasser",
+      "Mohamed Morsi",
+      "Hosni Moubarak",
+      "Anouar el-Sadate"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Nasser annonce la nationalisation le 26 juillet 1956. Israël, la France et le Royaume-Uni interviennent militairement à l'automne, puis se retirent sous la pression des États-Unis et de l'URSS.",
+     "source": {
+      "titre": "Wikipédia, Crise du canal de Suez",
+      "url": "https://fr.wikipedia.org/wiki/Crise_du_canal_de_Suez"
+     },
+     "id": "q029"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "facile",
+     "question": "En avril 2026, quelle mission a emmené quatre astronautes autour de la Lune ?",
+     "choix": [
+      "Apollo 18",
+      "Artemis II",
+      "Luna 25",
+      "Chandrayaan-3"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Wiseman, Glover, Koch et Hansen ont contourné la Lune sans s'y poser. C'était le premier voyage habité vers la Lune depuis Apollo 17, en 1972, et un record de distance : 406 771 kilomètres de la Terre.",
+     "source": {
+      "titre": "Euronews, 11 avril 2026",
+      "url": "https://fr.euronews.com/2026/04/11/artemis-ii-les-quatre-astronautes-de-retour-sur-terre-apres-une-mission-test-autour-de-la-"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q030"
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "moyen",
+     "question": "Quelle ville l'empereur Constantin inaugure-t-il en 330 comme nouvelle capitale ?",
+     "choix": [
+      "Ravenne",
+      "Alexandrie",
+      "Antioche",
+      "Constantinople"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Constantin transforme l'ancienne Byzance et l'inaugure le 11 mai 330. Prise par les Ottomans en 1453, la ville s'appelle officiellement Istanbul depuis 1930.",
+     "source": {
+      "titre": "Wikipédia, Constantinople",
+      "url": "https://fr.wikipedia.org/wiki/Constantinople"
+     },
+     "id": "q031"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "moyen",
+     "question": "Qui fut la première femme élue à l'Académie française ?",
+     "choix": [
+      "Simone de Beauvoir",
+      "Colette",
+      "Marguerite Yourcenar",
+      "Marguerite Duras"
+     ],
+     "bonne_reponse": 2,
+     "explication": "L'autrice des « Mémoires d'Hadrien » et de « L'Œuvre au noir » est élue le 6 mars 1980. L'Académie, fondée en 1635, n'avait compté que des hommes jusque-là.",
+     "source": {
+      "titre": "Encyclopædia Universalis, Marguerite Yourcenar",
+      "url": "https://www.universalis.fr/encyclopedie/marguerite-yourcenar/"
+     },
+     "id": "q032"
+    },
+    {
+     "theme": "Art",
+     "niveau": "moyen",
+     "question": "Quel procédé, associé à Léonard de Vinci, donne aux formes des contours vaporeux ?",
+     "choix": [
+      "Le trompe-l'œil",
+      "Le pointillisme",
+      "Le sfumato",
+      "La fresque"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Le mot vient de l'italien et signifie « enfumé ». De fines couches transparentes adoucissent le passage de l'ombre à la lumière, comme sur le visage de « La Joconde ».",
+     "source": {
+      "titre": "Wikipédia, Sfumato",
+      "url": "https://fr.wikipedia.org/wiki/Sfumato"
+     },
+     "id": "q033"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "moyen",
+     "question": "Qui fut la première réalisatrice à recevoir la Palme d'or à Cannes ?",
+     "choix": [
+      "Agnès Varda",
+      "Sofia Coppola",
+      "Jane Campion",
+      "Julia Ducournau"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Jane Campion l'obtient en 1993 pour « La Leçon de piano », à égalité avec « Adieu ma concubine » de Chen Kaige. Julia Ducournau (2021) et Justine Triet (2023) la reçoivent ensuite.",
+     "source": {
+      "titre": "Festival de Cannes, Palme d'or : les années 1990",
+      "url": "https://www.festival-cannes.com/2020/palme-d-or-les-annees-1990/"
+     },
+     "id": "q034"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "difficile",
+     "question": "Avec quel pays la France partage-t-elle sa plus longue frontière terrestre ?",
+     "choix": [
+      "L'Italie",
+      "La Belgique",
+      "Le Brésil",
+      "L'Espagne"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Grâce à la Guyane, la France a environ 730 kilomètres de frontière avec le Brésil, soit une centaine de plus qu'avec l'Espagne. Le fleuve Oyapock en marque une grande partie.",
+     "source": {
+      "titre": "Wikipédia, Frontière entre le Brésil et la France",
+      "url": "https://fr.wikipedia.org/wiki/Fronti%C3%A8re_entre_le_Br%C3%A9sil_et_la_France"
+     },
+     "id": "q035"
+    },
+    {
+     "theme": "Science",
+     "niveau": "facile",
+     "question": "Qui a découvert la pénicilline en 1928 ?",
+     "choix": [
+      "Edward Jenner",
+      "Robert Koch",
+      "Alexander Fleming",
+      "Louis Pasteur"
+     ],
+     "bonne_reponse": 2,
+     "explication": "De retour de vacances, Fleming remarque qu'une moisissure a contaminé ses cultures et que les bactéries ont disparu autour d'elle. Il partage le prix Nobel de médecine 1945 avec Florey et Chain.",
+     "source": {
+      "titre": "Wikipédia, Alexander Fleming",
+      "url": "https://fr.wikipedia.org/wiki/Alexander_Fleming"
+     },
+     "id": "q036"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "facile",
+     "question": "En France, quelle institution vérifie que les lois respectent la Constitution ?",
+     "choix": [
+      "Le Conseil constitutionnel",
+      "Le Sénat",
+      "La Cour de cassation",
+      "La Cour des comptes"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Il compte neuf membres nommés pour neuf ans, renouvelés par tiers tous les trois ans. Le président de la République et ceux des deux assemblées en choisissent trois chacun.",
+     "source": {
+      "titre": "Vie publique, La composition du Conseil constitutionnel",
+      "url": "https://www.vie-publique.fr/fiches/19554-quelle-est-la-composition-du-conseil-constitutionnel"
+     },
+     "id": "q037"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "difficile",
+     "question": "Qui a composé « L'Orfeo », créé à Mantoue en 1607 ?",
+     "choix": [
+      "Claudio Monteverdi",
+      "Jean-Philippe Rameau",
+      "Henry Purcell",
+      "Jean-Baptiste Lully"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Monteverdi met en musique le mythe d'Orphée, qui descend aux Enfers pour retrouver Eurydice. L'œuvre est considérée comme l'un des chefs-d'œuvre fondateurs de l'opéra.",
+     "source": {
+      "titre": "Encyclopædia Universalis, L'Orfeo",
+      "url": "https://www.universalis.fr/encyclopedie/l-orfeo/"
+     },
+     "id": "q038"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "moyen",
+     "question": "Dans quelle ville siège la Cour internationale de justice ?",
+     "choix": [
+      "New York",
+      "La Haye",
+      "Genève",
+      "Strasbourg"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Installée au Palais de la Paix, aux Pays-Bas, cette cour de l'ONU tranche les différends juridiques entre États. Ses quinze juges sont élus pour neuf ans.",
+     "source": {
+      "titre": "Cour internationale de justice, La Cour",
+      "url": "https://www.icj-cij.org/fr/cour"
+     },
+     "id": "q039"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "facile",
+     "question": "Quel pays a adopté l'euro le 1er janvier 2026 ?",
+     "choix": [
+      "La Pologne",
+      "La Hongrie",
+      "La Bulgarie",
+      "La Roumanie"
+     ],
+     "bonne_reponse": 2,
+     "explication": "La Bulgarie est devenue le 21e pays de la zone euro. Celle-ci ne comptait que onze pays à ses débuts.",
+     "source": {
+      "titre": "Banque de France, La Bulgarie rejoint la zone euro",
+      "url": "https://www.banque-france.fr/fr/actualites/la-bulgarie-rejoint-la-zone-euro"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q040"
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "difficile",
+     "question": "Quelle guerre s'achève en 1648 avec les traités de Westphalie ?",
+     "choix": [
+      "La guerre de Trente Ans",
+      "La guerre de Cent Ans",
+      "La guerre de Succession d'Espagne",
+      "La guerre de Sept Ans"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Signés à Münster et à Osnabrück, ces traités mettent aussi fin à la guerre de Quatre-Vingts Ans. On y voit souvent l'origine d'un principe clé : chaque État est souverain sur son territoire.",
+     "source": {
+      "titre": "Wikipédia, Traités de Westphalie",
+      "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_de_Westphalie"
+     },
+     "id": "q041"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "moyen",
+     "question": "Quel écrivain a refusé le prix Nobel de littérature en 1964 ?",
+     "choix": [
+      "Albert Camus",
+      "André Gide",
+      "François Mauriac",
+      "Jean-Paul Sartre"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Sartre estime qu'un écrivain ne doit pas se laisser transformer en institution. Le prix lui reste pourtant attribué dans la liste officielle, avec la mention de son refus.",
+     "source": {
+      "titre": "Fondation Nobel, Littérature 1964",
+      "url": "https://www.nobelprize.org/prizes/literature/1964/summary/"
+     },
+     "id": "q042"
+    },
+    {
+     "theme": "Art",
+     "niveau": "facile",
+     "question": "Quelle sculptrice, élève et collaboratrice de Rodin, a créé « La Valse » ?",
+     "choix": [
+      "Camille Claudel",
+      "Niki de Saint Phalle",
+      "Rosa Bonheur",
+      "Berthe Morisot"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Sœur de l'écrivain Paul Claudel, elle réalise aussi « L'Âge mûr », souvent lu comme le récit de sa rupture avec Rodin. Internée en 1913, elle le reste jusqu'à sa mort, trente ans plus tard.",
+     "source": {
+      "titre": "Wikipédia, Camille Claudel",
+      "url": "https://fr.wikipedia.org/wiki/Camille_Claudel"
+     },
+     "id": "q043"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "moyen",
+     "question": "Qui a réalisé « Les Quatre Cents Coups » en 1959 ?",
+     "choix": [
+      "Alain Resnais",
+      "François Truffaut",
+      "Jean-Luc Godard",
+      "Claude Chabrol"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Ce film emblématique de la Nouvelle Vague révèle Jean-Pierre Léaud dans le rôle d'Antoine Doinel. Truffaut reçoit le prix de la mise en scène à Cannes.",
+     "source": {
+      "titre": "Wikipédia, Les Quatre Cents Coups",
+      "url": "https://fr.wikipedia.org/wiki/Les_Quatre_Cents_Coups"
+     },
+     "id": "q044"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "moyen",
+     "question": "Quel pays est entièrement entouré par l'Afrique du Sud ?",
+     "choix": [
+      "L'Eswatini",
+      "Le Lesotho",
+      "Le Malawi",
+      "Le Botswana"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Le Lesotho n'a qu'un seul voisin. C'est aussi le seul pays du monde situé entièrement à plus de 1 000 mètres d'altitude : son point le plus bas est à environ 1 400 mètres.",
+     "source": {
+      "titre": "Wikipédia, Lesotho",
+      "url": "https://fr.wikipedia.org/wiki/Lesotho"
+     },
+     "id": "q045"
+    },
+    {
+     "theme": "Science",
+     "niveau": "difficile",
+     "question": "Quel métal a pour symbole chimique la lettre W ?",
+     "choix": [
+      "Le zirconium",
+      "Le vanadium",
+      "L'uranium",
+      "Le tungstène"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Le W vient de son nom allemand, « Wolfram ». Le tungstène est le métal qui fond à la température la plus élevée, 3 422 °C, d'où son emploi dans les filaments d'ampoules.",
+     "source": {
+      "titre": "Wikipédia, Tungstène",
+      "url": "https://fr.wikipedia.org/wiki/Tungst%C3%A8ne"
+     },
+     "id": "q046"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "moyen",
+     "question": "En France, qui peut renverser le gouvernement en adoptant une motion de censure ?",
+     "choix": [
+      "Le Conseil constitutionnel",
+      "Le Conseil d'État",
+      "Le Sénat",
+      "L'Assemblée nationale"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Il faut la majorité absolue des membres de l'Assemblée, soit 289 voix sur 577 députés. Entre 1958 et 2024, deux motions ont abouti : le 5 octobre 1962 et le 4 décembre 2024.",
+     "source": {
+      "titre": "Vie publique, La motion de censure",
+      "url": "https://www.vie-publique.fr/fiches/19523-quest-ce-quune-motion-de-censure-lassemblee-nationale"
+     },
+     "id": "q047"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "moyen",
+     "question": "Quel musicien de jazz a enregistré l'album « Kind of Blue » en 1959 ?",
+     "choix": [
+      "Dizzy Gillespie",
+      "Louis Armstrong",
+      "Miles Davis",
+      "Duke Ellington"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Le trompettiste s'entoure notamment de John Coltrane et de Bill Evans. L'album est un sommet du jazz modal, qui s'appuie sur des gammes plutôt que sur des suites d'accords.",
+     "source": {
+      "titre": "Wikipédia, Kind of Blue",
+      "url": "https://fr.wikipedia.org/wiki/Kind_of_Blue"
+     },
+     "id": "q048"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "difficile",
+     "question": "Après quel événement l'OTAN a-t-elle invoqué pour la première fois l'article 5, sa clause de défense collective ?",
+     "choix": [
+      "L'invasion du Koweït en 1990",
+      "Les attentats du 11 septembre 2001",
+      "La guerre du Kosovo en 1999",
+      "L'annexion de la Crimée en 2014"
+     ],
+     "bonne_reponse": 1,
+     "explication": "L'article 5 prévoit qu'une attaque armée contre un membre est considérée comme une attaque contre tous. Chaque allié doit alors aider le pays visé, par les moyens qu'il juge nécessaires.",
+     "source": {
+      "titre": "OTAN, La défense collective et l'article 5",
+      "url": "https://www.nato.int/cps/fr/natohq/topics_110496.htm"
+     },
+     "id": "q049"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "moyen",
+     "question": "Qui a reçu le prix Goncourt en novembre 2026 ?",
+     "choix": [
+      "Yannick Haenel",
+      "Clémentine Mélois",
+      "Philippe Jaenada",
+      "Sylvain Prudhomme"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Il est récompensé le 3 novembre 2026 pour « L'Inconnue du quai de Javel », une enquête sur le meurtre non résolu d'une jeune femme à Paris. Le lauréat reçoit un chèque de 10 euros.",
+     "source": {
+      "titre": "Euronews, 3 novembre 2026",
+      "url": "https://fr.euronews.com/2026/11/03/prix-goncourt-2026-philippe-jaenada-recompense-pour-son-roman-linconnue-du-quai-de-javel"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q050"
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "facile",
+     "question": "Quelle bataille met fin au règne de Napoléon Ier en juin 1815 ?",
+     "choix": [
+      "Leipzig",
+      "Austerlitz",
+      "Waterloo",
+      "Wagram"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Le 18 juin 1815, Napoléon est battu par les armées de Wellington et de Blücher, dans l'actuelle Belgique. Il abdique quelques jours plus tard et finit sa vie en exil à Sainte-Hélène.",
+     "source": {
+      "titre": "Wikipédia, Bataille de Waterloo",
+      "url": "https://fr.wikipedia.org/wiki/Bataille_de_Waterloo"
+     },
+     "id": "q075"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "moyen",
+     "question": "Dans l'œuvre de Proust, quel gâteau trempé dans le thé réveille les souvenirs du narrateur ?",
+     "choix": [
+      "Une brioche",
+      "Un macaron",
+      "Une madeleine",
+      "Un financier"
+     ],
+     "bonne_reponse": 2,
+     "explication": "La scène se trouve dans « Du côté de chez Swann », paru en 1913, le premier tome d'« À la recherche du temps perdu ». Une « madeleine de Proust » désigne depuis tout ce qui ravive un souvenir.",
+     "source": {
+      "titre": "Wikipédia, Madeleine de Proust",
+      "url": "https://fr.wikipedia.org/wiki/Madeleine_de_Proust"
+     },
+     "id": "q076"
+    },
+    {
+     "theme": "Art",
+     "niveau": "facile",
+     "question": "Qui a peint « Le Cri » ?",
+     "choix": [
+      "Vassily Kandinsky",
+      "Edvard Munch",
+      "Egon Schiele",
+      "Gustav Klimt"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Le peintre norvégien réalise plusieurs versions de l'œuvre à partir de 1893. Il disait avoir ressenti un cri déchirant la nature, un soir de ciel rouge sang.",
+     "source": {
+      "titre": "Wikipédia, Le Cri",
+      "url": "https://fr.wikipedia.org/wiki/Le_Cri"
+     },
+     "id": "q077"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "facile",
+     "question": "Quel réalisateur a signé « Psychose » et « Les Oiseaux » ?",
+     "choix": [
+      "Fritz Lang",
+      "Billy Wilder",
+      "Stanley Kubrick",
+      "Alfred Hitchcock"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Dans « Psychose » (1960), l'héroïne disparaît dès la première moitié du film, dans la fameuse scène de la douche. Hitchcock aimait aussi faire de brèves apparitions dans ses films.",
+     "source": {
+      "titre": "Wikipédia, Psychose",
+      "url": "https://fr.wikipedia.org/wiki/Psychose_(film,_1960)"
+     },
+     "id": "q078"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "facile",
+     "question": "Quelle est la capitale du Canada ?",
+     "choix": [
+      "Ottawa",
+      "Vancouver",
+      "Toronto",
+      "Montréal"
+     ],
+     "bonne_reponse": 0,
+     "explication": "La reine Victoria choisit Ottawa en 1857. La ville se trouve à la limite de l'Ontario, anglophone, et du Québec, francophone.",
+     "source": {
+      "titre": "Wikipédia, Ottawa",
+      "url": "https://fr.wikipedia.org/wiki/Ottawa"
+     },
+     "id": "q079"
+    },
+    {
+     "theme": "Science",
+     "niveau": "moyen",
+     "question": "Quel chimiste a publié en 1869 un tableau périodique des éléments ?",
+     "choix": [
+      "Robert Boyle",
+      "Dmitri Mendeleïev",
+      "Antoine Lavoisier",
+      "John Dalton"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Mendeleïev prédit l'existence et les propriétés d'éléments encore inconnus. La découverte du gallium, en 1875, lui donne raison.",
+     "source": {
+      "titre": "Wikipédia, Tableau périodique des éléments",
+      "url": "https://fr.wikipedia.org/wiki/Tableau_p%C3%A9riodique_des_%C3%A9l%C3%A9ments"
+     },
+     "id": "q080"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "facile",
+     "question": "Depuis quelle année la France vit-elle sous la Ve République ?",
+     "choix": [
+      "1946",
+      "1958",
+      "1962",
+      "1969"
+     ],
+     "bonne_reponse": 1,
+     "explication": "La Constitution du 4 octobre 1958, voulue par le général de Gaulle, renforce le pouvoir exécutif. Depuis 1962, une révision prévoit l'élection du président au suffrage universel direct.",
+     "source": {
+      "titre": "Wikipédia, Cinquième République",
+      "url": "https://fr.wikipedia.org/wiki/Cinqui%C3%A8me_R%C3%A9publique_(France)"
+     },
+     "id": "q081"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "facile",
+     "question": "Qui a composé l'opéra « Carmen » ?",
+     "choix": [
+      "Jules Massenet",
+      "Georges Bizet",
+      "Charles Gounod",
+      "Jacques Offenbach"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Créé en 1875 à l'Opéra-Comique, « Carmen » est d'abord mal reçu. Bizet meurt trois mois plus tard, sans savoir que son œuvre deviendra l'un des opéras les plus joués au monde.",
+     "source": {
+      "titre": "Wikipédia, Carmen",
+      "url": "https://fr.wikipedia.org/wiki/Carmen_(op%C3%A9ra)"
+     },
+     "id": "q082"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "moyen",
+     "question": "Dans quelle ville la Charte des Nations unies est-elle signée en juin 1945 ?",
+     "choix": [
+      "New York",
+      "San Francisco",
+      "Yalta",
+      "Genève"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Cinquante pays la signent le 26 juin 1945. L'ONU naît officiellement le 24 octobre 1945 et s'installe plus tard à New York.",
+     "source": {
+      "titre": "Wikipédia, Charte des Nations unies",
+      "url": "https://fr.wikipedia.org/wiki/Charte_des_Nations_unies"
+     },
+     "id": "q083"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "facile",
+     "question": "Quelle ville a accueilli le sommet du G7 en juin 2026 ?",
+     "choix": [
+      "Évian-les-Bains",
+      "Deauville",
+      "Annecy",
+      "Biarritz"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Le sommet s'est tenu du 15 au 17 juin 2026 en Haute-Savoie, sous présidence française. Le G7 réunit l'Allemagne, le Canada, les États-Unis, la France, l'Italie, le Japon et le Royaume-Uni.",
+     "source": {
+      "titre": "Vie publique, Le G7 d'Évian",
+      "url": "https://www.vie-publique.fr/en-bref/303746-la-52eme-edition-du-g7-evian-les-bains-quelles-conclusions"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q084"
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "difficile",
+     "question": "Quel empereur, déposé en 476, est traditionnellement considéré comme le dernier empereur romain d'Occident ?",
+     "choix": [
+      "Romulus Augustule",
+      "Néron",
+      "Théodose",
+      "Constantin"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Le jeune Romulus Augustule est renversé par Odoacre, un chef militaire d'origine barbare. Cette date marque par convention la fin de l'Antiquité et le début du Moyen Âge en Europe occidentale.",
+     "source": {
+      "titre": "Wikipédia, Romulus Augustule",
+      "url": "https://fr.wikipedia.org/wiki/Romulus_Augustule"
+     },
+     "id": "q085"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "facile",
+     "question": "Quel héros rejoint Athos, Porthos et Aramis dans « Les Trois Mousquetaires » ?",
+     "choix": [
+      "Cyrano",
+      "D'Artagnan",
+      "Edmond Dantès",
+      "Rochefort"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Alexandre Dumas publie ce roman en feuilleton en 1844. Il s'inspire librement d'un vrai mousquetaire, Charles de Batz de Castelmore, dit d'Artagnan.",
+     "source": {
+      "titre": "Wikipédia, Les Trois Mousquetaires",
+      "url": "https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires"
+     },
+     "id": "q086"
+    },
+    {
+     "theme": "Art",
+     "niveau": "moyen",
+     "question": "Où peut-on voir « Les Ménines » de Vélasquez ?",
+     "choix": [
+      "Aux Offices, à Florence",
+      "Au musée du Prado, à Madrid",
+      "Au Louvre, à Paris",
+      "À la National Gallery, à Londres"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Peint en 1656, le tableau montre l'infante Marguerite et ses suivantes. Vélasquez s'y représente en train de peindre, et un miroir reflète le roi et la reine.",
+     "source": {
+      "titre": "Wikipédia, Les Ménines",
+      "url": "https://fr.wikipedia.org/wiki/Les_M%C3%A9nines"
+     },
+     "id": "q087"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "moyen",
+     "question": "Quelle réalisatrice a tourné « Cléo de 5 à 7 » ?",
+     "choix": [
+      "Marguerite Duras",
+      "Agnès Varda",
+      "Chantal Akerman",
+      "Claire Denis"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Sorti en 1962, le film suit presque en temps réel une chanteuse qui attend des résultats médicaux. Agnès Varda recevra un Oscar d'honneur en 2017.",
+     "source": {
+      "titre": "Wikipédia, Cléo de 5 à 7",
+      "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9o_de_5_%C3%A0_7"
+     },
+     "id": "q088"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "moyen",
+     "question": "Quel fleuve traverse Vienne, Bratislava, Budapest et Belgrade ?",
+     "choix": [
+      "L'Elbe",
+      "La Vistule",
+      "Le Danube",
+      "Le Rhin"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Deuxième fleuve d'Europe par sa longueur, après la Volga, il relie l'ouest et l'est du continent. Il naît en Forêt-Noire, en Allemagne, et se jette dans la mer Noire.",
+     "source": {
+      "titre": "Wikipédia, Danube",
+      "url": "https://fr.wikipedia.org/wiki/Danube"
+     },
+     "id": "q089"
+    },
+    {
+     "theme": "Science",
+     "niveau": "facile",
+     "question": "Qui a écrit « L'Origine des espèces », en 1859 ?",
+     "choix": [
+      "Gregor Mendel",
+      "Charles Darwin",
+      "Jean-Baptiste de Lamarck",
+      "Carl von Linné"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Darwin y explique l'évolution par la sélection naturelle. Il s'appuie notamment sur les observations de son voyage autour du monde à bord du Beagle.",
+     "source": {
+      "titre": "Encyclopædia Universalis, L'Origine des espèces",
+      "url": "https://www.universalis.fr/encyclopedie/l-origine-des-especes/"
+     },
+     "id": "q090"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "moyen",
+     "question": "Combien de députés siègent à l'Assemblée nationale ?",
+     "choix": [
+      "348",
+      "577",
+      "751",
+      "925"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Chaque député est élu dans une circonscription, pour cinq ans sauf dissolution. Ce nombre de 577 est un maximum fixé par la Constitution depuis 2008.",
+     "source": {
+      "titre": "Wikipédia, Assemblée nationale",
+      "url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_nationale_(France)"
+     },
+     "id": "q091"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "facile",
+     "question": "Combien de cordes compte un violon ?",
+     "choix": [
+      "4",
+      "5",
+      "6",
+      "8"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Elles sont accordées sur sol, ré, la et mi. L'instrument prend sa forme actuelle en Italie du Nord au XVIe siècle.",
+     "source": {
+      "titre": "Wikipédia, Violon",
+      "url": "https://fr.wikipedia.org/wiki/Violon"
+     },
+     "id": "q092"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "facile",
+     "question": "Depuis le départ du Royaume-Uni en 2020, combien de pays compte l'Union européenne ?",
+     "choix": [
+      "25",
+      "27",
+      "28",
+      "30"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Le Royaume-Uni est le premier pays à avoir quitté l'Union, le 31 janvier 2020. La Croatie, entrée en 2013, est le dernier à l'avoir rejointe.",
+     "source": {
+      "titre": "Wikipédia, Union européenne",
+      "url": "https://fr.wikipedia.org/wiki/Union_europ%C3%A9enne"
+     },
+     "id": "q093"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "moyen",
+     "question": "Quel film a reçu la Palme d'or au Festival de Cannes en mai 2026 ?",
+     "choix": [
+      "Soudain",
+      "Minotaure",
+      "L'Attachement",
+      "Fjord"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Le Roumain Cristian Mungiu obtient ainsi sa deuxième Palme d'or, après « 4 mois, 3 semaines, 2 jours » en 2007. Le jury 2026 était présidé par le cinéaste sud-coréen Park Chan-wook.",
+     "source": {
+      "titre": "Festival de Cannes, Palmarès 2026",
+      "url": "https://www.festival-cannes.com/presse/communiques/le-palmares-du-79e-festival-de-cannes/"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q094"
+    }
+   ]
+  },
+  {
+   "jour": 8,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "facile",
+     "question": "Dans quelle salle est signé le traité de Versailles, le 28 juin 1919 ?",
+     "choix": [
+      "Le salon d'Hercule",
+      "La chapelle royale",
+      "La chambre du Roi",
+      "La galerie des Glaces"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Le traité met fin à la Première Guerre mondiale entre l'Allemagne et les Alliés. Le lieu est symbolique : l'Empire allemand avait été proclamé dans cette même galerie en 1871.",
+     "source": {
+      "titre": "Wikipédia, Traité de Versailles",
+      "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles"
+     },
+     "id": "q095"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "facile",
+     "question": "Qui a écrit « Frankenstein » ?",
+     "choix": [
+      "Mary Shelley",
+      "Jane Austen",
+      "Bram Stoker",
+      "Edgar Allan Poe"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Mary Shelley imagine cette histoire à moins de vingt ans, lors d'un séjour près de Genève. Le roman paraît en 1818, et Frankenstein est le nom du savant, pas celui de la créature.",
+     "source": {
+      "titre": "Wikipédia, Frankenstein ou le Prométhée moderne",
+      "url": "https://fr.wikipedia.org/wiki/Frankenstein_ou_le_Prom%C3%A9th%C3%A9e_moderne"
+     },
+     "id": "q096"
+    },
+    {
+     "theme": "Art",
+     "niveau": "facile",
+     "question": "Qui a peint le plafond de la chapelle Sixtine ?",
+     "choix": [
+      "Titien",
+      "Raphaël",
+      "Botticelli",
+      "Michel-Ange"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Michel-Ange y travaille de 1508 à 1512, à la demande du pape Jules II. Il revient plus de vingt ans après peindre « Le Jugement dernier » sur le mur de l'autel.",
+     "source": {
+      "titre": "Wikipédia, Plafond de la chapelle Sixtine",
+      "url": "https://fr.wikipedia.org/wiki/Plafond_de_la_chapelle_Sixtine"
+     },
+     "id": "q097"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "facile",
+     "question": "Quel film d'Hayao Miyazaki a reçu l'Oscar du meilleur film d'animation en 2003 ?",
+     "choix": [
+      "Le Château ambulant",
+      "Le Voyage de Chihiro",
+      "Princesse Mononoké",
+      "Mon voisin Totoro"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Le film suit une fillette perdue dans un monde d'esprits. Il avait déjà reçu l'Ours d'or à Berlin en 2002, une première pour un film d'animation.",
+     "source": {
+      "titre": "Wikipédia, Le Voyage de Chihiro",
+      "url": "https://fr.wikipedia.org/wiki/Le_Voyage_de_Chihiro"
+     },
+     "id": "q098"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "facile",
+     "question": "Quel est le plus petit État du monde ?",
+     "choix": [
+      "Le Vatican",
+      "Nauru",
+      "Saint-Marin",
+      "Monaco"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Le Vatican couvre environ 0,44 km², au cœur de Rome. Il est indépendant depuis les accords du Latran, signés avec l'Italie en 1929.",
+     "source": {
+      "titre": "Wikipédia, Vatican",
+      "url": "https://fr.wikipedia.org/wiki/Vatican"
+     },
+     "id": "q099"
+    },
+    {
+     "theme": "Science",
+     "niveau": "facile",
+     "question": "Quel métal a pour symbole chimique Au ?",
+     "choix": [
+      "Le cuivre",
+      "L'aluminium",
+      "L'argent",
+      "L'or"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Le symbole vient du latin « aurum ». Très malléable et presque inaltérable, l'or se laisse battre en feuilles extrêmement fines.",
+     "source": {
+      "titre": "Wikipédia, Or",
+      "url": "https://fr.wikipedia.org/wiki/Or"
+     },
+     "id": "q100"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "facile",
+     "question": "Quel garde des Sceaux a porté l'abolition de la peine de mort en France, en 1981 ?",
+     "choix": [
+      "Robert Badinter",
+      "Alain Peyrefitte",
+      "Pierre Joxe",
+      "Jean Foyer"
+     ],
+     "bonne_reponse": 0,
+     "explication": "La loi est promulguée le 9 octobre 1981. L'interdiction de la peine de mort est inscrite dans la Constitution depuis 2007.",
+     "source": {
+      "titre": "Wikipédia, Robert Badinter",
+      "url": "https://fr.wikipedia.org/wiki/Robert_Badinter"
+     },
+     "id": "q101"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "moyen",
+     "question": "Qui a composé la « Symphonie fantastique » ?",
+     "choix": [
+      "Claude Debussy",
+      "Camille Saint-Saëns",
+      "César Franck",
+      "Hector Berlioz"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Créée en 1830, l'œuvre met en musique sa passion pour l'actrice Harriet Smithson. Une même mélodie, l'« idée fixe », représente la femme aimée dans toute l'œuvre.",
+     "source": {
+      "titre": "Wikipédia, Symphonie fantastique",
+      "url": "https://fr.wikipedia.org/wiki/Symphonie_fantastique"
+     },
+     "id": "q102"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "facile",
+     "question": "Quel texte sur le climat est adopté à la fin de la COP21, en décembre 2015 ?",
+     "choix": [
+      "Le protocole de Montréal",
+      "Le protocole de Kyoto",
+      "La convention de Rio",
+      "L'accord de Paris"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Il vise à contenir le réchauffement nettement sous 2 °C, et si possible à 1,5 °C, par rapport à l'ère préindustrielle. Chaque pays fixe lui-même ses engagements.",
+     "source": {
+      "titre": "Wikipédia, Accord de Paris sur le climat",
+      "url": "https://fr.wikipedia.org/wiki/Accord_de_Paris_sur_le_climat"
+     },
+     "id": "q103"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "facile",
+     "question": "Qui est devenue, en août 2026, la première Française à sortir dans l'espace ?",
+     "choix": [
+      "Claudie Haigneré",
+      "Jessica Meir",
+      "Samantha Cristoforetti",
+      "Sophie Adenot"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Sa première sortie hors de la Station spatiale internationale a lieu le 18 août 2026 et dure environ six heures. Claudie Haigneré avait été la première Française dans l'espace, en 1996, sans sortir de sa station.",
+     "source": {
+      "titre": "Euronews, 18 août 2026",
+      "url": "https://fr.euronews.com/2026/08/18/station-spatiale-internationale-pour-sophie-adenot-une-premiere-sortie-dans-lespace-histor"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q104"
+    }
+   ]
+  },
+  {
+   "jour": 9,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "moyen",
+     "question": "Dans quelle ville Gutenberg imprime-t-il sa célèbre Bible, vers 1455 ?",
+     "choix": [
+      "Bâle",
+      "Venise",
+      "Mayence",
+      "Cologne"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Gutenberg perfectionne l'impression à caractères métalliques mobiles. Les livres deviennent plus rapides à produire et les idées circulent bien plus vite en Europe.",
+     "source": {
+      "titre": "Wikipédia, Bible de Gutenberg",
+      "url": "https://fr.wikipedia.org/wiki/Bible_de_Gutenberg"
+     },
+     "id": "q105"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "difficile",
+     "question": "Qui fut la première femme à recevoir le prix Goncourt ?",
+     "choix": [
+      "Simone de Beauvoir",
+      "Marguerite Duras",
+      "Colette",
+      "Elsa Triolet"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Elle le reçoit au titre de l'année 1944 pour « Le premier accroc coûte deux cents francs ». Née à Moscou, elle fut résistante et la compagne de Louis Aragon.",
+     "source": {
+      "titre": "Wikipédia, Elsa Triolet",
+      "url": "https://fr.wikipedia.org/wiki/Elsa_Triolet"
+     },
+     "id": "q106"
+    },
+    {
+     "theme": "Art",
+     "niveau": "moyen",
+     "question": "De quel événement réel s'inspire « Le Radeau de la Méduse » de Géricault ?",
+     "choix": [
+      "Un naufrage",
+      "Une inondation",
+      "Une bataille navale",
+      "Une mutinerie d'esclaves"
+     ],
+     "bonne_reponse": 0,
+     "explication": "En 1816, la frégate Méduse s'échoue au large de l'actuelle Mauritanie. Environ 150 personnes sont abandonnées sur un radeau, et seules une quinzaine sont retrouvées vivantes.",
+     "source": {
+      "titre": "Wikipédia, Le Radeau de La Méduse",
+      "url": "https://fr.wikipedia.org/wiki/Le_Radeau_de_La_M%C3%A9duse"
+     },
+     "id": "q107"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "moyen",
+     "question": "Lequel de ces films n'a pas remporté onze Oscars ?",
+     "choix": [
+      "Le Retour du roi",
+      "Autant en emporte le vent",
+      "Ben-Hur",
+      "Titanic"
+     ],
+     "bonne_reponse": 1,
+     "explication": "« Ben-Hur », « Titanic » et le troisième volet du « Seigneur des anneaux » partagent ce record. « Le Retour du roi » a même gagné dans toutes les catégories où il était nommé.",
+     "source": {
+      "titre": "Wikipédia, Oscars du cinéma",
+      "url": "https://fr.wikipedia.org/wiki/Oscars_du_cin%C3%A9ma"
+     },
+     "id": "q108"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "difficile",
+     "question": "Quel est le plus grand désert du monde, tous types confondus ?",
+     "choix": [
+      "Le Sahara",
+      "Le désert d'Arabie",
+      "L'Antarctique",
+      "Le désert de Gobi"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Un désert se définit par le manque de précipitations, pas par la chaleur. L'Antarctique est donc un désert froid, plus vaste que le Sahara, qui reste le plus grand désert chaud.",
+     "source": {
+      "titre": "Wikipédia, Antarctique",
+      "url": "https://fr.wikipedia.org/wiki/Antarctique"
+     },
+     "id": "q109"
+    },
+    {
+     "theme": "Science",
+     "niveau": "difficile",
+     "question": "Quelle scientifique est liée au « cliché 51 », une image clé pour comprendre la forme de l'ADN ?",
+     "choix": [
+      "Barbara McClintock",
+      "Lise Meitner",
+      "Rosalind Franklin",
+      "Dorothy Hodgkin"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Cette image aux rayons X, obtenue dans son laboratoire, a aidé Watson et Crick à décrire la double hélice. Morte en 1958, elle n'a pas partagé leur prix Nobel de 1962.",
+     "source": {
+      "titre": "Wikipédia, Rosalind Franklin",
+      "url": "https://fr.wikipedia.org/wiki/Rosalind_Franklin"
+     },
+     "id": "q110"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "moyen",
+     "question": "Quelle loi de 1975 dépénalise l'interruption volontaire de grossesse en France ?",
+     "choix": [
+      "La loi Roudy",
+      "La loi Veil",
+      "La loi Neuwirth",
+      "La loi Badinter"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Elle porte le nom de Simone Veil, alors ministre de la Santé, qui la défend au Parlement. La loi Neuwirth de 1967 avait auparavant autorisé la contraception.",
+     "source": {
+      "titre": "Wikipédia, Loi Veil",
+      "url": "https://fr.wikipedia.org/wiki/Loi_Veil"
+     },
+     "id": "q111"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "facile",
+     "question": "Dans quel opéra de Mozart chante la Reine de la nuit ?",
+     "choix": [
+      "La Flûte enchantée",
+      "Così fan tutte",
+      "Don Giovanni",
+      "Les Noces de Figaro"
+     ],
+     "bonne_reponse": 0,
+     "explication": "L'œuvre est créée à Vienne en 1791, quelques semaines avant la mort de Mozart. L'air de la Reine de la nuit est célèbre pour ses notes extrêmement aiguës.",
+     "source": {
+      "titre": "Wikipédia, La Flûte enchantée",
+      "url": "https://fr.wikipedia.org/wiki/La_Fl%C3%BBte_enchant%C3%A9e"
+     },
+     "id": "q112"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "facile",
+     "question": "Dans quelle ville se trouve le siège de l'Unesco ?",
+     "choix": [
+      "New York",
+      "Genève",
+      "Paris",
+      "Rome"
+     ],
+     "bonne_reponse": 2,
+     "explication": "L'Unesco est l'agence de l'ONU pour l'éducation, la science et la culture. Elle est surtout connue pour sa liste du patrimoine mondial.",
+     "source": {
+      "titre": "Wikipédia, Organisation des Nations unies pour l'éducation, la science et la culture",
+      "url": "https://fr.wikipedia.org/wiki/Organisation_des_Nations_unies_pour_l'%C3%A9ducation,_la_science_et_la_culture"
+     },
+     "id": "q113"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "moyen",
+     "question": "Quel pays a remporté le concours Eurovision de la chanson en mai 2026 ?",
+     "choix": [
+      "La Bulgarie",
+      "La France",
+      "Israël",
+      "L'Autriche"
+     ],
+     "bonne_reponse": 0,
+     "explication": "La chanteuse Dara s'impose à Vienne avec « Bangaranga ». C'est la première victoire de la Bulgarie, devant Israël.",
+     "source": {
+      "titre": "Euronews, 16 mai 2026",
+      "url": "https://fr.euronews.com/2026/05/16/eurovision-2026-la-bulgarie-simpose-israel-termine-deuxieme"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q114"
+    }
+   ]
+  },
+  {
+   "jour": 10,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "moyen",
+     "question": "Au cours de quel siècle la peste noire ravage-t-elle l'Europe ?",
+     "choix": [
+      "Le XVIIIe siècle",
+      "Le XVIe siècle",
+      "Le XIVe siècle",
+      "Le XIIe siècle"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Entre 1347 et 1352, l'épidémie tue entre 30 et 60 % des Européens, selon les estimations. Elle est due à une bactérie, transmise notamment par les puces.",
+     "source": {
+      "titre": "Wikipédia, Peste noire",
+      "url": "https://fr.wikipedia.org/wiki/Peste_noire"
+     },
+     "id": "q115"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "facile",
+     "question": "Quel est le prénom de Madame Bovary, l'héroïne de Flaubert ?",
+     "choix": [
+      "Emma",
+      "Jeanne",
+      "Mathilde",
+      "Louise"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Mariée à un officier de santé de province, Emma rêve d'une vie digne des romans qu'elle a lus. En 1857, Flaubert est jugé pour outrage à la morale et acquitté.",
+     "source": {
+      "titre": "Wikipédia, Madame Bovary",
+      "url": "https://fr.wikipedia.org/wiki/Madame_Bovary"
+     },
+     "id": "q116"
+    },
+    {
+     "theme": "Art",
+     "niveau": "moyen",
+     "question": "Quel peintre mexicain Frida Kahlo a-t-elle épousé ?",
+     "choix": [
+      "Diego Rivera",
+      "Rufino Tamayo",
+      "David Alfaro Siqueiros",
+      "José Clemente Orozco"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Frida Kahlo épouse le célèbre muraliste en 1929, en divorce, puis l'épouse à nouveau. Marquée dans sa jeunesse par un grave accident d'autobus, elle peint de nombreux autoportraits.",
+     "source": {
+      "titre": "Wikipédia, Frida Kahlo",
+      "url": "https://fr.wikipedia.org/wiki/Frida_Kahlo"
+     },
+     "id": "q117"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "moyen",
+     "question": "Dans quel film Anita Ekberg se baigne-t-elle dans la fontaine de Trevi ?",
+     "choix": [
+      "Huit et demi",
+      "Le Mépris",
+      "La dolce vita",
+      "Vacances romaines"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Le film de Federico Fellini, avec Marcello Mastroianni, reçoit la Palme d'or en 1960. Le mot « paparazzi » vient d'un de ses personnages, le photographe Paparazzo.",
+     "source": {
+      "titre": "Wikipédia, La dolce vita",
+      "url": "https://fr.wikipedia.org/wiki/La_dolce_vita"
+     },
+     "id": "q118"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "facile",
+     "question": "Quel est le plus long fleuve de France ?",
+     "choix": [
+      "Le Rhône",
+      "La Garonne",
+      "La Loire",
+      "La Seine"
+     ],
+     "bonne_reponse": 2,
+     "explication": "La Loire parcourt environ 1 000 kilomètres, du mont Gerbier-de-Jonc à l'océan Atlantique. Une partie de sa vallée est classée au patrimoine mondial de l'Unesco.",
+     "source": {
+      "titre": "Wikipédia, Loire",
+      "url": "https://fr.wikipedia.org/wiki/Loire_(fleuve)"
+     },
+     "id": "q119"
+    },
+    {
+     "theme": "Science",
+     "niveau": "moyen",
+     "question": "À quelle vitesse environ la lumière voyage-t-elle dans le vide ?",
+     "choix": [
+      "3 000 km par seconde",
+      "300 000 km par seconde",
+      "3 millions de km par seconde",
+      "300 km par seconde"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Sa valeur exacte est de 299 792 458 mètres par seconde. Elle sert même à définir le mètre depuis 1983.",
+     "source": {
+      "titre": "Wikipédia, Vitesse de la lumière",
+      "url": "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re"
+     },
+     "id": "q120"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "moyen",
+     "question": "Que permet au gouvernement l'article 49, alinéa 3, de la Constitution ?",
+     "choix": [
+      "Convoquer un référendum",
+      "Faire adopter un texte sans vote de l'Assemblée",
+      "Dissoudre l'Assemblée nationale",
+      "Déclarer l'état d'urgence"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Le texte est considéré comme adopté, sauf si une motion de censure est votée. Depuis 2008, son usage est limité aux textes budgétaires et à un autre texte par session.",
+     "source": {
+      "titre": "Wikipédia, Article 49 de la Constitution de la Cinquième République française",
+      "url": "https://fr.wikipedia.org/wiki/Article_49_de_la_Constitution_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise"
+     },
+     "id": "q121"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "facile",
+     "question": "Quel groupe a créé « Bohemian Rhapsody » en 1975 ?",
+     "choix": [
+      "Pink Floyd",
+      "The Rolling Stones",
+      "Led Zeppelin",
+      "Queen"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Écrite par Freddie Mercury, la chanson mêle ballade, opéra et hard rock. Elle dure près de six minutes, un format jugé trop long pour la radio à l'époque.",
+     "source": {
+      "titre": "Wikipédia, Bohemian Rhapsody",
+      "url": "https://fr.wikipedia.org/wiki/Bohemian_Rhapsody"
+     },
+     "id": "q122"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "moyen",
+     "question": "Dans quel pays se trouve Schengen, la commune qui a donné son nom à l'espace européen ?",
+     "choix": [
+      "Les Pays-Bas",
+      "La Belgique",
+      "Le Luxembourg",
+      "L'Allemagne"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Un premier accord y est signé en 1985, tout près de la frontière avec la France et l'Allemagne. L'espace Schengen comprend aussi des pays hors de l'Union, comme la Suisse et la Norvège.",
+     "source": {
+      "titre": "Wikipédia, Schengen",
+      "url": "https://fr.wikipedia.org/wiki/Schengen"
+     },
+     "id": "q123"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "moyen",
+     "question": "Quel film a reçu l'Oscar du meilleur film en mars 2026 ?",
+     "choix": [
+      "L'Attachement",
+      "Dossier 137",
+      "Nouvelle Vague",
+      "Une bataille après l'autre"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Le film de Paul Thomas Anderson repart avec six statuettes. Michael B. Jordan est sacré meilleur acteur et Jessie Buckley meilleure actrice.",
+     "source": {
+      "titre": "RTBF, Oscars 2026",
+      "url": "https://www.rtbf.be/article/oscars-une-bataille-apres-l-autre-triomphe-avec-six-statuettes-michael-b-jordan-sacre-meilleur-acteur-11694926"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q124"
+    }
+   ]
+  },
+  {
+   "jour": 11,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "moyen",
+     "question": "Quel roi impose le français dans les actes de justice par l'ordonnance de Villers-Cotterêts, en 1539 ?",
+     "choix": [
+      "Louis XI",
+      "Henri IV",
+      "Louis XIV",
+      "François Ier"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Le texte vise à écarter le latin, que peu de gens comprennent. Il ordonne aussi la tenue de registres de baptême, ancêtres de l'état civil.",
+     "source": {
+      "titre": "Wikipédia, Ordonnance de Villers-Cotterêts",
+      "url": "https://fr.wikipedia.org/wiki/Ordonnance_de_Villers-Cotter%C3%AAts"
+     },
+     "id": "q125"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "moyen",
+     "question": "Quel poète a publié « Alcools » en 1913 ?",
+     "choix": [
+      "Jacques Prévert",
+      "Paul Éluard",
+      "Guillaume Apollinaire",
+      "Paul Verlaine"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Le recueil, qui contient « Le Pont Mirabeau », ne comporte aucune ponctuation. Apollinaire composera aussi des poèmes en forme de dessins, les calligrammes.",
+     "source": {
+      "titre": "Encyclopædia Universalis, Alcools",
+      "url": "https://www.universalis.fr/encyclopedie/alcools-fiche-de-lecture/"
+     },
+     "id": "q126"
+    },
+    {
+     "theme": "Art",
+     "niveau": "facile",
+     "question": "Qui a peint « La Jeune Fille à la perle » ?",
+     "choix": [
+      "Pierre Paul Rubens",
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Frans Hals"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Ce tableau d'environ 1665 est conservé au Mauritshuis, à La Haye. Il ne représente sans doute pas une personne précise : c'est une étude de visage, que les Néerlandais appellent « tronie ».",
+     "source": {
+      "titre": "Wikipédia, La Jeune Fille à la perle",
+      "url": "https://fr.wikipedia.org/wiki/La_Jeune_Fille_%C3%A0_la_perle"
+     },
+     "id": "q127"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "facile",
+     "question": "Qui a réalisé « La Grande Vadrouille » ?",
+     "choix": [
+      "Gérard Oury",
+      "Jean Girault",
+      "Claude Zidi",
+      "Francis Veber"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Sorti en 1966 avec Bourvil et Louis de Funès, le film réunit plus de 17 millions de spectateurs. Il reste pendant plus de trente ans le plus grand succès en France, avant d'être dépassé par « Titanic ».",
+     "source": {
+      "titre": "Wikipédia, La Grande Vadrouille",
+      "url": "https://fr.wikipedia.org/wiki/La_Grande_Vadrouille"
+     },
+     "id": "q128"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "moyen",
+     "question": "Dans quel océan se trouve la fosse des Mariannes ?",
+     "choix": [
+      "L'océan Indien",
+      "L'océan Pacifique",
+      "L'océan Arctique",
+      "L'océan Atlantique"
+     ],
+     "bonne_reponse": 1,
+     "explication": "C'est la fosse océanique la plus profonde connue, avec environ 11 000 mètres. L'Everest y tiendrait tout entier sous l'eau.",
+     "source": {
+      "titre": "Wikipédia, Fosse des Mariannes",
+      "url": "https://fr.wikipedia.org/wiki/Fosse_des_Mariannes"
+     },
+     "id": "q129"
+    },
+    {
+     "theme": "Science",
+     "niveau": "facile",
+     "question": "Contre quelle maladie Louis Pasteur vaccine-t-il le jeune Joseph Meister en 1885 ?",
+     "choix": [
+      "Le choléra",
+      "La variole",
+      "La rage",
+      "La tuberculose"
+     ],
+     "bonne_reponse": 2,
+     "explication": "L'enfant, âgé de 9 ans, avait été mordu par un chien et ne développera pas la maladie. Ce succès mène à la création de l'Institut Pasteur, inauguré en 1888.",
+     "source": {
+      "titre": "Wikipédia, Joseph Meister",
+      "url": "https://fr.wikipedia.org/wiki/Joseph_Meister"
+     },
+     "id": "q130"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "moyen",
+     "question": "D'où viennent les mots « gauche » et « droite » en politique ?",
+     "choix": [
+      "De la place des députés en 1789",
+      "De la couleur des bulletins",
+      "De la main levée pour voter",
+      "Des rives de la Seine"
+     ],
+     "bonne_reponse": 0,
+     "explication": "À l'été 1789, l'Assemblée débat de la future Constitution. Les partisans du pouvoir royal se regroupent à droite du président de séance et ses adversaires à gauche.",
+     "source": {
+      "titre": "Wikipédia, Gauche et droite en politique",
+      "url": "https://fr.wikipedia.org/wiki/Gauche_et_droite_en_politique"
+     },
+     "id": "q131"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "facile",
+     "question": "De quel pays vient Bob Marley, figure mondiale du reggae ?",
+     "choix": [
+      "La Barbade",
+      "La Jamaïque",
+      "Trinité-et-Tobago",
+      "Cuba"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Il popularise le reggae avec son groupe, The Wailers. Depuis 2018, le reggae de Jamaïque est inscrit au patrimoine immatériel de l'Unesco.",
+     "source": {
+      "titre": "Wikipédia, Reggae",
+      "url": "https://fr.wikipedia.org/wiki/Reggae"
+     },
+     "id": "q132"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "difficile",
+     "question": "De quelle organisation dépend la Cour européenne des droits de l'homme ?",
+     "choix": [
+      "Le Conseil de l'Europe",
+      "L'OTAN",
+      "L'Union européenne",
+      "L'ONU"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Créé en 1949, le Conseil de l'Europe est distinct de l'Union européenne et compte 46 États. La Cour siège à Strasbourg et peut être saisie par de simples particuliers.",
+     "source": {
+      "titre": "Toute l'Europe, Le Conseil de l'Europe",
+      "url": "https://www.touteleurope.eu/institutions/conseil-europeen-conseil-de-l-ue-conseil-de-l-europe-comment-les-distinguer/"
+     },
+     "id": "q133"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "moyen",
+     "question": "Dans quel pays s'est tenue la COP31 sur le climat, en novembre 2026 ?",
+     "choix": [
+      "L'Australie",
+      "La Turquie",
+      "Le Brésil",
+      "L'Azerbaïdjan"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Réunie à Antalya, la conférence s'est terminée le 22 novembre 2026 sans accord final, après deux jours de prolongation. Le désaccord portait notamment sur les énergies fossiles.",
+     "source": {
+      "titre": "ONU Info, COP31",
+      "url": "https://news.un.org/fr/story/2026/11/1159887"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q134"
+    }
+   ]
+  },
+  {
+   "jour": 12,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "moyen",
+     "question": "Quelle colonie française devient indépendante en 1804 après une révolte d'esclaves ?",
+     "choix": [
+      "La Louisiane",
+      "Haïti",
+      "Le Sénégal",
+      "La Martinique"
+     ],
+     "bonne_reponse": 1,
+     "explication": "L'insurrection de Saint-Domingue commence en 1791, et Toussaint Louverture en est la grande figure. Dessalines proclame l'indépendance le 1er janvier 1804, sous le nom d'Haïti.",
+     "source": {
+      "titre": "Wikipédia, Révolution haïtienne",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_ha%C3%AFtienne"
+     },
+     "id": "q135"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "facile",
+     "question": "Dans quel roman de George Orwell trouve-t-on « Big Brother » ?",
+     "choix": [
+      "Le Meilleur des mondes",
+      "Fahrenheit 451",
+      "La Ferme des animaux",
+      "1984"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Publié en 1949, le roman décrit un régime qui surveille chacun jusque dans ses pensées. Il a aussi popularisé la « novlangue », une langue appauvrie pour empêcher de réfléchir.",
+     "source": {
+      "titre": "Wikipédia, 1984",
+      "url": "https://fr.wikipedia.org/wiki/1984_(roman)"
+     },
+     "id": "q136"
+    },
+    {
+     "theme": "Art",
+     "niveau": "moyen",
+     "question": "Quel peintre autrichien a utilisé des feuilles d'or dans « Le Baiser » ?",
+     "choix": [
+      "Oskar Kokoschka",
+      "Egon Schiele",
+      "Gustav Klimt",
+      "Alfons Mucha"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Peint vers 1908, « Le Baiser » appartient au « cycle d'or » de Klimt. Il est exposé au palais du Belvédère, à Vienne.",
+     "source": {
+      "titre": "Wikipédia, Le Baiser",
+      "url": "https://fr.wikipedia.org/wiki/Le_Baiser_(Klimt)"
+     },
+     "id": "q137"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "difficile",
+     "question": "Quel film a valu à Hattie McDaniel d'être la première personne noire à recevoir un Oscar ?",
+     "choix": [
+      "La Chevauchée fantastique",
+      "Casablanca",
+      "Le Magicien d'Oz",
+      "Autant en emporte le vent"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Elle reçoit en 1940 l'Oscar du meilleur second rôle féminin. À cause de la ségrégation, elle est installée ce soir-là à une table à l'écart du reste de l'équipe.",
+     "source": {
+      "titre": "Wikipédia, Hattie McDaniel",
+      "url": "https://fr.wikipedia.org/wiki/Hattie_McDaniel"
+     },
+     "id": "q138"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "moyen",
+     "question": "Quelle étendue d'eau borde les terres émergées les plus basses du monde ?",
+     "choix": [
+      "La mer Morte",
+      "La mer Caspienne",
+      "La mer d'Aral",
+      "Le lac Assal"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Ses rives se trouvent à plus de 400 mètres sous le niveau des océans. Son eau est environ huit fois plus salée que celle de l'océan, ce qui permet d'y flotter sans effort.",
+     "source": {
+      "titre": "Wikipédia, Mer Morte",
+      "url": "https://fr.wikipedia.org/wiki/Mer_Morte"
+     },
+     "id": "q139"
+    },
+    {
+     "theme": "Science",
+     "niveau": "moyen",
+     "question": "Sur quelle planète observe-t-on la Grande Tache rouge ?",
+     "choix": [
+      "Neptune",
+      "Mars",
+      "Saturne",
+      "Jupiter"
+     ],
+     "bonne_reponse": 3,
+     "explication": "C'est une tempête géante, plus large que la Terre, observée depuis au moins le XIXe siècle. Elle rétrécit peu à peu.",
+     "source": {
+      "titre": "Wikipédia, Grande Tache rouge",
+      "url": "https://fr.wikipedia.org/wiki/Grande_Tache_rouge"
+     },
+     "id": "q140"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "moyen",
+     "question": "En quelle année débute la première cohabitation de la Ve République ?",
+     "choix": [
+      "1981",
+      "1986",
+      "1993",
+      "1997"
+     ],
+     "bonne_reponse": 1,
+     "explication": "La droite remporte les législatives et le président François Mitterrand nomme Jacques Chirac Premier ministre. Deux autres cohabitations suivront, de 1993 à 1995 et de 1997 à 2002.",
+     "source": {
+      "titre": "Vie publique, La première cohabitation",
+      "url": "https://www.vie-publique.fr/eclairage/37994-une-premiere-sous-la-ve-republique-la-cohabitation-de-1986-1988"
+     },
+     "id": "q141"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "difficile",
+     "question": "Quelle pédagogue française a formé Aaron Copland, Philip Glass et Quincy Jones ?",
+     "choix": [
+      "Nadia Boulanger",
+      "Cécile Chaminade",
+      "Germaine Tailleferre",
+      "Marguerite Long"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Des musiciens du monde entier sont venus étudier avec elle. Elle fut aussi l'une des premières femmes à diriger de grands orchestres.",
+     "source": {
+      "titre": "Wikipédia, Nadia Boulanger",
+      "url": "https://fr.wikipedia.org/wiki/Nadia_Boulanger"
+     },
+     "id": "q142"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "moyen",
+     "question": "Dans le sigle BRICS, quel pays le S désigne-t-il ?",
+     "choix": [
+      "L'Afrique du Sud",
+      "La Suède",
+      "Singapour",
+      "L'Arabie saoudite"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Le groupe réunit au départ le Brésil, la Russie, l'Inde et la Chine. L'Afrique du Sud (South Africa) les rejoint en 2011, avant un nouvel élargissement en 2024.",
+     "source": {
+      "titre": "Wikipédia, BRICS",
+      "url": "https://fr.wikipedia.org/wiki/BRICS"
+     },
+     "id": "q143"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "facile",
+     "question": "Qui est devenu maire de Paris en mars 2026 ?",
+     "choix": [
+      "David Belliard",
+      "Pierre-Yves Bournazel",
+      "Rachida Dati",
+      "Emmanuel Grégoire"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Il est élu par le Conseil de Paris le 29 mars 2026, après les élections municipales, et succède à Anne Hidalgo. En France, ce sont les conseillers municipaux qui élisent le maire, pas directement les habitants.",
+     "source": {
+      "titre": "Ville de Paris, élection du maire",
+      "url": "https://www.paris.fr/pages/emmanuel-gregoire-elu-officiellement-maire-de-paris-34421"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q144"
+    }
+   ]
+  },
+  {
+   "jour": 13,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "difficile",
+     "question": "Qui achève le premier tour du monde après la mort de Magellan, en 1522 ?",
+     "choix": [
+      "Francis Drake",
+      "Amerigo Vespucci",
+      "Vasco de Gama",
+      "Juan Sebastián Elcano"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Magellan est tué aux Philippines en 1521. Elcano ramène en Espagne le dernier navire, la Victoria, avec une petite partie seulement des quelque 240 hommes embarqués trois ans plus tôt.",
+     "source": {
+      "titre": "Wikipédia, Juan Sebastián Elcano",
+      "url": "https://fr.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_Elcano"
+     },
+     "id": "q145"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "moyen",
+     "question": "Quel recueil de Baudelaire est condamné par la justice en 1857 ?",
+     "choix": [
+      "Les Contemplations",
+      "Les Fleurs du mal",
+      "Le Spleen de Paris",
+      "Une saison en enfer"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Le tribunal condamne le poète à une amende et fait retirer six poèmes jugés immoraux. La Cour de cassation n'annule cette condamnation qu'en 1949.",
+     "source": {
+      "titre": "Wikipédia, Les Fleurs du mal",
+      "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal"
+     },
+     "id": "q146"
+    },
+    {
+     "theme": "Art",
+     "niveau": "facile",
+     "question": "Quel architecte a consacré sa vie à la Sagrada Família de Barcelone ?",
+     "choix": [
+      "Oscar Niemeyer",
+      "Le Corbusier",
+      "Santiago Calatrava",
+      "Antoni Gaudí"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Gaudí reprend le chantier en 1883 et y travaille jusqu'à sa mort, renversé par un tramway en 1926. Il est enterré dans la crypte de la basilique.",
+     "source": {
+      "titre": "Wikipédia, Sagrada Família",
+      "url": "https://fr.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+     },
+     "id": "q147"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "facile",
+     "question": "Dans quel film Charlie Chaplin se moque-t-il d'Hitler ?",
+     "choix": [
+      "Monsieur Verdoux",
+      "Les Temps modernes",
+      "Le Dictateur",
+      "Les Lumières de la ville"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Sorti en 1940, c'est le premier film entièrement parlant de Chaplin. Il y joue deux rôles : le dictateur Hynkel et un barbier juif qui lui ressemble.",
+     "source": {
+      "titre": "Wikipédia, Le Dictateur",
+      "url": "https://fr.wikipedia.org/wiki/Le_Dictateur"
+     },
+     "id": "q148"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "difficile",
+     "question": "Dans quelle capitale le Nil Blanc et le Nil Bleu se rejoignent-ils ?",
+     "choix": [
+      "Addis-Abeba",
+      "Le Caire",
+      "Khartoum",
+      "Kampala"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Le Nil Bleu descend des hauts plateaux d'Éthiopie et le Nil Blanc vient de la région des Grands Lacs. Réunis au Soudan, ils forment le Nil, qui remonte vers la Méditerranée.",
+     "source": {
+      "titre": "Wikipédia, Khartoum",
+      "url": "https://fr.wikipedia.org/wiki/Khartoum"
+     },
+     "id": "q149"
+    },
+    {
+     "theme": "Science",
+     "niveau": "difficile",
+     "question": "Quel mathématicien a démontré le grand théorème de Fermat dans les années 1990 ?",
+     "choix": [
+      "Grigori Perelman",
+      "Andrew Wiles",
+      "Alexandre Grothendieck",
+      "Henri Poincaré"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Au XVIIe siècle, Fermat affirme posséder une preuve, trop longue pour la marge de son livre. Il a fallu plus de 350 ans pour qu'Andrew Wiles en publie une, en 1995.",
+     "source": {
+      "titre": "Wikipédia, Dernier théorème de Fermat",
+      "url": "https://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat"
+     },
+     "id": "q150"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "difficile",
+     "question": "Quelle autorité peut-on saisir en cas de discrimination ou de litige avec un service public ?",
+     "choix": [
+      "Le Conseil d'État",
+      "Le Défenseur des droits",
+      "Le Conseil constitutionnel",
+      "La Cour des comptes"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Créée en 2011, cette autorité indépendante a notamment remplacé le Médiateur de la République. Elle défend aussi les droits de l'enfant.",
+     "source": {
+      "titre": "Wikipédia, Défenseur des droits",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9fenseur_des_droits"
+     },
+     "id": "q151"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "facile",
+     "question": "Quelle chanteuse a rendu célèbre « La Vie en rose » ?",
+     "choix": [
+      "Juliette Gréco",
+      "Édith Piaf",
+      "Dalida",
+      "Barbara"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Édith Piaf en imagine les paroles en 1945, sur une musique de Louiguy, et la chanson fait le tour du monde. Celle qu'on surnomme « la Môme » a commencé par chanter dans la rue.",
+     "source": {
+      "titre": "Wikipédia, La Vie en rose",
+      "url": "https://fr.wikipedia.org/wiki/La_Vie_en_rose"
+     },
+     "id": "q152"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "moyen",
+     "question": "En octobre 1962, dans quel pays la découverte de missiles soviétiques fait-elle craindre une guerre nucléaire ?",
+     "choix": [
+      "Cuba",
+      "La Turquie",
+      "La Corée du Nord",
+      "Le Viêt Nam"
+     ],
+     "bonne_reponse": 0,
+     "explication": "La crise oppose Kennedy et Khrouchtchev pendant environ deux semaines. Les Soviétiques retirent leurs missiles, et une ligne directe, le « téléphone rouge », est créée en 1963 entre Moscou et Washington.",
+     "source": {
+      "titre": "Wikipédia, Crise des missiles de Cuba",
+      "url": "https://fr.wikipedia.org/wiki/Crise_des_missiles_de_Cuba"
+     },
+     "id": "q153"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "difficile",
+     "question": "Quel chimiste français a reçu le prix Nobel de chimie en octobre 2026 ?",
+     "choix": [
+      "Yves Chauvin",
+      "Jean-Marie Lehn",
+      "Jean-Pierre Sauvage",
+      "Henri Kagan"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Il partage le prix avec le Japonais Kenso Soai. Leurs travaux portent sur la façon de fabriquer une molécule plutôt que son image dans un miroir, une différence capitale pour les médicaments.",
+     "source": {
+      "titre": "Ministère de l'Enseignement supérieur, Henri Kagan",
+      "url": "https://www.enseignementsup-recherche.gouv.fr/fr/henri-kagan-recompense-par-le-prix-nobel-de-chimie-2026-104397"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q154"
+    }
+   ]
+  },
+  {
+   "jour": 14,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "facile",
+     "question": "Quelle femme refuse de céder sa place dans un bus de Montgomery, en 1955 ?",
+     "choix": [
+      "Harriet Tubman",
+      "Rosa Parks",
+      "Angela Davis",
+      "Coretta Scott King"
+     ],
+     "bonne_reponse": 1,
+     "explication": "Son arrestation déclenche un boycott des bus de plus d'un an, mené par Martin Luther King. La Cour suprême juge ensuite la ségrégation dans ces bus contraire à la Constitution.",
+     "source": {
+      "titre": "Wikipédia, Rosa Parks",
+      "url": "https://fr.wikipedia.org/wiki/Rosa_Parks"
+     },
+     "id": "q155"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "difficile",
+     "question": "Quel poète martiniquais a écrit « Cahier d'un retour au pays natal » ?",
+     "choix": [
+      "Frantz Fanon",
+      "Édouard Glissant",
+      "Aimé Césaire",
+      "Léopold Sédar Senghor"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Césaire y défend la « négritude », une affirmation de la culture et de la dignité noires, avec Senghor et Damas. Il fut aussi maire de Fort-de-France pendant plus de cinquante ans.",
+     "source": {
+      "titre": "Wikipédia, Aimé Césaire",
+      "url": "https://fr.wikipedia.org/wiki/Aim%C3%A9_C%C3%A9saire"
+     },
+     "id": "q156"
+    },
+    {
+     "theme": "Art",
+     "niveau": "difficile",
+     "question": "Quel peintre français est connu pour son « outrenoir » ?",
+     "choix": [
+      "Yves Klein",
+      "Georges Mathieu",
+      "Pierre Soulages",
+      "Hans Hartung"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Dans ces toiles entièrement noires, ce sont les reflets de la lumière sur la matière qui créent l'image. Un musée lui est consacré à Rodez, sa ville natale.",
+     "source": {
+      "titre": "Wikipédia, Pierre Soulages",
+      "url": "https://fr.wikipedia.org/wiki/Pierre_Soulages"
+     },
+     "id": "q157"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "moyen",
+     "question": "Qui a réalisé « Metropolis » en 1927 ?",
+     "choix": [
+      "Fritz Lang",
+      "Sergueï Eisenstein",
+      "Robert Wiene",
+      "Friedrich Wilhelm Murnau"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Ce film muet allemand imagine une cité où les ouvriers triment dans la ville basse pour une élite installée dans les hauteurs. Une version presque complète a été retrouvée en Argentine des décennies plus tard.",
+     "source": {
+      "titre": "Wikipédia, Metropolis",
+      "url": "https://fr.wikipedia.org/wiki/Metropolis_(film,_1927)"
+     },
+     "id": "q158"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "facile",
+     "question": "À quel royaume appartient le Groenland ?",
+     "choix": [
+      "Le Royaume-Uni",
+      "La Suède",
+      "La Norvège",
+      "Le Danemark"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Cette île, la plus grande du monde, est un territoire autonome du Danemark. En 1982, ses habitants ont voté par référendum pour quitter la Communauté économique européenne.",
+     "source": {
+      "titre": "Wikipédia, Groenland",
+      "url": "https://fr.wikipedia.org/wiki/Groenland"
+     },
+     "id": "q159"
+    },
+    {
+     "theme": "Science",
+     "niveau": "facile",
+     "question": "Quel est l'organe le plus étendu et le plus lourd du corps humain ?",
+     "choix": [
+      "Les poumons",
+      "Le foie",
+      "La peau",
+      "Le cerveau"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Chez l'adulte, la peau couvre près de 2 m². Elle protège des microbes, aide à réguler la température et fabrique de la vitamine D au soleil.",
+     "source": {
+      "titre": "Wikipédia, Peau",
+      "url": "https://fr.wikipedia.org/wiki/Peau"
+     },
+     "id": "q160"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "facile",
+     "question": "Quel bâtiment abrite les bureaux du Premier ministre français ?",
+     "choix": [
+      "Le palais du Luxembourg",
+      "Le palais Bourbon",
+      "Le palais de l'Élysée",
+      "L'hôtel de Matignon"
+     ],
+     "bonne_reponse": 3,
+     "explication": "L'hôtel de Matignon, dans le 7e arrondissement de Paris, accueille les chefs du gouvernement depuis les années 1930. Son parc est l'un des plus grands jardins privés de la capitale.",
+     "source": {
+      "titre": "Wikipédia, Hôtel de Matignon",
+      "url": "https://fr.wikipedia.org/wiki/H%C3%B4tel_de_Matignon"
+     },
+     "id": "q161"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "moyen",
+     "question": "Dans quelle ville Rouget de Lisle compose-t-il « La Marseillaise » en 1792 ?",
+     "choix": [
+      "Marseille",
+      "Paris",
+      "Strasbourg",
+      "Lyon"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Il s'agit d'un chant de guerre pour l'armée du Rhin. Il doit son nom aux volontaires marseillais qui le chantent en arrivant à Paris.",
+     "source": {
+      "titre": "Wikipédia, La Marseillaise",
+      "url": "https://fr.wikipedia.org/wiki/La_Marseillaise"
+     },
+     "id": "q162"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "difficile",
+     "question": "Dans quelle ville siège l'Union africaine ?",
+     "choix": [
+      "Le Caire",
+      "Nairobi",
+      "Addis-Abeba",
+      "Dakar"
+     ],
+     "bonne_reponse": 2,
+     "explication": "L'Union africaine succède en 2002 à l'Organisation de l'unité africaine, fondée en 1963 dans la même ville. Elle compte 55 États membres.",
+     "source": {
+      "titre": "Wikipédia, Union africaine",
+      "url": "https://fr.wikipedia.org/wiki/Union_africaine"
+     },
+     "id": "q163"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "moyen",
+     "question": "Quel film a reçu le César du meilleur film en février 2026 ?",
+     "choix": [
+      "La Femme la plus riche du monde",
+      "Nouvelle Vague",
+      "Dossier 137",
+      "L'Attachement"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Le film est réalisé par Carine Tardieu. Léa Drucker et Laurent Lafitte ont reçu les prix d'interprétation, et Richard Linklater celui de la réalisation pour « Nouvelle Vague ».",
+     "source": {
+      "titre": "Euronews, César 2026",
+      "url": "https://fr.euronews.com/2026/02/27/ceremonie-des-cesar-2026-une-edition-sous-le-signe-du-panache-et-de-lequilibre"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q164"
+    }
+   ]
+  },
+  {
+   "jour": 15,
+   "questions": [
+    {
+     "theme": "Histoire",
+     "niveau": "moyen",
+     "question": "En quelle année a lieu la Commune de Paris ?",
+     "choix": [
+      "1830",
+      "1848",
+      "1871",
+      "1889"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Cette insurrection dure un peu plus de deux mois, de mars à mai 1871, après la défaite face à la Prusse. Elle s'achève par une répression très meurtrière, la Semaine sanglante.",
+     "source": {
+      "titre": "Wikipédia, Commune de Paris",
+      "url": "https://fr.wikipedia.org/wiki/Commune_de_Paris"
+     },
+     "id": "q165"
+    },
+    {
+     "theme": "Littérature",
+     "niveau": "moyen",
+     "question": "Vers quelle île Ulysse tente-t-il de rentrer dans « L'Odyssée » ?",
+     "choix": [
+      "La Crète",
+      "Chypre",
+      "Ithaque",
+      "Rhodes"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Après la guerre de Troie, son voyage de retour dure dix ans. À Ithaque, Pénélope repousse ses prétendants en défaisant la nuit la toile qu'elle tisse le jour.",
+     "source": {
+      "titre": "Wikipédia, Odyssée",
+      "url": "https://fr.wikipedia.org/wiki/Odyss%C3%A9e"
+     },
+     "id": "q166"
+    },
+    {
+     "theme": "Art",
+     "niveau": "facile",
+     "question": "Qui a sculpté « Le Penseur » ?",
+     "choix": [
+      "Constantin Brâncuși",
+      "Antoine Bourdelle",
+      "Auguste Rodin",
+      "Aristide Maillol"
+     ],
+     "bonne_reponse": 2,
+     "explication": "La figure est d'abord conçue pour « La Porte de l'Enfer », inspirée de Dante. Rodin en tire ensuite une statue indépendante, devenue l'une des plus connues au monde.",
+     "source": {
+      "titre": "Wikipédia, Le Penseur",
+      "url": "https://fr.wikipedia.org/wiki/Le_Penseur"
+     },
+     "id": "q167"
+    },
+    {
+     "theme": "Cinéma",
+     "niveau": "moyen",
+     "question": "Qui a réalisé « La Haine », sorti en 1995 ?",
+     "choix": [
+      "Jacques Audiard",
+      "Luc Besson",
+      "Cédric Klapisch",
+      "Mathieu Kassovitz"
+     ],
+     "bonne_reponse": 3,
+     "explication": "Tourné en noir et blanc, le film suit trois amis de banlieue pendant une journée. Il reçoit le prix de la mise en scène à Cannes et révèle Vincent Cassel.",
+     "source": {
+      "titre": "Wikipédia, La Haine",
+      "url": "https://fr.wikipedia.org/wiki/La_Haine"
+     },
+     "id": "q168"
+    },
+    {
+     "theme": "Géographie",
+     "niveau": "facile",
+     "question": "Quelle est la capitale de la Nouvelle-Calédonie ?",
+     "choix": [
+      "Nouméa",
+      "Port-Vila",
+      "Mata Utu",
+      "Papeete"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Cet archipel du Pacifique sud est français depuis 1853. Il possède d'importantes réserves de nickel et l'un des plus grands lagons du monde.",
+     "source": {
+      "titre": "Wikipédia, Nouvelle-Calédonie",
+      "url": "https://fr.wikipedia.org/wiki/Nouvelle-Cal%C3%A9donie"
+     },
+     "id": "q169"
+    },
+    {
+     "theme": "Science",
+     "niveau": "moyen",
+     "question": "Qui a proposé la théorie de la dérive des continents en 1912 ?",
+     "choix": [
+      "Alfred Wegener",
+      "Charles Lyell",
+      "Haroun Tazieff",
+      "Charles Richter"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Wegener remarque que l'Amérique du Sud et l'Afrique s'emboîtent et partagent des fossiles. Son idée, longtemps rejetée, prépare la tectonique des plaques des années 1960.",
+     "source": {
+      "titre": "Wikipédia, Dérive des continents",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9rive_des_continents"
+     },
+     "id": "q170"
+    },
+    {
+     "theme": "Politique",
+     "niveau": "difficile",
+     "question": "Une fois votée, qui promulgue une loi en France ?",
+     "choix": [
+      "Le président du Sénat",
+      "Le Premier ministre",
+      "Le président de la République",
+      "Le président de l'Assemblée nationale"
+     ],
+     "bonne_reponse": 2,
+     "explication": "Il dispose de quinze jours après la transmission du texte au gouvernement. La loi est ensuite publiée au Journal officiel, étape nécessaire pour qu'elle s'applique.",
+     "source": {
+      "titre": "Vie publique, Quand la loi entre-t-elle en vigueur ?",
+      "url": "https://www.vie-publique.fr/fiches/19532-quand-la-loi-entre-t-elle-en-vigueur"
+     },
+     "id": "q171"
+    },
+    {
+     "theme": "Musique",
+     "niveau": "moyen",
+     "question": "Quel ballet de Stravinsky provoque un scandale à Paris en 1913 ?",
+     "choix": [
+      "Le Sacre du printemps",
+      "L'Oiseau de feu",
+      "Pulcinella",
+      "Petrouchka"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Les rythmes de la musique et la danse de Nijinski choquent une partie du public. La création a lieu au théâtre des Champs-Élysées, ouvert la même année.",
+     "source": {
+      "titre": "Wikipédia, Le Sacre du printemps",
+      "url": "https://fr.wikipedia.org/wiki/Le_Sacre_du_printemps"
+     },
+     "id": "q172"
+    },
+    {
+     "theme": "Relations internationales",
+     "niveau": "difficile",
+     "question": "Quels organismes sont imaginés lors de la conférence de Bretton Woods, en 1944 ?",
+     "choix": [
+      "Le FMI et la Banque mondiale",
+      "L'OTAN et l'OMC",
+      "L'OPEP et l'OCDE",
+      "L'Unesco et l'OMS"
+     ],
+     "bonne_reponse": 0,
+     "explication": "Quarante-quatre pays s'y réunissent pour organiser l'économie d'après-guerre. Ils créent aussi un système de monnaies liées au dollar, abandonné dans les années 1970.",
+     "source": {
+      "titre": "Wikipédia, Accords de Bretton Woods",
+      "url": "https://fr.wikipedia.org/wiki/Accords_de_Bretton_Woods"
+     },
+     "id": "q173"
+    },
+    {
+     "theme": "Actualité",
+     "niveau": "difficile",
+     "question": "Combien de médailles la France a-t-elle remportées aux Jeux d'hiver de Milan-Cortina, en février 2026 ?",
+     "choix": [
+      "9",
+      "15",
+      "23",
+      "31"
+     ],
+     "bonne_reponse": 2,
+     "explication": "C'est un record national aux Jeux d'hiver, avec huit titres. Le biathlon a rapporté à lui seul 13 médailles, dont 6 en or.",
+     "source": {
+      "titre": "Boursorama, Les grands moments sportifs de 2026",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/les-grands-moments-sportifs-de-l-annee-2026-21e73b7d79c8cfb98dffa4b2afca7c31"
+     },
+     "verifie_le": "2026-12-26",
+     "id": "q174"
+    }
+   ]
+  }
+ ],
+ "libre": [
+  {
+   "theme": "Histoire",
+   "niveau": "facile",
+   "question": "En quelle année le mur de Berlin est-il tombé ?",
+   "choix": [
+    "1985",
+    "1987",
+    "1989",
+    "1991"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Construit dans la nuit du 12 au 13 août 1961, le mur s'ouvre dans la nuit du 9 au 10 novembre 1989. L'Allemagne est réunifiée moins d'un an plus tard, le 3 octobre 1990.",
+   "source": {
+    "titre": "Wikipédia, Mur de Berlin",
+    "url": "https://fr.wikipedia.org/wiki/Mur_de_Berlin"
+   },
+   "id": "q051"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "moyen",
+   "question": "Quelle femme pharaon a fait bâtir le temple funéraire de Deir el-Bahari ?",
+   "choix": [
+    "Néfertiti",
+    "Néfertari",
+    "Cléopâtre VII",
+    "Hatchepsout"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Souveraine de la XVIIIe dynastie, Hatchepsout lance aussi une expédition au pays de Pount, qui rapporte encens et myrrhe. Après sa mort, son nom est effacé, sans doute sur ordre de Thoutmôsis III.",
+   "source": {
+    "titre": "Wikipédia, Hatchepsout",
+    "url": "https://fr.wikipedia.org/wiki/Hatchepsout"
+   },
+   "id": "q052"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "moyen",
+   "question": "Qui dirige le gouvernement du Front populaire en juin 1936 ?",
+   "choix": [
+    "Édouard Herriot",
+    "Édouard Daladier",
+    "Léon Blum",
+    "Maurice Thorez"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Son gouvernement instaure deux semaines de congés payés et la semaine de 40 heures, contre 48 auparavant. Il est aussi le premier en France à compter des femmes, dont Irène Joliot-Curie.",
+   "source": {
+    "titre": "Wikipédia, Front populaire",
+    "url": "https://fr.wikipedia.org/wiki/Front_populaire_(France)"
+   },
+   "id": "q053"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "difficile",
+   "question": "Dans quel village imaginaire se déroule « Cent ans de solitude » de Gabriel García Márquez ?",
+   "choix": [
+    "Comala",
+    "Santa María",
+    "Yoknapatawpha",
+    "Macondo"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le roman, paru en 1967, suit la famille Buendía sur plusieurs générations à Macondo. Son auteur, colombien, reçoit le prix Nobel de littérature en 1982.",
+   "source": {
+    "titre": "Wikipédia, Cent ans de solitude",
+    "url": "https://fr.wikipedia.org/wiki/Cent_Ans_de_solitude"
+   },
+   "id": "q054"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "moyen",
+   "question": "Quelle est la particularité du roman « La Disparition » de Georges Perec ?",
+   "choix": [
+    "Il n'a aucune ponctuation",
+    "Il ne contient jamais la lettre e",
+    "Il se lit aussi de la fin au début",
+    "Il tient en une seule phrase"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Perec écrit environ 300 pages sans la lettre la plus fréquente du français. Ce procédé s'appelle un lipogramme. L'auteur était membre de l'Oulipo, un groupe qui invente des contraintes d'écriture.",
+   "source": {
+    "titre": "Wikipédia, La Disparition",
+    "url": "https://fr.wikipedia.org/wiki/La_Disparition_(roman)"
+   },
+   "id": "q055"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "facile",
+   "question": "Quel roman commence par « Aujourd'hui, maman est morte » ?",
+   "choix": [
+    "La Peste",
+    "Voyage au bout de la nuit",
+    "L'Étranger",
+    "La Nausée"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Ces mots d'Albert Camus, publiés en 1942, présentent Meursault, un employé de bureau d'Alger qui semble détaché de tout. Camus reçoit le prix Nobel de littérature en 1957.",
+   "source": {
+    "titre": "L'Étudiant, L'Étranger d'Albert Camus",
+    "url": "https://www.letudiant.fr/college/methodologie-college/article/l-etranger-d-albert-camus-resume-et-fiche-de-lecture.html"
+   },
+   "id": "q056"
+  },
+  {
+   "theme": "Art",
+   "niveau": "difficile",
+   "question": "Quelle peintre du XVIIe siècle est célèbre pour « Judith décapitant Holopherne » ?",
+   "choix": [
+    "Élisabeth Vigée Le Brun",
+    "Artemisia Gentileschi",
+    "Mary Cassatt",
+    "Sofonisba Anguissola"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Influencée par le Caravage, elle fut la première femme admise à l'Académie du dessin de Florence. Une version du tableau est aux Offices, à Florence, et une autre à Naples.",
+   "source": {
+    "titre": "Wikipédia, Artemisia Gentileschi",
+    "url": "https://fr.wikipedia.org/wiki/Artemisia_Gentileschi"
+   },
+   "id": "q057"
+  },
+  {
+   "theme": "Art",
+   "niveau": "facile",
+   "question": "Quel peintre a écrit « Ceci n'est pas une pipe » sous l'image d'une pipe ?",
+   "choix": [
+    "René Magritte",
+    "Joan Miró",
+    "Max Ernst",
+    "Salvador Dalí"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le tableau, peint vers 1928-1929, s'intitule « La Trahison des images ». Il rappelle que l'image d'un objet n'est pas l'objet : personne ne peut fumer cette pipe-là.",
+   "source": {
+    "titre": "Wikipédia, La Trahison des images",
+    "url": "https://fr.wikipedia.org/wiki/La_Trahison_des_images"
+   },
+   "id": "q058"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "moyen",
+   "question": "De quel film japonais « Les Sept Mercenaires » est-il l'adaptation en western ?",
+   "choix": [
+    "Les Sept Samouraïs",
+    "Le Garde du corps",
+    "Rashōmon",
+    "Ran"
+   ],
+   "bonne_reponse": 0,
+   "explication": "John Sturges transpose en 1960 le film d'Akira Kurosawa, sorti en 1954. Les samouraïs qui défendent un village deviennent des tireurs de l'Ouest.",
+   "source": {
+    "titre": "Wikipédia, Les Sept Mercenaires",
+    "url": "https://fr.wikipedia.org/wiki/Les_Sept_Mercenaires"
+   },
+   "id": "q059"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "moyen",
+   "question": "Dans quel film un magnat meurt-il en prononçant le mot « Rosebud » ?",
+   "choix": [
+    "Boulevard du crépuscule",
+    "Le Faucon maltais",
+    "Citizen Kane",
+    "Casablanca"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Sorti en 1941, le film suit un journaliste qui cherche le sens de ce dernier mot. Orson Welles n'avait qu'environ 25 ans quand il l'a réalisé, tout en jouant le rôle principal.",
+   "source": {
+    "titre": "Wikipédia, Citizen Kane",
+    "url": "https://fr.wikipedia.org/wiki/Citizen_Kane"
+   },
+   "id": "q060"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "facile",
+   "question": "Qui a composé la musique de « Star Wars » et des « Dents de la mer » ?",
+   "choix": [
+    "Hans Zimmer",
+    "Maurice Jarre",
+    "Ennio Morricone",
+    "John Williams"
+   ],
+   "bonne_reponse": 3,
+   "explication": "On lui doit aussi les musiques d'« E.T. » et d'« Indiana Jones ». Il a remporté cinq Oscars, le premier pour « Un violon sur le toit ».",
+   "source": {
+    "titre": "Wikipédia, John Williams",
+    "url": "https://fr.wikipedia.org/wiki/John_Williams_(compositeur)"
+   },
+   "id": "q061"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "moyen",
+   "question": "Quel est le lac le plus profond du monde ?",
+   "choix": [
+    "Le lac Victoria",
+    "Le lac Supérieur",
+    "Le lac Tanganyika",
+    "Le lac Baïkal"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Situé en Sibérie, en Russie, le lac Baïkal atteint 1 642 mètres de profondeur. Vieux d'environ 25 millions d'années, il contient à lui seul près de 20 % de l'eau douce de surface de la planète.",
+   "source": {
+    "titre": "Wikipédia, Lac Baïkal",
+    "url": "https://fr.wikipedia.org/wiki/Lac_Ba%C3%AFkal"
+   },
+   "id": "q062"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "difficile",
+   "question": "Lequel de ces pays n'a pas accès à la mer et n'est entouré que de pays qui n'y ont pas accès non plus ?",
+   "choix": [
+    "La Bolivie",
+    "L'Ouzbékistan",
+    "La Suisse",
+    "La Mongolie"
+   ],
+   "bonne_reponse": 1,
+   "explication": "On parle de pays « doublement enclavé » : il faut traverser au moins deux frontières pour atteindre la mer. Il n'en existe que deux au monde, l'Ouzbékistan et le Liechtenstein.",
+   "source": {
+    "titre": "Wikipédia, Pays sans accès à la mer",
+    "url": "https://fr.wikipedia.org/wiki/Pays_sans_acc%C3%A8s_%C3%A0_la_mer"
+   },
+   "id": "q063"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "facile",
+   "question": "Quelle montagne est le point culminant de l'Afrique ?",
+   "choix": [
+    "Le mont Kenya",
+    "Le Kilimandjaro",
+    "Le Toubkal",
+    "Le mont Cameroun"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Situé en Tanzanie, le Kilimandjaro est formé de trois volcans. Son sommet, le pic Uhuru, culmine à près de 5 892 mètres.",
+   "source": {
+    "titre": "Wikipédia, Kilimandjaro",
+    "url": "https://fr.wikipedia.org/wiki/Kilimandjaro"
+   },
+   "id": "q064"
+  },
+  {
+   "theme": "Science",
+   "niveau": "facile",
+   "question": "Combien de temps la lumière du Soleil met-elle environ pour atteindre la Terre ?",
+   "choix": [
+    "1 heure",
+    "1 seconde",
+    "8 minutes",
+    "1 journée"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La lumière parcourt les quelque 150 millions de kilomètres qui nous séparent du Soleil en 8 minutes et 19 secondes. Nous voyons donc toujours le Soleil avec un peu de retard.",
+   "source": {
+    "titre": "Wikipédia, Unité astronomique",
+    "url": "https://fr.wikipedia.org/wiki/Unit%C3%A9_astronomique"
+   },
+   "id": "q065"
+  },
+  {
+   "theme": "Science",
+   "niveau": "facile",
+   "question": "Quel organe produit l'insuline ?",
+   "choix": [
+    "Le pancréas",
+    "Le foie",
+    "Les reins",
+    "La rate"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'insuline fait baisser le taux de sucre dans le sang en aidant les cellules à absorber le glucose. Elle a été découverte à Toronto en 1921, notamment par Frederick Banting et Charles Best.",
+   "source": {
+    "titre": "Wikipédia, Insuline",
+    "url": "https://fr.wikipedia.org/wiki/Insuline"
+   },
+   "id": "q066"
+  },
+  {
+   "theme": "Science",
+   "niveau": "moyen",
+   "question": "Combien de chromosomes contient normalement une cellule humaine, hors cellules reproductrices ?",
+   "choix": [
+    "23",
+    "46",
+    "48",
+    "92"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Ils sont répartis en 23 paires, dont une paire de chromosomes sexuels. Ce nombre ne dit rien de la complexité d'une espèce : le chien possède 39 paires de chromosomes.",
+   "source": {
+    "titre": "National Human Genome Research Institute, Chromosomes",
+    "url": "https://www.genome.gov/about-genomics/fact-sheets/Chromosomes-Fact-Sheet"
+   },
+   "id": "q067"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "moyen",
+   "question": "En France, quelle est la durée du mandat d'un sénateur ?",
+   "choix": [
+    "5 ans",
+    "6 ans",
+    "7 ans",
+    "9 ans"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La moitié des sièges est renouvelée tous les trois ans. Les sénateurs sont élus au suffrage indirect par environ 162 000 grands électeurs, et non directement par l'ensemble des citoyens.",
+   "source": {
+    "titre": "Vie publique, L'élection des sénateurs",
+    "url": "https://www.vie-publique.fr/fiches/19586-lelection-des-senateurs-senatoriales"
+   },
+   "id": "q068"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "moyen",
+   "question": "En quelle année est promulguée la loi française de séparation des Églises et de l'État ?",
+   "choix": [
+    "1881",
+    "1905",
+    "1936",
+    "1958"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La loi du 9 décembre 1905 garantit la liberté de conscience et le libre exercice des cultes. Elle prévoit aussi que l'État ne reconnaît, ne salarie ni ne subventionne aucun culte.",
+   "source": {
+    "titre": "Ministère de l'Intérieur, La loi de 1905",
+    "url": "https://www.interieur.gouv.fr/actualites/actualites-du-ministere/loi-de-1905-pierre-angulaire-de-laicite-en-france"
+   },
+   "id": "q069"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "difficile",
+   "question": "Quel poète a écrit le texte chanté à la fin de la Neuvième Symphonie de Beethoven ?",
+   "choix": [
+    "Johann Wolfgang von Goethe",
+    "Heinrich Heine",
+    "Friedrich von Schiller",
+    "Novalis"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Beethoven met en musique l'« Hymne à la joie » de Schiller, avec chœur et solistes. L'œuvre est créée à Vienne le 7 mai 1824. Sa mélodie est devenue l'hymne européen.",
+   "source": {
+    "titre": "Larousse, Symphonie n° 9",
+    "url": "https://www.larousse.fr/encyclopedie/oeuvre/wd/135067"
+   },
+   "id": "q070"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "moyen",
+   "question": "De quel instrument jouait Django Reinhardt, pionnier du jazz manouche ?",
+   "choix": [
+    "La clarinette",
+    "La guitare",
+    "La contrebasse",
+    "L'accordéon"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Brûlé à la main gauche dans l'incendie de sa caravane en 1928, il invente une technique de solo à deux doigts. Il fonde ensuite, avec Stéphane Grappelli, le Quintette du Hot Club de France.",
+   "source": {
+    "titre": "Wikipédia, Django Reinhardt",
+    "url": "https://fr.wikipedia.org/wiki/Django_Reinhardt"
+   },
+   "id": "q071"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "moyen",
+   "question": "Lequel de ces pays n'a pas signé le traité de Rome qui crée la Communauté économique européenne en 1957 ?",
+   "choix": [
+    "Les Pays-Bas",
+    "Le Luxembourg",
+    "L'Italie",
+    "Le Royaume-Uni"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les six signataires du 25 mars 1957 sont l'Allemagne de l'Ouest, la Belgique, la France, l'Italie, le Luxembourg et les Pays-Bas. Un second traité, signé le même jour, crée Euratom.",
+   "source": {
+    "titre": "Toute l'Europe, Les traités de Rome",
+    "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/les-traites-de-rome-1957/"
+   },
+   "id": "q072"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "facile",
+   "question": "Quel détroit, entre l'Iran et Oman, est un passage majeur du commerce mondial de pétrole ?",
+   "choix": [
+    "Le détroit de Bab el-Mandeb",
+    "Le détroit d'Ormuz",
+    "Le détroit de Malacca",
+    "Le détroit des Dardanelles"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Large d'environ 55 kilomètres, il relie le golfe Persique au golfe d'Oman. En 2024 et 2025, il voyait passer environ 20 % du pétrole consommé dans le monde.",
+   "source": {
+    "titre": "Vie publique, Le détroit d'Ormuz",
+    "url": "https://www.vie-publique.fr/parole-dexpert/277081-le-detroit-dormuz-verrou-strategique-du-golfe-persique"
+   },
+   "id": "q073"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "difficile",
+   "question": "Quels pays signent les accords de Camp David en 1978 ?",
+   "choix": [
+    "L'Égypte et Israël",
+    "La Jordanie et Israël",
+    "La Syrie et le Liban",
+    "L'Iran et l'Irak"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Anouar el-Sadate et Menahem Begin les signent grâce à la médiation du président américain Jimmy Carter. Ils ouvrent la voie, en 1979, au premier traité de paix entre Israël et un pays arabe.",
+   "source": {
+    "titre": "Wikipédia, Accords de Camp David",
+    "url": "https://fr.wikipedia.org/wiki/Accords_de_Camp_David"
+   },
+   "id": "q074"
+  }
+ ]
+}

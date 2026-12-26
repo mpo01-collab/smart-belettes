@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les smart belettes</title>
+<meta name="claude:search" content="Jeu de culture générale en français avec un défi quotidien identique pour tous : dix questions, une explication après chaque réponse, un score et un classement du jour ou de la semaine. Un mode libre par thème fait revenir les erreurs le lendemain puis de plus en plus tard (répétition espacée). Le joueur choisit un pseudo, copie son résultat et compose un classement en collant ceux de ses proches. Fond jaune vif, belettes à lunettes dessinées. Aussi : quiz du jour, trivia.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffcb2e,#2c1838);--ink:light-dark(#2b1407,#fff3dc);--card:light-dark(#fff,#40274f);--line:light-dark(#2b1407,#8d6ba0);--btn:light-dark(#1d3fc4,#ffcb2e);--btnink:light-dark(#fff,#2b1407);--ok:light-dark(#c9f0cf,#1f5a38);--no:light-dark(#ffd3c9,#7a2a2a);--book:light-dark(#1d3fc4,#5470e0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+main{max-width:640px;margin:auto;padding:20px 16px 48px}
+h1,h2{font-family:"Lilita One",Rubik,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,11vw,60px)}h2{font-size:clamp(25px,6.5vw,34px)}
+h1:focus,h2:focus{outline:0}
+p{margin:10px 0}a{color:inherit}
+.hero{display:block;width:100%;margin:4px 0 0}
+.card{background:var(--card);border-radius:22px;padding:20px;margin:0 0 18px}
+.card>:first-child{margin-top:0}.card>:last-child{margin-bottom:0}
+label{display:block;font-weight:700;margin-bottom:6px}
+input,textarea{width:100%;font:inherit;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:11px 14px}
+textarea{min-height:110px;resize:vertical}
+button{font:700 18px/1.25 Rubik,sans-serif;min-height:52px;border-radius:14px;border:0;padding:12px 18px;cursor:pointer;width:100%;background:var(--btn);color:var(--btnink);margin-top:12px}
+button.alt{background:none;color:inherit;border:2px solid var(--line)}
+:focus-visible{outline:3px solid var(--btn);outline-offset:3px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:700}
+.top button{width:auto;margin:0;min-height:44px;padding:6px 14px;font-size:16px}
+.dots{display:flex;gap:5px;margin:14px 0 0}.dots i{flex:1;height:10px;border-radius:5px;background:var(--card)}
+.dots .g{background:#23935a}.dots .r{background:#d8432b}.dots .c{background:var(--ink)}
+.peek{display:block;width:150px;margin:8px auto -6px}
+.ch{display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;font-weight:500;background:none;color:inherit;border:2px solid var(--line)}
+.ch:disabled{cursor:default}.ch.ok{background:var(--ok);font-weight:700}.ch.no{background:var(--no)}.ch b{flex:none;font-size:15px}
+.big{font:400 clamp(72px,22vw,112px)/1 "Lilita One",sans-serif}
+.center{text-align:center}
+ol,ul{list-style:none;margin:14px 0;padding:0}
+li{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}li:first-child{border:0}
+li span:nth-child(2){flex:1;overflow-wrap:anywhere}li b{font-size:21px;white-space:nowrap}
+small{font-size:15px}.msg{font-weight:700}.msg:empty{margin:0}
+.nums{display:flex;gap:8px;text-align:center}.nums div{flex:1;font-size:15px}.nums b{display:block;font:400 38px/1.1 "Lilita One",sans-serif}.seg{display:flex;gap:8px}.seg button{font-size:16px;padding:8px}.th{margin-top:14px}select{width:100%;font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-height:48px}
+.review li{align-items:flex-start}.review b{font-size:16px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="w"><path d="M42 215C40 150 46 110 50 80h60c4 30 10 70 8 135z" fill="#b9561d"/><path d="M96 80h14c4 30 10 70 8 135H98c4-50 4-90-2-135z" fill="#96400f"/><path d="M60 215c-2-50 2-85 8-110h26c6 25 9 60 6 110z" fill="#fff6e6"/>
+<circle cx="38" cy="34" r="15" fill="#96400f"/><circle cx="122" cy="34" r="15" fill="#96400f"/><circle cx="39" cy="36" r="8" fill="#f3a58c"/><circle cx="121" cy="36" r="8" fill="#f3a58c"/>
+<path d="M80 16c36 0 54 22 54 46 0 28-26 48-54 48S26 90 26 62c0-24 18-46 54-46z" fill="#c8622a"/>
+<path d="M80 66c20 0 32 10 32 22 0 14-16 22-32 22s-32-8-32-22c0-12 12-22 32-22z" fill="#fff6e6"/>
+<path d="M50 86 22 80M50 92l-28 4M110 86l28-6M110 92l28 4" stroke="#2b1407" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="80" cy="74" rx="9" ry="6.500" fill="#2b1407"/></g>
+<g id="g"><circle cx="58" cy="54" r="17" fill="#fff"/><circle cx="102" cy="54" r="17" fill="#fff"/><g fill="none" stroke="#2b1407" stroke-width="5"><circle cx="58" cy="54" r="17"/><circle cx="102" cy="54" r="17"/><path d="M75 52q5-4 10 0"/></g></g>
+<g id="e"><circle cx="60" cy="55" r="7" fill="#2b1407"/><circle cx="100" cy="55" r="7" fill="#2b1407"/><circle cx="62" cy="52" r="2.500" fill="#fff"/><circle cx="102" cy="52" r="2.500" fill="#fff"/></g>
+<g id="joie"><path d="M66 86q14 18 28 0z" fill="#8c1f1f"/></g>
+<path id="triste" d="M69 95q11-10 22 0" fill="none" stroke="#2b1407" stroke-width="4" stroke-linecap="round"/>
+<path id="calme" d="M70 87q10 9 20 0" fill="none" stroke="#2b1407" stroke-width="4" stroke-linecap="round"/>
+</defs></svg>
+<main id="app"><h1>Les smart belettes</h1><p>Le défi arrive…</p></main>
+<script>
+{
+const app=document.getElementById('app'),KEY='smart-belettes-1';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const START=[2026,11,26]; // jour du défi n°1
+const today=()=>{const d=new Date();return Math.max(1,Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(...START))/864e5)+1)};
+let S={name:'',games:{},board:{},rev:{},ok:{},sent:{},fb:null,group:''},D=[],L=[],Q={},cur=null,theme='',tally=[0,0],per='jour',view='home',n=1,shown=null,saved=true,msg='';
+const load=()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.games)S={...S,...s}}catch{saved=false}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{saved=false}};
+const qs=k=>D[(k-1)%D.length].questions;
+const ans=k=>S.games[k]||[];
+const score=k=>ans(k).filter((a,i)=>a===qs(k)[i]?.bonne_reponse).length;
+const done=k=>ans(k).length>=qs(k).length;
+// Révisions : une erreur revient le lendemain, puis 3, 7 et 21 jours après chaque bonne réponse, puis elle est acquise.
+const GAPS=[3,7,21];
+const miss=id=>{delete S.ok[id];S.rev[id]={d:today()+1,s:0}};
+const hit=id=>{const r=S.rev[id];if(r&&r.s<GAPS.length)S.rev[id]={d:today()+GAPS[r.s],s:r.s+1};else{delete S.rev[id];S.ok[id]=1}};
+const sync=()=>{for(const k in S.games)S.games[k].forEach((a,i)=>{const q=qs(k)[i];if(q&&!S.rev[q.id]&&!S.ok[q.id])a===q.bonne_reponse?hit(q.id):miss(q.id)})};
+// Classement en ligne : actif seulement si config.json existe et si le lien contient le code du groupe (#g-…).
+let FB=null,tok=null,net={s:'',rows:[]};
+const online=()=>FB&&S.group;
+const post=async(u,b,method='POST',h={})=>{const r=await fetch(u,{method,headers:{'Content-Type':'application/json',...h},body:JSON.stringify(b)});if(!r.ok)throw Object.assign(Error('http'),{status:r.status});return r.json()};
+let signing=null;
+const sign=()=>signing??=(async()=>{if(tok&&tok.end>Date.now())return tok;const key='?key='+encodeURIComponent(FB.apiKey);let j;
+if(S.fb)try{j=await post('https://securetoken.googleapis.com/v1/token'+key,{grant_type:'refresh_token',refresh_token:S.fb});tok={id:j.id_token,uid:j.user_id};S.fb=j.refresh_token}catch(e){if(e.status!==400)throw e;S.fb=null}
+if(!S.fb){j=await post('https://identitytoolkit.googleapis.com/v1/accounts:signUp'+key,{returnSecureToken:true});tok={id:j.idToken,uid:j.localId};S.fb=j.refreshToken}
+tok.end=Date.now()+3e6;save();return tok})().finally(()=>signing=null);
+const docs=()=>`https://firestore.googleapis.com/v1/projects/${encodeURIComponent(FB.projectId)}/databases/(default)/documents/groupes/${S.group}`;
+const flush=async()=>{if(!online()||!S.name)return;for(const k of [today()-1,today()]){const tag=S.group+'/'+k;if(k<1||!done(k)||S.sent[tag])continue;const t=await sign();
+try{await post(`${docs()}/scores/${k}-${t.uid}?currentDocument.exists=false`,{fields:{jour:{integerValue:k},pseudo:{stringValue:S.name},points:{integerValue:score(k)},total:{integerValue:qs(k).length}}},'PATCH',{Authorization:'Bearer '+t.id})}catch(e){if(e.status!==409)throw e}
+S.sent[tag]=1;save()}};
+const monday=()=>today()-(new Date().getDay()+6)%7;
+const pull=async()=>{net.s='wait';if(view==='board')draw();try{await flush();const t=await sign(),f=(op,v)=>({fieldFilter:{field:{fieldPath:'jour'},op,value:{integerValue:v}}});
+const j=await post(docs()+':runQuery',{structuredQuery:{from:[{collectionId:'scores'}],where:{compositeFilter:{op:'AND',filters:[f('GREATER_THAN_OR_EQUAL',monday()),f('LESS_THAN_OR_EQUAL',today())]}}}},'POST',{Authorization:'Bearer '+t.id});
+net={s:'ok',rows:j.filter(x=>x.document).map(({document:{name,fields:v}})=>({k:+v.jour.integerValue,id:name.split('/').pop().replace(/^\d+-/,''),p:v.pseudo.stringValue,s:+v.points.integerValue,t:+v.total.integerValue}))}}catch{net.s='ko'}
+if(view==='board')draw()};
+const rows=()=>online()?net.rows:Object.entries(S.board).flatMap(([k,g])=>Object.entries(g).map(([p,[s,t]])=>({k:+k,id:p,p,s,t})));
+const link=()=>location.href.split('#')[0]+'#g-'+S.group;
+const inT=q=>q&&(!theme||q.theme===theme);
+const due=()=>Object.keys(S.rev).filter(i=>S.rev[i].d<=today()&&inT(Q[i]));
+// Les questions des défis passés rejoignent le mode libre ; celles des défis à venir restent secrètes.
+const fresh=()=>[...L,...D.slice(0,today()-1).flatMap(d=>d.questions)].filter(q=>inT(q)&&!S.rev[q.id]&&!S.ok[q.id]);
+const deal=()=>{const d=due(),f=fresh(),id=d.length?d[0]:f.length?f[Math.floor(Math.random()*f.length)].id:null;cur=id&&{id,rev:!!d.length,o:[0,1,2,3].map(v=>[Math.random(),v]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}};
+const weasel=(m,x='')=>`<use href="#w"/><use href="#g"/><use href="#e"/><use href="#${m}"/>${x}`;
+const peek=m=>`<svg class="peek" viewBox="0 0 160 112" aria-hidden="true">${weasel(m)}</svg>`;
+const hat='<path d="M80-14 140 8 80 30 20 8z" fill="#2b1407"/><path d="M128 10v26" stroke="#d8432b" stroke-width="5"/><circle cx="128" cy="38" r="6" fill="#d8432b"/>';
+const beret='<path d="M24 26C30-8 122-14 138 18c-30 12-80 14-114 8z" fill="#d8432b"/><path d="M80-6v-10" stroke="#d8432b" stroke-width="6" stroke-linecap="round"/>';
+const hero=`<svg class="hero" viewBox="0 0 600 300" role="img" aria-label="Trois belettes à lunettes derrière une pile de livres"><g transform="translate(60 78) rotate(-5 80 100)">${weasel('calme',beret)}</g><g transform="translate(380 78) rotate(5 80 100)">${weasel('calme')}</g><g transform="translate(212 34) scale(1.1)">${weasel('joie',hat)}</g>
+<rect x="30" y="222" width="540" height="40" rx="6" fill="var(--book)"/><path d="M70 222v40M88 222v40" stroke="#fff" stroke-width="5"/><rect x="500" y="228" width="66" height="28" fill="#fff6e6"/><path d="M500 237h66M500 247h66" stroke="#d9c7a5" stroke-width="2"/>
+<rect x="8" y="262" width="580" height="38" rx="6" fill="#d8432b"/><path d="M50 262v38" stroke="#ffcb2e" stroke-width="9"/><rect x="518" y="268" width="66" height="26" fill="#fff6e6"/><path d="M518 277h66M518 286h66" stroke="#d9c7a5" stroke-width="2"/></svg>`;
+const dots=()=>'<div class="dots" aria-hidden="true">'+qs(n).map((q,i)=>`<i class="${i<ans(n).length?(ans(n)[i]===q.bonne_reponse?'g':'r'):i===shown?'c':''}"></i>`).join('')+'</div>';
+const dateOf=k=>new Date(START[0],START[1],START[2]+k-1).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
+const shareText=()=>`Les smart belettes, défi n°${n}\n${S.name} : ${score(n)}/${qs(n).length}\n${qs(n).map((q,i)=>ans(n)[i]===q.bonne_reponse?'🟩':'🟥').join('')}`;
+const ask=(q,r,o,tag,note,nx,act)=>{const f=r!==undefined,ok=r===q.bonne_reponse;
+return `${peek(f?(ok?'joie':'triste'):'calme')}<section class="card"><p><b>${esc(q.theme)}</b>${tag?` · ${tag}`:''}</p><h2 tabindex="-1">${esc(q.question)}</h2>
+${o.map(i=>`<button class="ch ${f&&i===q.bonne_reponse?'ok':f&&i===r?'no':''}" data-a="pick" data-i="${i}" ${f?'disabled':''}><span>${esc(q.choix[i])}</span>${f&&i===q.bonne_reponse?'<b>Bonne réponse</b>':f&&i===r?'<b>Ton choix</b>':''}</button>`).join('')}</section>
+${f?`<section class="card" id="exp"><h2 tabindex="-1">${ok?'Bien vu !':'Raté !'}</h2><p>${esc(q.explication)}</p>${note?`<p><b>${note}</b></p>`:''}<p><small>${/^https:\/\//.test(q.source?.url)?`Source : <a href="${esc(q.source.url)}" target="_blank" rel="noopener">${esc(q.source.titre)}</a>`:''}</small></p><button data-a="${act}">${nx}</button></section>`:''}`};
+const V={
+home(){const t=today(),d=done(t),a=ans(t).length,v=theme;theme='';const R=due().length,F=fresh().length;theme=v;
+return `<h1 tabindex="-1">Les smart belettes</h1>${hero}<section class="card"><label for="nom">Ton pseudo</label><input id="nom" maxlength="20" autocomplete="nickname" value="${esc(S.name)}"><p class="msg" role="status">${esc(msg)}</p></section>
+<section class="card"><h2>Défi du jour</h2><p>${qs(t).length} questions, les mêmes pour tout le monde, le ${dateOf(t)}.</p>
+${t>D.length?'<p><small>La réserve de défis est épuisée : celui-ci a déjà été proposé.</small></p>':''}
+<button data-a="${d?'result':'play'}" data-n="${t}">${d?`Revoir mon score : ${score(t)}/${qs(t).length}`:a?`Reprendre à la question ${a+1}`:'Jouer le défi'}</button><button class="alt" data-a="board">Classement</button></section>
+<section class="card"><h2>Mode libre</h2><p>Autant de questions que tu veux. Celles que tu rates reviennent le lendemain, puis de plus en plus tard.</p>
+<div class="nums"><div><b>${R}</b>à revoir</div><div><b>${F}</b>nouvelle${F>1?'s':''}</div><div><b>${Object.keys(S.ok).length}</b>acquises</div></div><button data-a="free">${R?'Réviser et apprendre':'S’entraîner'}</button></section>
+${saved?'':'<p>Ce navigateur ne garde pas les parties en mémoire : copie ton résultat avant de fermer.</p>'}`},
+free(){const top=`<div class="top"><span>Mode libre${tally[1]?` : ${tally[0]} sur ${tally[1]}`:''}</span><button class="alt" data-a="home">Accueil</button></div><label for="theme" class="th">Thème</label><select id="theme"><option value="">Tous les thèmes</option>${[...new Set(Object.values(Q).map(q=>q.theme))].map(t=>`<option ${t===theme?'selected':''}>${esc(t)}</option>`).join('')}</select>`;
+if(!cur){const w=Object.keys(S.rev).filter(i=>inT(Q[i])).map(i=>S.rev[i].d),m=Math.min(...w);return top+peek('joie')+`<section class="card"><h2 tabindex="-1">Tout est vu pour aujourd’hui</h2><p>${w.length?`Prochaine révision le ${dateOf(m)}, avec ${w.filter(x=>x===m).length} question${w.filter(x=>x===m).length>1?'s':''}.`:'Aucune révision prévue ici.'} Les questions du défi du jour arrivent ici le lendemain.</p><button data-a="home">Retour à l’accueil</button></section>`}
+return top+ask(Q[cur.id],cur.a,cur.o,cur.rev?'À revoir':'Nouvelle question',cur.a===undefined?'':S.rev[cur.id]?`Cette question reviendra le ${dateOf(S.rev[cur.id].d)}.`:cur.rev?'Question acquise, elle ne reviendra plus.':'','Question suivante','deal')},
+quiz(){return `<div class="top"><span>Question ${shown+1} sur ${qs(n).length}</span><button class="alt" data-a="home">Pause</button></div>${dots()}`+ask(qs(n)[shown],ans(n)[shown],[0,1,2,3],'','',shown+1<qs(n).length?'Question suivante':'Voir mon score','next')},
+result(){const s=score(n),t=qs(n).length,p=s/t;
+return `<div class="top"><span>Défi n°${n}</span><button class="alt" data-a="home">Accueil</button></div>${peek(p>=.5?'joie':'calme')}
+<section class="card center"><h2 tabindex="-1">${p===1?'Sans faute':p>=.7?'Belette savante':p>=.4?'Belette curieuse':'Belette en formation'}, ${esc(S.name)}</h2><div class="big">${s}/${t}</div>${dots()}
+<button data-a="copy">Copier mon résultat</button><p class="msg" role="status">${esc(msg)}</p><p>${online()?'Ton score rejoint le classement du groupe. Tu peux aussi le coller dans votre discussion : il':'Colle-le dans votre groupe de discussion. Il'} ne dévoile aucune réponse.</p><button class="alt" data-a="board">Classement</button></section>
+<section class="card"><h2>Les réponses</h2><ul class="review">${qs(n).map((q,i)=>`<li><b>${ans(n)[i]===q.bonne_reponse?'Juste':'Faux'}</b><span><small>${esc(q.question)}</small><br><strong>${esc(q.choix[q.bonne_reponse])}</strong></span></li>`).join('')}</ul></section>`},
+board(){const T={},t=today(),on=online();for(const x of rows().filter(x=>per==='jour'?x.k===t:x.k>=monday()&&x.k<=t).sort((a,b)=>a.k-b.k)){const o=T[x.id]??={s:0,t:0,j:0};o.p=x.p;o.s+=x.s;o.t+=x.t;o.j++}
+const R=Object.entries(T).sort((a,b)=>b[1].s-a[1].s||a[1].t-b[1].t),me=on?tok?.uid:S.name;
+return `<div class="top"><span>Mode défi</span><button class="alt" data-a="home">Accueil</button></div>${peek('joie')}<section class="card"><h2 tabindex="-1">Classement</h2><div class="seg"><button class="${per==='jour'?'':'alt'}" aria-pressed="${per==='jour'}" data-a="per" data-p="jour">Aujourd’hui</button><button class="${per==='jour'?'alt':''}" aria-pressed="${per!=='jour'}" data-a="per" data-p="semaine">Cette semaine</button></div>
+${on&&net.s==='ko'?'<p role="status">Le classement n’a pas pu être mis à jour. Ton score est gardé et partira au prochain essai.</p>':''}
+${R.length?`<ol>${R.map(([id,o])=>`<li><b>${1+R.filter(x=>x[1].s>o.s).length}</b><span>${esc(o.p)}${id===me?' (toi)':''}<br><small>${o.j} défi${o.j>1?'s':''}</small></span><b>${o.s} point${o.s>1?'s':''}</b></li>`).join('')}</ol>`:on&&net.s==='wait'?'<p role="status">Le classement arrive…</p>':on&&net.s==='ko'?'':'<p>Personne pour l’instant. Le premier à finir le défi prend la tête.</p>'}
+${on?`<button class="alt" data-a="pull" ${net.s==='wait'?'disabled':''}>${net.s==='wait'?'Mise à jour…':'Actualiser'}</button>`:''}</section>
+${on?'<section class="card"><h2>Inviter un proche</h2><p>Envoie-lui ce lien : son score rejoindra ce classement.</p><button data-a="invite">Copier le lien du groupe</button><p class="msg" role="status"></p><p><small>Les personnes du groupe voient ton pseudo et tes scores, rien d’autre.</small></p></section>'
+:`${FB?'<section class="card"><h2>Classement automatique</h2><p>Ouvre l’application avec le lien envoyé par ton groupe pour le rejoindre.</p></section>':''}<section class="card"><h2>Ajouter les proches</h2><p>Copie leurs messages de résultat depuis votre groupe et colle-les ici, tous ensemble si tu veux.</p><label for="colle">Résultats reçus</label><textarea id="colle"></textarea><button data-a="add">Ajouter au classement</button><p class="msg" role="status">${esc(msg)}</p><p><small>Ce classement reste sur ton appareil. Chacun compose le sien.</small></p></section>`}`}
+};
+const draw=(focus='h1,h2')=>{app.innerHTML=V[view]();const e=app.querySelector(focus);if(focus==='#exp h2'){e.focus({preventScroll:true});document.getElementById('exp').scrollIntoView({block:'nearest'})}else{scrollTo(0,0);e?.focus({preventScroll:true})}};
+const go=v=>{view=v;msg='';draw()};
+const say=t=>{app.querySelector('.msg').textContent=t};
+const record=(k,p,s,t)=>{(S.board[k]??={})[p]=[s,t]};
+const copy=async t=>{try{await navigator.clipboard.writeText(t);say('Copié !')}catch{const m=app.querySelector('.msg');m.innerHTML='<textarea id="txt" readonly aria-label="Texte à copier"></textarea>';m.firstChild.value=t;m.firstChild.select()}};
+const A={
+home(){go('home')},board(){keep();go('board');if(online())pull()},pull,
+async invite(){copy(link())},
+play(b){if(!keep()){say('Choisis d’abord un pseudo.');document.getElementById('nom').focus();return}n=+b.dataset.n;shown=ans(n).length;go('quiz')},
+result(b){keep();n=+b.dataset.n;go('result')},
+per(b){per=b.dataset.p;draw()},
+free(){keep();tally=[0,0];deal();go('free')},deal(){deal();go('free')},
+pick(b){if(view==='free'){if(cur.a!==undefined)return;cur.a=+b.dataset.i;tally[1]++;if(cur.a===Q[cur.id].bonne_reponse){tally[0]++;hit(cur.id)}else miss(cur.id);save();draw('#exp h2');return}
+if(ans(n)[shown]!==undefined)return;(S.games[n]??=[])[shown]=+b.dataset.i;sync();if(done(n)){record(n,S.name,score(n),qs(n).length);flush().catch(()=>{})}save();draw('#exp h2')},
+next(){if(done(n))go('result');else{shown++;go('quiz')}},
+copy(){copy(shareText())},
+add(){const f=document.getElementById('colle');let c=0;for(const m of f.value.matchAll(/défi n°\s*(\d{1,4})\s*\n\s*([^\n:]{1,20}?)\s*:\s*(\d{1,2})\s*\/\s*(\d{1,2})/gi)){const s=+m[3],t=+m[4];if(t&&s<=t){record(+m[1],m[2],s,t);c++}}
+if(!c)return say('Aucun résultat reconnu. Colle le message entier, à partir de « Les smart belettes ».');save();draw();say(c>1?c+' résultats ajoutés.':'1 résultat ajouté.')}
+};
+const keep=()=>{const f=document.getElementById('nom');if(!f)return S.name;const v=f.value.replace(/[:\n]/g,' ').replace(/\s+/g,' ').trim();
+if(v&&v!==S.name){for(const g of Object.values(S.board))if(S.name&&g[S.name]&&!g[v]){g[v]=g[S.name];delete g[S.name]}S.name=v;save()}return v};
+app.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)A[b.dataset.a](b)});
+app.addEventListener('change',e=>{if(e.target.id==='theme'){theme=e.target.value;deal();draw('#theme')}});
+app.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='nom')app.querySelector('[data-a=play],[data-a=result]').click()});
+const start=async h=>{load();if(h?.S)S=h.S;
+try{const r=await fetch('defis.json');if(!r.ok)throw 0;const j=await r.json();D=j.defis;L=j.libre||[];for(const q of [...L,...D.flatMap(d=>d.questions)])Q[q.id]=q;sync();save();try{const c=await fetch('config.json');if(c.ok)FB=await c.json()}catch{}
+const g=/^#g-([a-z0-9]{8,40})$/.exec(location.hash);if(g&&FB){S.group=g[1];save()}flush().catch(()=>{})}catch{app.innerHTML='<h1>Les smart belettes</h1><p>Les questions n’ont pas pu se charger. Vérifie ta connexion, puis recharge la page.</p>';return}
+if(h?.view){({cur=null,theme='',tally=[0,0],per='jour'}=h);if(cur&&!Q[cur.id])deal();view=h.view;n=h.n;shown=h.shown}draw();for(const i of['nom','colle']){const e=document.getElementById(i);if(e&&h?.f?.[i])e.value=h.f[i]}};
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({S,view,n,shown,cur,theme,tally,per,f:{nom:document.getElementById('nom')?.value,colle:document.getElementById('colle')?.value}}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
