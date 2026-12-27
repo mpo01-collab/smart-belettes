@@ -5,7 +5,7 @@ service cloud.firestore {
       allow read: if request.auth != null && groupe.size() >= 8;
       allow create: if request.auth != null
         && groupe.size() >= 8
-        && request.resource.data.keys().hasOnly(['jour', 'pseudo', 'points', 'total'])
+        && request.resource.data.keys().hasOnly(['jour', 'pseudo', 'points', 'total', 'rep'])
         && request.resource.data.jour is int
         && id == string(request.resource.data.jour) + '-' + request.auth.uid
         && request.time.toMillis() >= 1798243200000 + (request.resource.data.jour - 2) * 86400000
@@ -16,7 +16,18 @@ service cloud.firestore {
         && request.resource.data.total == 10
         && request.resource.data.points is int
         && request.resource.data.points >= 0
-        && request.resource.data.points <= 10;
+        && request.resource.data.points <= 10
+        && (!('rep' in request.resource.data) || (request.resource.data.rep is string && request.resource.data.rep.matches('[01]{10}')));
+    }
+    // Question signalée par un joueur : un numéro de question et un motif, rien d'autre.
+    match /signalements/{id} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['q', 'motif'])
+        && request.resource.data.q is string
+        && request.resource.data.q.matches('q[0-9]{3,4}')
+        && id == request.resource.data.q + '-' + request.auth.uid
+        && request.resource.data.motif in ['fausse', 'plusieurs', 'floue', 'depassee', 'faute'];
     }
     // Sauvegarde d'un joueur : il faut connaître son code exact, et aucune liste n'est possible.
     match /sauvegardes/{code} {

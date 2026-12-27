@@ -74,6 +74,7 @@ small{font-size:15px}.msg{font-weight:700}.msg:empty{margin:0}
 .img{display:block;width:100%;border-radius:14px;margin-top:14px}
 .mamie{position:fixed;inset:0;z-index:8;background:#0008;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}.mamie>div{width:100%;max-width:520px;padding:0 14px;box-sizing:border-box;animation:surgit .7s cubic-bezier(.2,1.3,.4,1)}.mamie svg{display:block;width:min(240px,34vh);margin:0 auto -8px}.mamie .card{position:relative;margin-bottom:max(18px,env(safe-area-inset-bottom))}.mamie #pique{font-size:21px;line-height:1.35;margin:10px 0 6px}
 @keyframes surgit{from{transform:translateY(110%)}}
+.lien{background:none;color:inherit;font-weight:400;font-size:16px;text-decoration:underline;min-height:44px;margin-top:8px}.sig{margin-top:8px;text-align:center}.gr{display:block;font-size:15px;margin-top:6px}.gr .bar{display:block}
 .mot{display:flex;align-items:center;gap:14px}.mot svg{width:88px;flex:none}.mot p{margin:0}
 @media(prefers-reduced-motion:reduce){.saut,.pattes,.mamie>div{animation:none}.conf{display:none}}
 .review li{align-items:flex-start}.review b{font-size:16px}
@@ -100,7 +101,7 @@ const app=document.getElementById('app'),KEY='smart-belettes-1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const START=[2026,11,26]; // jour du défi n°1
 const today=()=>{const d=new Date();return Math.max(1,Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(...START))/864e5)+1)};
-let S={name:'',games:{},board:{},rev:{},ok:{},sent:{},fb:null,group:'',groups:{},left:{},av:null,at:{},gj:{},pt:0,code:''},D=[],L=[],Q={},cur=null,theme='',tally=[0,0],per='jour',view='home',n=1,shown=null,saved=true,msg='';
+let S={name:'',games:{},board:{},rev:{},ok:{},sent:{},fb:null,group:'',groups:{},left:{},av:null,at:{},gj:{},pt:0,code:'',sig:{}},D=[],L=[],Q={},cur=null,theme='',tally=[0,0],per='jour',view='home',n=1,shown=null,saved=true,msg='';
 const load=()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.games)S={...S,...s};if(S.group&&!(S.group in S.groups))S.groups[S.group]=''}catch{saved=false}};
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{saved=false}};
 const save=()=>{store();later()};
@@ -108,6 +109,8 @@ const now=()=>Math.floor(Date.now()/1000);
 const qs=k=>D[(k-1)%D.length].questions;
 const ans=k=>S.games[k]||[];
 const score=k=>ans(k).filter((a,i)=>a===qs(k)[i]?.bonne_reponse).length;
+// Une suite de 0 et de 1, une par question : elle sert à compter qui a trouvé quoi dans le groupe.
+const bits=k=>qs(k).map((q,i)=>+(ans(k)[i]===q.bonne_reponse)).join('');
 const done=k=>ans(k).length>=qs(k).length;
 // Révisions : une erreur revient le lendemain, puis 3, 7 et 21 jours après chaque bonne réponse, puis elle est acquise.
 const GAPS=[3,7,21];
@@ -126,7 +129,7 @@ if(!S.fb){j=await post('https://identitytoolkit.googleapis.com/v1/accounts:signU
 tok.end=Date.now()+3e6;store();return tok})().finally(()=>signing=null);
 const docs=(g=S.group)=>`https://firestore.googleapis.com/v1/projects/${encodeURIComponent(FB.projectId)}/databases/(default)/documents/groupes/${g}`;
 const flush=async()=>{if(!online()||!S.name)return;let bad=null;for(const g in S.groups)try{for(const k of [today()-1,today()]){const tag=g+'/'+k;if(k<1||!done(k)||S.sent[tag])continue;const t=await sign();
-try{await post(`${docs(g)}/scores/${k}-${t.uid}?currentDocument.exists=false`,{fields:{jour:{integerValue:k},pseudo:{stringValue:pack()},points:{integerValue:score(k)},total:{integerValue:qs(k).length}}},'PATCH',{Authorization:'Bearer '+t.id})}catch(e){if(e.status!==409)throw e}
+try{await post(`${docs(g)}/scores/${k}-${t.uid}?currentDocument.exists=false`,{fields:{jour:{integerValue:k},pseudo:{stringValue:pack()},points:{integerValue:score(k)},total:{integerValue:qs(k).length},...FB.suivi?{rep:{stringValue:bits(k)}}:{}}},'PATCH',{Authorization:'Bearer '+t.id})}catch(e){if(e.status!==409)throw e}
 S.sent[tag]=1;save()}}catch(e){bad=e}if(bad)throw bad};
 // Sauvegarde en ligne : un document par joueur, protégé par un code personnel que lui seul connaît.
 // Chaque envoi relit d'abord le document et fusionne, pour que deux appareils ne s'effacent pas l'un l'autre.
@@ -163,8 +166,8 @@ let found=null;
 const monday=()=>today()-(new Date().getDay()+6)%7;
 const pull=async()=>{const g=S.group,mineOnly=()=>g===S.group;if(net.g!==g)net={rows:[]};net.g=g;net.s='wait';if(view==='board')draw();try{await flush().catch(()=>{});const t=await sign(),f=(op,v)=>({fieldFilter:{field:{fieldPath:'jour'},op,value:{integerValue:v}}});
 const j=await post(docs(g)+':runQuery',{structuredQuery:{from:[{collectionId:'scores'}],where:{compositeFilter:{op:'AND',filters:[f('GREATER_THAN_OR_EQUAL',monday()),f('LESS_THAN_OR_EQUAL',today())]}}}},'POST',{Authorization:'Bearer '+t.id});
-if(mineOnly())net={g,s:'ok',rows:j.filter(x=>x.document).map(({document:{name,fields:v}})=>({k:+v.jour.integerValue,id:name.split('/').pop().replace(/^\d+-/,''),...unpack(v.pseudo.stringValue),s:+v.points.integerValue,t:+v.total.integerValue}))}}catch{if(mineOnly())net.s='ko'}
-if(mineOnly()&&view==='board')draw()};
+if(mineOnly())net={g,s:'ok',rows:j.filter(x=>x.document).map(({document:{name,fields:v}})=>({k:+v.jour.integerValue,id:name.split('/').pop().replace(/^\d+-/,''),...unpack(v.pseudo.stringValue),s:+v.points.integerValue,t:+v.total.integerValue,r:v.rep?.stringValue}))}}catch{if(mineOnly())net.s='ko'}
+if(mineOnly()){if(view==='board')draw();else if(view==='result')countUp()}};
 const rows=()=>online()?net.rows:Object.entries(S.board).flatMap(([k,g])=>Object.entries(g).map(([p,[s,t]])=>({k:+k,id:p,p,s,t})));
 const tail=g=>g+(S.groups[g]?'.'+encodeURIComponent(S.groups[g]).replace(/[.,]/g,c=>c==='.'?'%2E':'%2C'):'');
 const keepCode=()=>{const c=Object.keys(S.groups);try{history.replaceState(null,'',c.length?'#m-'+c.map(tail).join():location.pathname+location.search)}catch{}};
@@ -270,7 +273,7 @@ const shareText=()=>`Les smart belettes, défi n°${n}\n${S.name} : ${score(n)}/
 const ask=(q,r,o,tag,note,nx,act)=>{const f=r!==undefined,ok=r===q.bonne_reponse;
 return `${f?'<div style="height:14px"></div>':peek('calme',q.theme)}<section class="card"><p><b>${esc(q.theme)}</b>${tag?` · ${tag}`:''}</p><h2 tabindex="-1">${esc(q.question)}</h2>
 ${o.map(i=>`<button class="ch ${f&&i===q.bonne_reponse?'ok':f&&i===r?'no':''}" data-a="pick" data-i="${i}" ${f?'disabled':''}><span>${esc(q.choix[i])}</span>${f&&i===q.bonne_reponse?'<b>Bonne réponse</b>':f&&i===r?'<b>Ton choix</b>':''}</button>`).join('')}</section>
-${f?`<div id="exp">${peek(ok?'joie':'triste',q.theme,1)}<section class="card"><h2 tabindex="-1">${ok?'Bien vu !':'Raté !'}</h2><p>${esc(q.explication)}</p>${note?`<p><b>${note}</b></p>`:''}<p><small>${/^https:\/\//.test(q.source?.url)?`Source : <a href="${esc(q.source.url)}" target="_blank" rel="noopener">${esc(q.source.titre)}</a>`:''}</small></p><button data-a="${act}">${nx}</button></section></div>`:''}`};
+${f?`<div id="exp">${peek(ok?'joie':'triste',q.theme,1)}<section class="card"><h2 tabindex="-1">${ok?'Bien vu !':'Raté !'}</h2><p>${esc(q.explication)}</p>${note?`<p><b>${note}</b></p>`:''}<p><small>${/^https:\/\//.test(q.source?.url)?`Source : <a href="${esc(q.source.url)}" target="_blank" rel="noopener">${esc(q.source.titre)}</a>`:''}</small></p><button data-a="${act}">${nx}</button>${flag(q)}</section></div>`:''}`};
 // Un joueur qui a changé de navigateur a deux identifiants : même pseudo et aucun jour en commun, ses scores s'additionnent. Deux joueurs du même nom ayant joué le même jour restent séparés.
 const unite=(L,me)=>{const P={},A={};for(const x of L)(P[x.id]??={n:x.p.trim().toLowerCase(),d:new Set}).d.add(x.k);
 for(const id of Object.keys(P).sort((a,b)=>(b===me)-(a===me))){const o=P[id],to=Object.keys(A).find(i=>A[i]===i&&P[i].n===o.n&&![...o.d].some(k=>P[i].d.has(k)));A[id]=to||id;if(to)o.d.forEach(k=>P[to].d.add(k))}
@@ -345,6 +348,14 @@ const pique=()=>{const s=score(n),L=PIQUES[s<3?0:s<5?1:s<7?2:s<9?3:s-5];return L
 const mamie=cls=>`<svg class="${cls}" viewBox="4 -44 152 200" style="--f1:#a89c96;--f2:#94877f;--f3:#6f635d" aria-hidden="true"><g fill="#f4f1ee" stroke="#2b1407" stroke-width="3"><path d="m112-34-58 32" stroke-width="4"/><circle cx="114" cy="-35" r="4" fill="#d8432b"/><circle cx="80" cy="-14" r="19"/><path d="M69-15q11-13 22 0M72-7q8-9 16 0" fill="none" stroke-width="2.500"/></g><use href="#w"/><g fill="#f4f1ee" stroke="#2b1407" stroke-width="3" stroke-linejoin="round"><path d="M27 48C22 24 44 2 80 2s58 22 53 46C126 30 104 20 80 20S34 30 27 48z"/></g><path d="M80 3v16M58 7l5 14M102 7l-5 14M40 18l8 11M120 18l-8 11" stroke="#b9b0ab" stroke-width="2.500" stroke-linecap="round"/><g stroke="#2b1407" stroke-width="3"><circle cx="58" cy="50" r="13" fill="#fff"/><circle cx="102" cy="50" r="13" fill="#fff"/><path d="M45 50a13 13 0 0 1 26 0zM89 50a13 13 0 0 1 26 0z" fill="var(--f2)"/></g><path d="M55 51a6 6 0 0 0 12 0zM93 51a6 6 0 0 0 12 0z" fill="#2b1407"/><path d="M42 33q14-9 28 1M119 34q-14-9-28 0" stroke="#f4f1ee" stroke-width="6" fill="none" stroke-linecap="round"/><path d="m37 62-7 3m8 3-6 5M123 62l7 3m-8 3 6 5" stroke="var(--f3)" stroke-width="2.500" stroke-linecap="round"/><g fill="#dff1ff" fill-opacity=".6" stroke="#d8432b" stroke-width="3.500" stroke-linejoin="round"><path d="M42 66h28a14 11 0 0 1-28 0zM90 66h28a14 11 0 0 1-28 0z"/><path d="M70 67q10-6 20 0M42 66l-12-7M118 66l12-7" fill="none"/></g>${score(n)===qs(n).length?'<use href="#triste"/>':'<path d="M68 90q13 9 25-5" fill="none" stroke="#2b1407" stroke-width="4" stroke-linecap="round"/>'}<path d="M46 106C22 116 14 136 12 160h136c-2-24-10-44-34-54-10 12-58 12-68 0z" fill="#8a4fa8" stroke="#2b1407" stroke-width="3" stroke-linejoin="round"/><path d="M34 118l40 42M126 118l-40 42" stroke="#c79bdc" stroke-width="4" stroke-dasharray="5 6"/><g fill="#fff" stroke="#2b1407" stroke-width="1.500"><circle cx="56" cy="112" r="4.500"/><circle cx="65" cy="116" r="4.500"/><circle cx="75" cy="118" r="4.500"/><circle cx="85" cy="118" r="4.500"/><circle cx="95" cy="116" r="4.500"/><circle cx="104" cy="112" r="4.500"/></g><g stroke="#2b1407" stroke-linejoin="round" stroke-linecap="round"><path d="M58 126 104 158M102 126 56 158" stroke-width="7"/><path d="M58 126 104 158M102 126 56 158" stroke="#ffcb2e" stroke-width="3"/><path d="M56 140h48v22H56z" fill="#3bb5b0" stroke-width="3"/><path d="m60 146 4 5 4-5 4 5 4-5 4 5 4-5 4 5 4-5 4 5 4-5" fill="none" stroke="#dff7f5" stroke-width="2.500"/></g><g fill="var(--f2)" stroke="#2b1407" stroke-width="3"><ellipse cx="50" cy="144" rx="11" ry="9"/><ellipse cx="110" cy="144" rx="11" ry="9"/></g></svg>`;
 const surgit=()=>{const d=document.createElement('div');d.className='mamie';d.setAttribute('role','dialog');d.setAttribute('aria-labelledby','pique');d.innerHTML=`<div>${mamie('')}<section class="card center"><b>Mamie Belette</b><p id="pique">« ${pique()} »</p><button>Merci, Mamie…</button></section></div>`;
 const off=()=>{d.remove();app.querySelector('h2')?.focus({preventScroll:true})};d.onclick=e=>{if(e.target===d||e.target.closest('button'))off()};d.onkeydown=e=>{if(e.key==='Escape')off();if(e.key==='Tab')e.preventDefault()};document.body.append(d);d.querySelector('button').focus({preventScroll:true})};
+// Résultat du groupe par question : affiché seulement à un joueur qui a fini le défi.
+const mates=()=>online()&&FB.suivi&&net.g===S.group?[bits(n),...net.rows.filter(x=>x.k===n&&x.r?.length===qs(n).length&&x.id!==tok?.uid).map(x=>x.r)]:[];
+const foundBy=(M,i)=>{const N=M.length,c=M.filter(b=>b[i]==='1').length;if(N<2)return'';
+return `<span class="bar" aria-hidden="true"><i style="width:${c/N*100}%"></i></span>${c===N?'Tout le monde a trouvé':!c?'Personne n’a trouvé':c===1&&M[0][i]==='1'?'Personne d’autre n’a trouvé !':`${c} sur ${N} ${c>1?'ont':'a'} trouvé`}`};
+const countUp=()=>{const M=mates(),e=document.getElementById('grp');if(!e)return;e.textContent=M.length>1?`${label(S.group)} : ${M.length} belettes comptées.`:net.s==='ko'?'Les résultats du groupe n’ont pas pu être chargés.':net.s==='ok'?'Personne d’autre à comparer pour l’instant. Reviens plus tard pour voir combien de belettes ont trouvé chaque réponse.':'Les résultats du groupe arrivent…';app.querySelectorAll('.gr').forEach((x,i)=>x.innerHTML=foundBy(M,i))};
+// Signalement d'une question : un motif choisi dans une liste, sans texte libre ni pseudo.
+const MOTIFS={fausse:'La réponse est fausse',plusieurs:'Plusieurs réponses sont possibles',floue:'La question n’est pas claire',depassee:'L’information est dépassée',faute:'Il y a une faute d’orthographe'};
+const flag=q=>FB?.suivi?`<div class="sig" data-q="${q.id}">${S.sig[q.id]?'<small>Question signalée, merci !</small>':'<button class="lien" data-a="sig">Signaler cette question</button>'}</div>`:'';
 const rank=(R,o)=>1+R.filter(x=>x[1].s>o.s).length;
 const podium=(R,me)=>`<div class="podium" role="list">${[1,0,2].map(i=>R[i]).map((x,k)=>{if(!x)return'';const [id,o]=x,r=rank(R,o);return `<div role="listitem" style="order:${k}">${face(id===me?mine():o.av||[hash(o.p),0],'',r===1)}<div class="nm">${esc(o.p)}${id===me?' (toi)':''}</div><div class="step p${r}"><b>${r}</b>${o.s} point${o.s>1?'s':''}</div></div>`}).join('')}</div>`;
 const party=()=>{const d=document.createElement('div');d.className='conf';d.innerHTML=[...Array(70)].map((_,i)=>`<i style="left:${Math.random()*100}%;background:${['#d8432b','#1d3fc4','#23935a','#e8408a','#fff'][i%5]};animation-delay:${(Math.random()*.9).toFixed(2)}s;--dx:${Math.round(Math.random()*160-80)}px;--r:${Math.round(Math.random()*1400-700)}deg"></i>`).join('');document.body.append(d);setTimeout(()=>d.remove(),4500)};
@@ -397,7 +408,7 @@ return `<div class="top"><span>Défi n°${n}</span><button class="alt" data-a="h
 <section class="card center"><h2 tabindex="-1">${p===1?'Sans faute':p>=.7?'Belette savante':p>=.4?'Belette curieuse':'Belette en formation'}, ${esc(S.name)}</h2><div class="big">${s}/${t}</div>${dots()}
 <button data-a="share">Partager mon image</button><button class="alt" data-a="copy">Copier mon résultat</button><p class="msg" role="status">${esc(msg)}</p><p>${online()?'Ton score rejoint le classement du groupe. Tu peux aussi le partager dans votre discussion : il':'Partage-le dans votre groupe de discussion. Il'} ne dévoile aucune réponse.</p><button class="alt" data-a="board">Classement</button></section>
 <section class="card"><div class="mot">${mamie('')}<p><b>Mamie Belette</b><br>« ${pique()} »</p></div><button class="alt" data-a="mot">Copier sa pique</button><p class="msg" role="status"></p></section>
-<section class="card"><h2>Les réponses</h2><ul class="review">${qs(n).map((q,i)=>`<li><b>${ans(n)[i]===q.bonne_reponse?'Juste':'Faux'}</b><span><small>${esc(q.question)}</small><br><strong>${esc(q.choix[q.bonne_reponse])}</strong></span></li>`).join('')}</ul></section>`},
+<section class="card"><h2>Les réponses</h2>${online()&&FB.suivi?'<p id="grp" role="status"></p>':''}<ul class="review">${qs(n).map((q,i)=>`<li><b>${ans(n)[i]===q.bonne_reponse?'Juste':'Faux'}</b><span><small>${esc(q.question)}</small><br><strong>${esc(q.choix[q.bonne_reponse])}</strong><span class="gr"></span></span></li>`).join('')}</ul></section>`},
 board(){const T={},t=today(),on=online(),me=on?tok?.uid:S.name;for(const x of unite(rows().filter(x=>per==='jour'?x.k===t:x.k>=monday()&&x.k<=t),me).sort((a,b)=>a.k-b.k)){const o=T[x.id]??={s:0,t:0,j:0};o.p=x.p;o.av=x.av;o.s+=x.s;o.t+=x.t;o.j++}
 const R=Object.entries(T).sort((a,b)=>b[1].s-a[1].s||a[1].t-b[1].t);
 return `<div class="top"><span>Mode défi</span><button class="alt" data-a="home">Accueil</button></div>${peek('joie')}<section class="card"><h2 tabindex="-1">Classement</h2>${on&&Object.keys(S.groups).length>1?`<div class="tabs">${Object.keys(S.groups).map(g=>`<button class="${g===S.group?'':'alt'}" aria-pressed="${g===S.group}" data-a="group" data-g="${g}">${esc(label(g))}</button>`).join('')}</div>`:on?`<p><b>${esc(label(S.group))}</b></p>`:''}<div class="seg"><button class="${per==='jour'?'':'alt'}" aria-pressed="${per==='jour'}" data-a="per" data-p="jour">Aujourd’hui</button><button class="${per==='jour'?'alt':''}" aria-pressed="${per!=='jour'}" data-a="per" data-p="semaine">Cette semaine</button></div>
@@ -409,7 +420,7 @@ ${on?`<section class="card"><h2>Inviter un proche</h2><p>Envoie-lui le lien du g
 };
 const draw=(focus='h1,h2')=>{app.innerHTML=V[view]();const e=app.querySelector(focus);if(focus==='#exp h2'){e.focus({preventScroll:true});document.getElementById('exp').scrollIntoView({block:'nearest'})}else{scrollTo(0,0);e?.focus({preventScroll:true})}};
 const swap=b=>{const y=scrollY,id=b.id;app.innerHTML=V[view]();scrollTo(0,y);document.getElementById(id).focus({preventScroll:true})};
-const go=v=>{if(v==='home')update();document.querySelectorAll('.conf,.mamie').forEach(e=>e.remove());view=v;msg='';draw();if(v==='result'){pic=null;const k=n;picture().then(f=>{if(n===k)pic=f}).catch(()=>{})}};
+const go=v=>{if(v==='home')update();document.querySelectorAll('.conf,.mamie').forEach(e=>e.remove());view=v;msg='';draw();if(v==='result'){if(online()&&FB.suivi){countUp();pull()}pic=null;const k=n;picture().then(f=>{if(n===k)pic=f}).catch(()=>{})}};
 const say=t=>{app.querySelector('.msg').textContent=t};
 const record=(k,p,s,t)=>{(S.board[k]??={})[p]=[s,t]};
 const look=async c=>{tell('Je cherche ta partie…');try{const d=await fetchSave(c);if(view!=='sauve')return;if(!d?.etat){tell('Aucune sauvegarde ne correspond à ce code.');return}found={code:c,etat:JSON.parse(d.etat)};draw()}catch{if(view==='sauve')tell('Impossible de lire la sauvegarde. Vérifie ta connexion, puis réessaie.')}};
@@ -444,6 +455,11 @@ pick(b){if(view==='free'){if(cur.a!==undefined)return;cur.a=+b.dataset.i;tally[1
 if(ans(n)[shown]!==undefined){draw();return}(S.games[n]??=[])[shown]=+b.dataset.i;sync();if(done(n)){record(n,S.name,score(n),qs(n).length);flush().catch(()=>{})}save();draw('#exp h2')},
 next(){if(done(n)){go('result');if(score(n)===qs(n).length)party();const k=n;setTimeout(()=>{if(view==='result'&&n===k&&!document.querySelector('.mamie'))surgit()},1500)}else{shown++;go('quiz')}},
 copy(){copy(shareText())},
+sig(b){const d=b.closest('.sig');d.innerHTML='<p tabindex="-1"><b>Quel est le problème ?</b></p>'+Object.entries(MOTIFS).map(([k,t])=>`<button class="alt" data-a="report" data-m="${k}">${t}</button>`).join('')+'<button class="lien" data-a="unsig">Annuler</button><p class="err" role="status"></p>';d.firstChild.focus()},
+unsig(b){const d=b.closest('.sig');d.outerHTML=flag({id:d.dataset.q})},
+async report(b){const d=b.closest('.sig'),q=d.dataset.q,B=d.querySelectorAll('button');B.forEach(x=>x.disabled=true);
+try{const t=await sign();try{await post(`${docs('x').replace(/\/groupes\/x$/,'/signalements/')}${q}-${t.uid}?currentDocument.exists=false`,{fields:{q:{stringValue:q},motif:{stringValue:b.dataset.m}}},'PATCH',{Authorization:'Bearer '+t.id})}catch(e){if(e.status!==409)throw e}
+S.sig[q]=1;store();d.innerHTML='<p role="status" tabindex="-1">Merci ! Cette question sera vérifiée.</p>';d.firstChild.focus()}catch{B.forEach(x=>x.disabled=false);d.querySelector('.err').textContent='Le signalement n’est pas parti. Vérifie ta connexion et réessaie.'}},
 mot(b){copy(`Mon score au défi n°${n} : ${score(n)}/${qs(n).length}.\nMamie Belette : « ${pique()} »`,b.nextElementSibling)},
 async share(){if(!pic)try{pic=await picture()}catch{return say('L’image n’a pas pu être créée. Tu peux copier ton résultat.')}
 if(navigator.canShare?.({files:[pic]}))try{await navigator.share({files:[pic]});return}catch(e){if(e.name==='AbortError')return}
