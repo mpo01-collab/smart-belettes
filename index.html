@@ -328,7 +328,7 @@ ${on?`<section class="card"><h2>Inviter un proche</h2><p>Envoie-lui le lien du g
 };
 const draw=(focus='h1,h2')=>{app.innerHTML=V[view]();const e=app.querySelector(focus);if(focus==='#exp h2'){e.focus({preventScroll:true});document.getElementById('exp').scrollIntoView({block:'nearest'})}else{scrollTo(0,0);e?.focus({preventScroll:true})}};
 const swap=b=>{const y=scrollY,id=b.id;app.innerHTML=V[view]();scrollTo(0,y);document.getElementById(id).focus({preventScroll:true})};
-const go=v=>{document.querySelector('.conf')?.remove();view=v;msg='';draw();if(v==='result'){pic=null;const k=n;picture().then(f=>{if(n===k)pic=f}).catch(()=>{})}};
+const go=v=>{if(v==='home')update();document.querySelector('.conf')?.remove();view=v;msg='';draw();if(v==='result'){pic=null;const k=n;picture().then(f=>{if(n===k)pic=f}).catch(()=>{})}};
 const say=t=>{app.querySelector('.msg').textContent=t};
 const record=(k,p,s,t)=>{(S.board[k]??={})[p]=[s,t]};
 const look=async c=>{tell('Je cherche ta partie…');try{const d=await fetchSave(c);if(view!=='sauve')return;if(!d?.etat){tell('Aucune sauvegarde ne correspond à ce code.');return}found={code:c,etat:JSON.parse(d.etat)};draw()}catch{if(view==='sauve')tell('Impossible de lire la sauvegarde. Vérifie ta connexion, puis réessaie.')}};
@@ -378,10 +378,17 @@ app.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)A[b.d
 app.addEventListener('change',e=>{if(e.target.className==='gn'){S.groups[e.target.dataset.g]=clean(e.target.value);S.gj[e.target.dataset.g]=now();save();keepCode()}});
 app.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='nom')app.querySelector('[data-a=play],[data-a=result]').click()});
 const start=async h=>{load();if(h?.S)S=h.S;
-try{const r=await fetch('defis.json');if(!r.ok)throw 0;const j=await r.json();D=j.defis;L=j.libre||[];for(const q of [...L,...D.flatMap(d=>d.questions)])Q[q.id]=q;sync();save();try{const c=await fetch('config.json');if(c.ok)FB=await c.json()}catch{}
+try{const r=await fetch('defis.json',{cache:'no-cache'});if(!r.ok)throw 0;const j=await r.json();D=j.defis;L=j.libre||[];for(const q of [...L,...D.flatMap(d=>d.questions)])Q[q.id]=q;sync();save();try{const c=await fetch('config.json',{cache:'no-cache'});if(c.ok)FB=await c.json()}catch{}
 if(FB){const inv=location.hash.startsWith('#g-');for(const [g,nom] of parse(location.hash)){if(S.left[g]){if(inv)msg='Tu avais quitté ce groupe. Pour y revenir, colle son lien dans Classement, puis « Gérer mes groupes ».'}else{const f=enter(g,nom);if(inv){S.group=g;if(f)msg=nom?`Bienvenue dans le groupe « ${nom} » !`:'Bienvenue dans le groupe !'}}}const mineCode=location.hash.startsWith('#s-')&&readCode(location.hash);store();if(online()||location.hash)keepCode();if(mineCode&&mineCode!==S.code){view='sauve';draw();look(mineCode);return}
 if(S.code){const w=online();backup().then(x=>{if(x&&view==='home'&&document.activeElement?.id!=='nom')draw();if(online()&&!w)keepCode();flush().catch(()=>{})})}}flush().catch(()=>{})}catch{app.innerHTML='<h1>Les smart belettes</h1><p>Les questions n’ont pas pu se charger. Vérifie ta connexion, puis recharge la page.</p>';return}
 if(h?.view){({cur=null,theme='',tally=[0,0],per='jour'}=h);if(cur&&!Q[cur.id])deal();view=h.view;n=h.n;shown=h.shown}draw();for(const i of['nom','colle']){const e=document.getElementById(i);if(e&&h?.f?.[i])e.value=h.f[i]}};
+// Une application gardée ouverte en arrière-plan ne se recharge jamais seule : au retour du joueur, on compare la date de la page en ligne.
+let seen=0;
+const update=async()=>{if(window.claude||document.hidden||Date.now()-seen<6e4)return;seen=Date.now();try{const r=await fetch(location.pathname,{method:'HEAD',cache:'no-cache'}),d=r.ok&&r.headers.get('last-modified');
+if(!d||Date.parse(d)-Date.parse(document.lastModified)<2000||sessionStorage.getItem('maj')===d)return;
+if(!['home','board','themes','stats','result'].includes(view)||document.activeElement?.matches('input,textarea')){seen=0;return}
+sessionStorage.setItem('maj',d);location.reload()}catch{}};
+document.addEventListener('visibilitychange',update);addEventListener('pageshow',e=>{if(e.persisted)update()});
 const hot=window.claude?.hot;
 hot?.snapshot?.(()=>({S,view,n,shown,cur,theme,tally,per,f:{nom:document.getElementById('nom')?.value,colle:document.getElementById('colle')?.value}}));
 hot?.ready?hot.ready(start):start(hot?.data);
