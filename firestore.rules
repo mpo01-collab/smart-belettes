@@ -18,5 +18,14 @@ service cloud.firestore {
         && request.resource.data.points >= 0
         && request.resource.data.points <= 10;
     }
+    // Sauvegarde d'un joueur : il faut connaître son code exact, et aucune liste n'est possible.
+    match /sauvegardes/{code} {
+      allow get: if request.auth != null && code.matches('[a-z0-9]{12}');
+      allow create, update: if request.auth != null
+        && code.matches('[a-z0-9]{12}')
+        && request.resource.data.keys().hasOnly(['etat'])
+        && request.resource.data.etat is string
+        && request.resource.data.etat.size() <= 200000;
+    }
   }
 }

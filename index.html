@@ -96,17 +96,19 @@ const app=document.getElementById('app'),KEY='smart-belettes-1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const START=[2026,11,26]; // jour du défi n°1
 const today=()=>{const d=new Date();return Math.max(1,Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(...START))/864e5)+1)};
-let S={name:'',games:{},board:{},rev:{},ok:{},sent:{},fb:null,group:'',groups:{},left:{},av:null},D=[],L=[],Q={},cur=null,theme='',tally=[0,0],per='jour',view='home',n=1,shown=null,saved=true,msg='';
+let S={name:'',games:{},board:{},rev:{},ok:{},sent:{},fb:null,group:'',groups:{},left:{},av:null,at:{},gj:{},pt:0,code:''},D=[],L=[],Q={},cur=null,theme='',tally=[0,0],per='jour',view='home',n=1,shown=null,saved=true,msg='';
 const load=()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.games)S={...S,...s};if(S.group&&!(S.group in S.groups))S.groups[S.group]=''}catch{saved=false}};
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{saved=false}};
+const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{saved=false}};
+const save=()=>{store();later()};
+const now=()=>Math.floor(Date.now()/1000);
 const qs=k=>D[(k-1)%D.length].questions;
 const ans=k=>S.games[k]||[];
 const score=k=>ans(k).filter((a,i)=>a===qs(k)[i]?.bonne_reponse).length;
 const done=k=>ans(k).length>=qs(k).length;
 // Révisions : une erreur revient le lendemain, puis 3, 7 et 21 jours après chaque bonne réponse, puis elle est acquise.
 const GAPS=[3,7,21];
-const miss=id=>{delete S.ok[id];S.rev[id]={d:today()+1,s:0}};
-const hit=id=>{const r=S.rev[id];if(r&&r.s<GAPS.length)S.rev[id]={d:today()+GAPS[r.s],s:r.s+1};else{delete S.rev[id];S.ok[id]=1}};
+const miss=id=>{S.at[id]=now();delete S.ok[id];S.rev[id]={d:today()+1,s:0}};
+const hit=id=>{S.at[id]=now();const r=S.rev[id];if(r&&r.s<GAPS.length)S.rev[id]={d:today()+GAPS[r.s],s:r.s+1};else{delete S.rev[id];S.ok[id]=1}};
 const sync=()=>{for(const k in S.games)S.games[k].forEach((a,i)=>{const q=qs(k)[i];if(q&&!S.rev[q.id]&&!S.ok[q.id])a===q.bonne_reponse?hit(q.id):miss(q.id)})};
 // Classement en ligne : actif seulement si config.json existe et si le joueur a au moins un groupe.
 // Lien d'invitation : #g-code.nom ; adresse gardée par l'appareil : #m-code.nom,code.nom (l'icône d'accueil d'un iPhone n'a que cela pour retrouver les groupes).
@@ -117,11 +119,43 @@ let signing=null;
 const sign=()=>signing??=(async()=>{if(tok&&tok.end>Date.now())return tok;const key='?key='+encodeURIComponent(FB.apiKey);let j;
 if(S.fb)try{j=await post('https://securetoken.googleapis.com/v1/token'+key,{grant_type:'refresh_token',refresh_token:S.fb});tok={id:j.id_token,uid:j.user_id};S.fb=j.refresh_token}catch(e){if(e.status!==400)throw e;S.fb=null}
 if(!S.fb){j=await post('https://identitytoolkit.googleapis.com/v1/accounts:signUp'+key,{returnSecureToken:true});tok={id:j.idToken,uid:j.localId};S.fb=j.refreshToken}
-tok.end=Date.now()+3e6;save();return tok})().finally(()=>signing=null);
+tok.end=Date.now()+3e6;store();return tok})().finally(()=>signing=null);
 const docs=(g=S.group)=>`https://firestore.googleapis.com/v1/projects/${encodeURIComponent(FB.projectId)}/databases/(default)/documents/groupes/${g}`;
 const flush=async()=>{if(!online()||!S.name)return;let bad=null;for(const g in S.groups)try{for(const k of [today()-1,today()]){const tag=g+'/'+k;if(k<1||!done(k)||S.sent[tag])continue;const t=await sign();
 try{await post(`${docs(g)}/scores/${k}-${t.uid}?currentDocument.exists=false`,{fields:{jour:{integerValue:k},pseudo:{stringValue:pack()},points:{integerValue:score(k)},total:{integerValue:qs(k).length}}},'PATCH',{Authorization:'Bearer '+t.id})}catch(e){if(e.status!==409)throw e}
 S.sent[tag]=1;save()}}catch(e){bad=e}if(bad)throw bad};
+// Sauvegarde en ligne : un document par joueur, protégé par un code personnel que lui seul connaît.
+// Chaque envoi relit d'abord le document et fusionne, pour que deux appareils ne s'effacent pas l'un l'autre.
+const SYNC=['name','av','pt','games','board','rev','ok','at','sent','groups','left','gj','fb'];
+const part=o=>JSON.stringify(Object.fromEntries(SYNC.map(k=>[k,o[k]])),(k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.entries(v).sort((a,b)=>a[0]<b[0]?-1:1)):v);
+const merge=R=>{if((R.pt||0)>S.pt||!S.name&&R.name){S.name=R.name||S.name;S.av=R.av||S.av;S.pt=R.pt||0}
+for(const k in R.games||{})if(R.games[k].length>(S.games[k]||[]).length)S.games[k]=R.games[k];
+for(const k in R.board||{})S.board[k]={...R.board[k],...S.board[k]};
+for(const id of new Set([...Object.keys(R.rev||{}),...Object.keys(R.ok||{})])){const a=S.at[id]||0,b=R.at?.[id]||0,none=!S.rev[id]&&!S.ok[id];
+const better=R.ok?.[id]?!S.ok[id]:!S.ok[id]&&R.rev[id].s>(S.rev[id]?.s??-1);
+if(none||b>a||b===a&&better){delete S.rev[id];delete S.ok[id];if(R.ok?.[id])S.ok[id]=1;else S.rev[id]=R.rev[id];if(b)S.at[id]=b}}
+S.sent={...R.sent,...S.sent};
+for(const g in R.left||{})S.left[g]=Math.max(S.left[g]||0,R.left[g]);
+for(const g in R.groups||{}){const b=R.gj?.[g]||0;if(!(g in S.groups)||b>(S.gj[g]||0)||!S.groups[g]){S.groups[g]=R.groups[g]||S.groups[g]||'';S.gj[g]=Math.max(b,S.gj[g]||0)}}
+for(const g in S.left)if(g in S.groups){if(S.left[g]>(S.gj[g]||0))delete S.groups[g];else delete S.left[g]}
+if(!(S.group in S.groups))S.group=Object.keys(S.groups)[0]||'';S.fb??=R.fb||null};
+const saveUrl=c=>`https://firestore.googleapis.com/v1/projects/${encodeURIComponent(FB.projectId)}/databases/(default)/documents/sauvegardes/${c}`;
+const fetchSave=async c=>{const t=await sign(),r=await fetch(saveUrl(c),{headers:{Authorization:'Bearer '+t.id}});if(r.status===404)return null;if(!r.ok)throw Object.assign(Error('http'),{status:r.status});const j=await r.json();return{at:j.updateTime,etat:j.fields.etat.stringValue}};
+const putSave=async(c,etat,at)=>{const t=await sign(),u=saveUrl(c);await post(u.replace(/\/sauvegardes\/.*/,':commit'),{writes:[{update:{name:u.slice(u.indexOf('projects/')),fields:{etat:{stringValue:etat}}},currentDocument:at?{updateTime:at}:{exists:false}}]},'POST',{Authorization:'Bearer '+t.id})};
+let backing=null,timer=0,bk='';
+const later=()=>{if(!FB||!S.code)return;clearTimeout(timer);timer=setTimeout(()=>backup(),8000)};
+const backup=()=>backing??=(async()=>{let changed=false;clearTimeout(timer);if(!FB||!S.code)return;const c=S.code;
+for(let i=0;i<3;i++){const d=await fetchSave(c);if(c!==S.code)return;
+if(d&&!d.etat){S.code='';store();bk='off';return}
+const before=part(S);if(d)merge(JSON.parse(d.etat));sync();const mineNow=part(S);if(mineNow!==before){changed=true;store();if(online())keepCode()}
+if(d&&d.etat===mineNow)break;
+try{await putSave(c,mineNow,d?.at);break}catch(e){if(![400,409,412].includes(e.status)||i===2)throw e}}
+bk='ok';return changed})().catch(()=>{bk='ko'}).finally(()=>backing=null);
+document.addEventListener('visibilitychange',()=>{if(FB&&S.code)backup().then(x=>{if(x&&!document.hidden&&view==='home'&&document.activeElement?.id!=='nom')draw()})});
+const pretty=c=>c.match(/.{4}/g).join('-');
+const readCode=t=>{const m=/(?:#s-|^\s*)([a-z0-9]{4})-?([a-z0-9]{4})-?([a-z0-9]{4})\s*$/i.exec(t);return m?(m[1]+m[2]+m[3]).toLowerCase():''};
+const secret=k=>[...crypto.getRandomValues(new Uint8Array(k))].map(x=>'abcdefghijkmnpqrstuvwxyz23456789'[x%32]).join('');
+let found=null;
 const monday=()=>today()-(new Date().getDay()+6)%7;
 const pull=async()=>{const g=S.group,mineOnly=()=>g===S.group;if(net.g!==g)net={rows:[]};net.g=g;net.s='wait';if(view==='board')draw();try{await flush().catch(()=>{});const t=await sign(),f=(op,v)=>({fieldFilter:{field:{fieldPath:'jour'},op,value:{integerValue:v}}});
 const j=await post(docs(g)+':runQuery',{structuredQuery:{from:[{collectionId:'scores'}],where:{compositeFilter:{op:'AND',filters:[f('GREATER_THAN_OR_EQUAL',monday()),f('LESS_THAN_OR_EQUAL',today())]}}}},'POST',{Authorization:'Bearer '+t.id});
@@ -134,7 +168,7 @@ const link=(g=S.group)=>location.href.split('#')[0]+'#g-'+tail(g);
 const label=g=>S.groups[g]||(Object.keys(S.groups).filter(x=>!S.groups[x]).length>1?'Groupe '+(1+Object.keys(S.groups).indexOf(g)):'Mon groupe');
 const clean=v=>[...v.replace(/\s+/g,' ').trim()].slice(0,24).join('');
 const parse=h=>{const m=/#[gm]-([^#\s]+)\s*$/.exec(h);return m?m[1].split(',').map(x=>/^([a-z0-9]{8,40})(?:\.(.*))?$/.exec(x)).filter(Boolean).map(x=>{let nom='';try{nom=clean(decodeURIComponent(x[2]||''))}catch{}return[x[1],nom]}):[]};
-const enter=(g,nom)=>{const first=!(g in S.groups);S.groups[g]=S.groups[g]||nom;delete S.left[g];if(first||!S.group)S.group=g;save();keepCode();return first};
+const enter=(g,nom)=>{const first=!(g in S.groups);S.groups[g]=S.groups[g]||nom;if(first)S.gj[g]=now();delete S.left[g];if(first||!S.group)S.group=g;save();keepCode();return first};
 const inT=q=>q&&(!theme||q.theme===theme);
 const due=()=>Object.keys(S.rev).filter(i=>S.rev[i].d<=today()&&inT(Q[i]));
 // Les questions des défis passés rejoignent le mode libre ; celles des défis à venir restent secrètes.
@@ -249,7 +283,7 @@ tx('Et toi, tu ferais combien ?',1282,60);
 const b=await new Promise(r=>c.toBlob(r,'image/png'));return new File([b],`smart-belettes-defi-${k}.png`,{type:'image/png'})};
 const V={
 home(){const t=today(),d=done(t),a=ans(t).length,v=theme;theme='';const R=due().length,F=fresh().length;theme=v;
-return `<h1 tabindex="-1">Les smart belettes</h1>${hero}<section class="card"><div class="moi">${face(mine(),'')}<div><label for="nom">Ton pseudo</label><input id="nom" maxlength="17" autocomplete="nickname" value="${esc(S.name)}"></div></div><p class="msg" role="status">${esc(msg)}</p><button class="alt" data-a="avatar">Personnaliser ma belette</button></section>
+return `<h1 tabindex="-1">Les smart belettes</h1>${hero}<section class="card"><div class="moi">${face(mine(),'')}<div><label for="nom">Ton pseudo</label><input id="nom" maxlength="17" autocomplete="nickname" value="${esc(S.name)}"></div></div><p class="msg" role="status">${esc(msg)}</p><button class="alt" data-a="avatar">Personnaliser ma belette</button>${FB?.sauvegarde?`<button class="alt" data-a="backup">${S.code?'Ma sauvegarde':S.name?'Sauvegarder ma partie':'J’ai déjà une partie'}</button>`:''}</section>
 <section class="card"><h2>Défi du jour</h2><p>${qs(t).length} questions, les mêmes pour tout le monde, le ${dateOf(t)}.</p>
 ${t>D.length?'<p><small>La réserve de défis est épuisée : celui-ci a déjà été proposé.</small></p>':''}
 <button data-a="${d?'result':'play'}" data-n="${t}">${d?`Revoir mon score : ${score(t)}/${qs(t).length}`:a?`Reprendre à la question ${a+1}`:'Jouer le défi'}</button><button class="alt" data-a="board">Classement</button></section>
@@ -263,6 +297,11 @@ groups(){const G=Object.keys(S.groups);return `<div class="top"><span>Mes groupe
 ${G.map((g,i)=>`<section class="card"><label for="n${i}">Nom du groupe</label><input id="n${i}" class="gn" data-g="${g}" maxlength="24" autocomplete="off" placeholder="Mon groupe" value="${esc(S.groups[g])}"><button data-a="invite" data-g="${g}">Copier le lien d’invitation</button><p class="msg" role="status"></p><button class="alt" data-a="leave" data-g="${g}">Quitter ce groupe</button></section>`).join('')}
 <section class="card"><h2>Créer un groupe</h2><label for="gnew" style="margin-top:12px">Nom du groupe</label><input id="gnew" maxlength="24" autocomplete="off" placeholder="Les copains"><button data-a="create">Créer le groupe</button></section>
 <section class="card"><h2>Rejoindre un groupe</h2><label for="groupe" style="margin-top:12px">Lien envoyé par un proche</label><input id="groupe" autocomplete="off" autocapitalize="none"><button data-a="join">Rejoindre le groupe</button></section>`},
+sauve(){const top=`<div class="top"><span>Ma sauvegarde</span><button class="alt" data-a="home">Accueil</button></div>`,m=`<p class="msg" id="gmsg" role="status">${esc(msg)}</p>`;
+if(found){const o=found.etat,N=Object.keys(o.ok||{}).length,G=Object.values(o.games||{}).filter(x=>x.length>=10).length;return top+face(o.av||[hash(o.name),0],'peek')+`<section class="card center"><h2 tabindex="-1">Partie de ${esc(o.name||'?')}</h2><p>${N} question${N>1?'s':''} acquise${N>1?'s':''}, ${G} défi${G>1?'s':''} joué${G>1?'s':''}.</p><p>Si c’est bien toi, tout sera repris ici. Les réponses déjà données sur cet appareil s’y ajouteront.</p>${m}<button data-a="take">C’est moi, reprendre</button><button class="alt" data-a="drop">Ce n’est pas moi</button></section>`}
+const have=`<section class="card"><h2>J’ai déjà une sauvegarde</h2><label for="code" style="margin-top:12px">Ton lien personnel ou ton code</label><input id="code" autocomplete="off" autocapitalize="none" placeholder="abcd-efgh-ijkm"><button data-a="find">Retrouver ma partie</button></section>`;
+if(!S.code)return top+face(mine(),'peek')+`<section class="card"><h2 tabindex="-1">Ne perds plus ta partie</h2><p>Ton pseudo, ta belette, tes groupes et ta progression seront gardés en ligne. Tu les retrouveras sur un autre téléphone, ou si tu ouvres le jeu ailleurs.</p>${m}<button data-a="begin">Activer ma sauvegarde</button></section>`+have;
+return top+face(mine(),'peek')+`<section class="card"><h2 tabindex="-1">Ta partie est sauvegardée</h2><p>Garde ton lien personnel, par exemple dans tes notes. Pour retrouver ta partie ailleurs, ouvre-le, ou colle-le dans « J’ai déjà une partie ».</p>${m}<button data-a="mylink">Copier mon lien personnel</button><p>Ou note ton code : <b style="white-space:nowrap">${pretty(S.code)}</b></p><p><small>Ne le donne à personne : c’est comme un mot de passe. Pour inviter un proche, utilise plutôt le lien d’un groupe.</small></p><button class="alt" data-a="stop">Supprimer ma sauvegarde</button></section>`+(bk==='ko'?'<p role="status">La dernière sauvegarde n’est pas partie. Elle repartira au prochain essai.</p>':'')},
 avatar(){const [c,a]=mine();return `<div class="top"><span>Ma belette</span><button class="alt" data-a="home">Terminé</button></div>${face([c,a],'peek')}<section class="card"><h2 tabindex="-1">Son pelage</h2><div class="sw fur">${FUR.map((f,i)=>`<button id="f${i}" data-a="fur" data-i="${i}" aria-pressed="${i===c}"><i style="background:${f[1]}"></i>${f[0]}</button>`).join('')}</div><h2>Son accessoire</h2><div class="sw acc">${ACC.map((x,i)=>`<button id="c${i}" data-a="acc" data-i="${i}" aria-pressed="${i===a}">${face([c,i],'')}${x[0]}</button>`).join('')}</div><p><small>${online()?'Les autres joueurs la verront dans le classement avec ton prochain score.':'Ta belette t’accompagne dans tout le jeu.'}</small></p><button data-a="home">Terminé</button></section>`},
 stats(){const L=stats(),seen=L.reduce((s,o)=>s+o.n,0),w=weak(L);
 return `<div class="top"><span>${seen} question${seen>1?'s':''} vue${seen>1?'s':''}</span><button class="alt" data-a="home">Accueil</button></div>${peek(seen?'joie':'calme')}<section class="card"><h2 tabindex="-1">Mon bilan par thème</h2>
@@ -292,17 +331,27 @@ const swap=b=>{const y=scrollY,id=b.id;app.innerHTML=V[view]();scrollTo(0,y);doc
 const go=v=>{document.querySelector('.conf')?.remove();view=v;msg='';draw();if(v==='result'){pic=null;const k=n;picture().then(f=>{if(n===k)pic=f}).catch(()=>{})}};
 const say=t=>{app.querySelector('.msg').textContent=t};
 const record=(k,p,s,t)=>{(S.board[k]??={})[p]=[s,t]};
+const look=async c=>{tell('Je cherche ta partie…');try{const d=await fetchSave(c);if(view!=='sauve')return;if(!d?.etat){tell('Aucune sauvegarde ne correspond à ce code.');return}found={code:c,etat:JSON.parse(d.etat)};draw()}catch{if(view==='sauve')tell('Impossible de lire la sauvegarde. Vérifie ta connexion, puis réessaie.')}};
 const tell=t=>{const m=document.getElementById('gmsg');m.textContent=t;m.scrollIntoView({block:'center'})};
 const copy=async(t,m=app.querySelector('.msg'))=>{try{await navigator.clipboard.writeText(t);m.textContent='Copié !'}catch{m.innerHTML='<textarea id="txt" readonly aria-label="Texte à copier"></textarea>';m.firstChild.value=t;m.firstChild.select()}};
 const A={
 home(){go('home')},board(){keep();go('board');if(online())pull()},pull,
 groups(){go('groups')},
+backup(){keep();found=null;go('sauve')},
+async begin(b){if(!S.name){tell('Choisis d’abord un pseudo sur l’accueil.');return}b.disabled=true;tell('Un instant…');const c=secret(12);
+try{await putSave(c,part(S));S.code=c;store();bk='ok';if(view==='sauve')go('sauve')}catch{b.disabled=false;if(view==='sauve')tell('La sauvegarde n’a pas pu être créée. Vérifie ta connexion, puis réessaie.')}},
+async find(b){const c=readCode(document.getElementById('code').value);if(!c){tell('Ce code n’est pas complet. Il contient douze lettres et chiffres.');return}b.disabled=true;await look(c);if(!found&&b.isConnected)b.disabled=false},
+take(){const o=found.etat;S.pt=0;S.code=found.code;merge({...o,pt:Math.max(1,o.pt||0)});if(o.fb){S.fb=o.fb;tok=null}sync();found=null;store();keepCode();go('home');say('Te revoilà ! Ta partie est de retour.');backup();flush().catch(()=>{})},
+drop(){found=null;go('home')},
+mylink(){copy(location.href.split('#')[0]+'#s-'+S.code,document.getElementById('gmsg'))},
+async stop(b){if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Touche encore pour supprimer';tell('Ta partie restera sur cet appareil, mais ton lien personnel ne marchera plus.');return}
+b.disabled=true;try{await backing;const c=S.code,d=await fetchSave(c);if(d)await putSave(c,'',d.at);S.code='';store();go('sauve');tell('Ta sauvegarde en ligne est supprimée.')}catch{b.disabled=false;tell('La suppression n’a pas marché. Réessaie dans un instant.')}},
 group(b){S.group=b.dataset.g;save();draw();pull()},
 join(){const L=parse(document.getElementById('groupe').value);if(!L.length){tell('Ce lien ne contient pas de code de groupe. Copie-le en entier.');return}L.forEach(([g,nom])=>enter(g,nom));S.group=L[0][0];save();go('board');pull()},
 create(){const f=document.getElementById('gnew'),nom=clean(f.value);if(!nom){tell('Donne d’abord un nom à ton groupe.');f.focus();return}
-enter([...crypto.getRandomValues(new Uint8Array(16))].map(x=>'abcdefghijkmnpqrstuvwxyz23456789'[x%32]).join(''),nom);go('groups');tell(`Le groupe « ${nom} » est créé. Copie son lien pour inviter tes proches.`);flush().catch(()=>{})},
+enter(secret(16),nom);go('groups');tell(`Le groupe « ${nom} » est créé. Copie son lien pour inviter tes proches.`);flush().catch(()=>{})},
 leave(b){if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Touche encore pour confirmer';b.previousElementSibling.textContent='Tes scores déjà envoyés y resteront visibles, mais les prochains n’y partiront plus.';return}
-const g=b.dataset.g,nom=label(g);delete S.groups[g];S.left[g]=1;if(S.group===g)S.group=Object.keys(S.groups)[0]||'';save();keepCode();go('groups');tell(`Tu as quitté « ${nom} ».`)},
+const g=b.dataset.g,nom=label(g);delete S.groups[g];S.left[g]=now();if(S.group===g)S.group=Object.keys(S.groups)[0]||'';save();keepCode();go('groups');tell(`Tu as quitté « ${nom} ».`)},
 async invite(b){const c=b.closest('.card').querySelector('.msg');copy(link(b.dataset.g),c)},
 play(b){if(!keep()){say('Choisis d’abord un pseudo.');document.getElementById('nom').focus();return}n=+b.dataset.n;shown=ans(n).length;go('quiz')},
 result(b){keep();n=+b.dataset.n;go('result')},
@@ -311,26 +360,27 @@ stats(){keep();go('stats')},
 train(b){tally=[0,0];theme=b.dataset.t;deal();go('free')},
 free(){keep();theme='';tally=[0,0];deal();go('free')},deal(){deal();go('free')},
 pick(b){if(view==='free'){if(cur.a!==undefined)return;cur.a=+b.dataset.i;tally[1]++;if(cur.a===Q[cur.id].bonne_reponse){tally[0]++;hit(cur.id)}else miss(cur.id);save();draw('#exp h2');return}
-if(ans(n)[shown]!==undefined)return;(S.games[n]??=[])[shown]=+b.dataset.i;sync();if(done(n)){record(n,S.name,score(n),qs(n).length);flush().catch(()=>{})}save();draw('#exp h2')},
+if(ans(n)[shown]!==undefined){draw();return}(S.games[n]??=[])[shown]=+b.dataset.i;sync();if(done(n)){record(n,S.name,score(n),qs(n).length);flush().catch(()=>{})}save();draw('#exp h2')},
 next(){if(done(n)){go('result');if(score(n)===qs(n).length)party()}else{shown++;go('quiz')}},
 copy(){copy(shareText())},
 async share(){if(!pic)try{pic=await picture()}catch{return say('L’image n’a pas pu être créée. Tu peux copier ton résultat.')}
 if(navigator.canShare?.({files:[pic]}))try{await navigator.share({files:[pic]});return}catch(e){if(e.name==='AbortError')return}
 const m=app.querySelector('.msg');m.innerHTML='Appuie longuement sur l’image pour l’enregistrer.<img class="img" alt="Mon résultat du défi">';m.lastChild.src=URL.createObjectURL(pic)},
 avatar(){keep();go('avatar')},
-fur(b){S.av=[+b.dataset.i,mine()[1]];save();swap(b)},acc(b){S.av=[mine()[0],+b.dataset.i];save();swap(b)},
+fur(b){S.av=[+b.dataset.i,mine()[1]];S.pt=now();save();swap(b)},acc(b){S.av=[mine()[0],+b.dataset.i];S.pt=now();save();swap(b)},
 themes(){keep();go('themes')},
 add(){const f=document.getElementById('colle');let c=0;for(const m of f.value.matchAll(/défi n°\s*(\d{1,4})\s*\n\s*([^\n:]{1,20}?)\s*:\s*(\d{1,2})\s*\/\s*(\d{1,2})/gi)){const s=+m[3],t=+m[4];if(t&&s<=t){record(+m[1],m[2],s,t);c++}}
 if(!c)return say('Aucun résultat reconnu. Colle le message entier, à partir de « Les smart belettes ».');save();draw();say(c>1?c+' résultats ajoutés.':'1 résultat ajouté.')}
 };
 const keep=()=>{const f=document.getElementById('nom');if(!f)return S.name;const v=f.value.replace(/[:\n]/g,' ').replace(/\s+/g,' ').trim();
-if(v&&v!==S.name){for(const g of Object.values(S.board))if(S.name&&g[S.name]&&!g[v]){g[v]=g[S.name];delete g[S.name]}S.name=v;save()}return v};
+if(v&&v!==S.name){for(const g of Object.values(S.board))if(S.name&&g[S.name]&&!g[v]){g[v]=g[S.name];delete g[S.name]}S.name=v;S.pt=now();save()}return v};
 app.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)A[b.dataset.a](b)});
-app.addEventListener('change',e=>{if(e.target.className==='gn'){S.groups[e.target.dataset.g]=clean(e.target.value);save();keepCode()}});
+app.addEventListener('change',e=>{if(e.target.className==='gn'){S.groups[e.target.dataset.g]=clean(e.target.value);S.gj[e.target.dataset.g]=now();save();keepCode()}});
 app.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='nom')app.querySelector('[data-a=play],[data-a=result]').click()});
 const start=async h=>{load();if(h?.S)S=h.S;
 try{const r=await fetch('defis.json');if(!r.ok)throw 0;const j=await r.json();D=j.defis;L=j.libre||[];for(const q of [...L,...D.flatMap(d=>d.questions)])Q[q.id]=q;sync();save();try{const c=await fetch('config.json');if(c.ok)FB=await c.json()}catch{}
-if(FB){const inv=location.hash.startsWith('#g-');for(const [g,nom] of parse(location.hash)){if(S.left[g]){if(inv)msg='Tu avais quitté ce groupe. Pour y revenir, colle son lien dans Classement, puis « Gérer mes groupes ».'}else{const f=enter(g,nom);if(inv){S.group=g;if(f)msg=nom?`Bienvenue dans le groupe « ${nom} » !`:'Bienvenue dans le groupe !'}}}save();if(online()||location.hash)keepCode()}flush().catch(()=>{})}catch{app.innerHTML='<h1>Les smart belettes</h1><p>Les questions n’ont pas pu se charger. Vérifie ta connexion, puis recharge la page.</p>';return}
+if(FB){const inv=location.hash.startsWith('#g-');for(const [g,nom] of parse(location.hash)){if(S.left[g]){if(inv)msg='Tu avais quitté ce groupe. Pour y revenir, colle son lien dans Classement, puis « Gérer mes groupes ».'}else{const f=enter(g,nom);if(inv){S.group=g;if(f)msg=nom?`Bienvenue dans le groupe « ${nom} » !`:'Bienvenue dans le groupe !'}}}const mineCode=location.hash.startsWith('#s-')&&readCode(location.hash);store();if(online()||location.hash)keepCode();if(mineCode&&mineCode!==S.code){view='sauve';draw();look(mineCode);return}
+if(S.code){const w=online();backup().then(x=>{if(x&&view==='home'&&document.activeElement?.id!=='nom')draw();if(online()&&!w)keepCode();flush().catch(()=>{})})}}flush().catch(()=>{})}catch{app.innerHTML='<h1>Les smart belettes</h1><p>Les questions n’ont pas pu se charger. Vérifie ta connexion, puis recharge la page.</p>';return}
 if(h?.view){({cur=null,theme='',tally=[0,0],per='jour'}=h);if(cur&&!Q[cur.id])deal();view=h.view;n=h.n;shown=h.shown}draw();for(const i of['nom','colle']){const e=document.getElementById(i);if(e&&h?.f?.[i])e.value=h.f[i]}};
 const hot=window.claude?.hot;
 hot?.snapshot?.(()=>({S,view,n,shown,cur,theme,tally,per,f:{nom:document.getElementById('nom')?.value,colle:document.getElementById('colle')?.value}}));
