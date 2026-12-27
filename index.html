@@ -72,7 +72,10 @@ small{font-size:15px}.msg{font-weight:700}.msg:empty{margin:0}
 .conf{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}.conf i{position:absolute;top:-24px;width:10px;height:16px;border-radius:2px;animation:tombe 3s cubic-bezier(.3,.2,.6,1) forwards}
 @keyframes tombe{to{transform:translate(var(--dx),110vh) rotate(var(--r))}}
 .img{display:block;width:100%;border-radius:14px;margin-top:14px}
-@media(prefers-reduced-motion:reduce){.saut,.pattes{animation:none}.conf{display:none}}
+.mamie{position:fixed;inset:0;z-index:8;background:#0008;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}.mamie>div{width:100%;max-width:520px;padding:0 14px;box-sizing:border-box;animation:surgit .7s cubic-bezier(.2,1.3,.4,1)}.mamie svg{display:block;width:min(240px,34vh);margin:0 auto -8px}.mamie .card{position:relative;margin-bottom:max(18px,env(safe-area-inset-bottom))}.mamie #pique{font-size:21px;line-height:1.35;margin:10px 0 6px}
+@keyframes surgit{from{transform:translateY(110%)}}
+.mot{display:flex;align-items:center;gap:14px}.mot svg{width:88px;flex:none}.mot p{margin:0}
+@media(prefers-reduced-motion:reduce){.saut,.pattes,.mamie>div{animation:none}.conf{display:none}}
 .review li{align-items:flex-start}.review b{font-size:16px}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs">
@@ -272,6 +275,76 @@ ${f?`<div id="exp">${peek(ok?'joie':'triste',q.theme,1)}<section class="card"><h
 const unite=(L,me)=>{const P={},A={};for(const x of L)(P[x.id]??={n:x.p.trim().toLowerCase(),d:new Set}).d.add(x.k);
 for(const id of Object.keys(P).sort((a,b)=>(b===me)-(a===me))){const o=P[id],to=Object.keys(A).find(i=>A[i]===i&&P[i].n===o.n&&![...o.d].some(k=>P[i].d.has(k)));A[id]=to||id;if(to)o.d.forEach(k=>P[to].d.add(k))}
 return L.map(x=>({...x,id:A[x.id]}))};
+// Mamie Belette commente le score du défi. Une liste par palier ; la pique ne dépend que du défi, du score et du joueur, pour rester la même quand on revient.
+const PIQUES=[
+["Même mon tricot a plus de culture que toi.",
+"Tu as répondu avec les pattes ou avec la queue ?",
+"J’ai vu des pantoufles faire mieux.",
+"Au hasard, on fait mieux. Je dis ça, je dis rien.",
+"Ton score, je l’ai pris pour la température dehors.",
+"On va dire que l’écran était sale.",
+"Même ma bouillotte était plus chaude que toi sur ce coup-là.",
+"Je t’aime très fort. Heureusement, d’ailleurs.",
+"Bon. L’important, c’est de participer. Enfin, il paraît.",
+"Je le dirai à personne. Sauf au bridge. Et à la boulangère.",
+"J’ai retiré mes lunettes. C’était mieux.",
+"Tu veux un gâteau ? Tu en as besoin."],
+["J’ai connu des poules plus vives. Et je les ai mangées.",
+"Ce n’est pas grave, mon petit cœur. C’est juste gênant.",
+"Il y a de l’idée. Pas beaucoup, mais il y en a.",
+"Je tricote une écharpe plus longue que la liste de tes bonnes réponses.",
+"Tu chauffes. Enfin, tu tiédis.",
+"Mon chat a eu pareil. Il dormait.",
+"C’est comme mon gratin raté : on finit, mais sans plaisir.",
+"Tu as confondu vitesse et précipitation. Et aussi tout le reste.",
+"Relis les explications. Lentement. Je t’attends, j’ai une manche à finir.",
+"Je n’ai pas honte. Je regarde ailleurs, c’est différent.",
+"À la télé, on garderait tes réponses pour le bêtisier.",
+"Un petit score avec un petit thé, ça passe mieux."],
+["La moyenne. Comme ma soupe. Et personne n’en reprend.",
+"Ni bête ni brillant, ce score. Un meuble, quoi.",
+"Une réponse sur deux. Comme mon poste de radio.",
+"C’est tiède. Remets-toi au four.",
+"Tu as fait la moitié du chemin. Dommage, c’était la descente.",
+"Ça ira pour un mardi. Même si on n’est pas mardi.",
+"J’ai failli lever un sourcil. Failli.",
+"Ton score, c’est du papier peint : on le voit, on l’oublie.",
+"Pas de quoi réveiller Papi.",
+"Correct. C’est ce que je dis aussi des cadeaux que je revends.",
+"Tu sais des choses. Pas les bonnes, mais des choses.",
+"Je mets ça au frigo, à côté des restes."],
+["Pas mal. À ton âge, je faisais pareil, mais sans lunettes.",
+"Tu progresses. Je vais devoir trouver d’autres insultes.",
+"C’est bien. Je le dis une fois, je ne répéterai pas.",
+"Tiens, tu as ouvert un livre ? Ou une fenêtre ?",
+"J’allais me moquer. Je range mes aiguilles, pour l’instant.",
+"Joli. Il reste quelques trous, comme dans mon premier pull.",
+"Je pourrais presque en parler aux voisines. Presque.",
+"Tu tiens ça de moi. Les erreurs, ça vient de l’autre côté.",
+"C’est solide. Pas comme mes biscuits. Non, pardon : comme mes biscuits.",
+"Continue comme ça et tu auras droit au bon chocolat.",
+"Hum. J’avais préparé une pique, mais tu me la gâches.",
+"Bien joué. Maintenant, finis ton assiette."],
+["Une seule faute. Je ne vais parler que de celle-là à Noël.",
+"Neuf. Si près du but. Ça doit piquer, non ?",
+"Le dix était là, il t’a fait coucou, et tu as regardé ailleurs.",
+"Magnifique. Et la dixième, c’était pour faire joli ?",
+"J’encadre ta copie. Avec la faute au milieu.",
+"Neuf sur dix. J’ai déjà raté un pull pour une seule maille.",
+"Presque la perfection. Tu connais l’histoire de « presque » ?",
+"Bravo. Je note quand même la faute dans mon carnet."],
+["Dix sur dix ? Montre-moi tes manches.",
+"Bon. Je n’ai rien à dire. Profite, ça n’arrivera plus.",
+"Sans faute. Je suis fière, mais si tu le répètes, je nie tout.",
+"Tu m’agaces. Tiens, voilà un gâteau.",
+"Dix. J’avais trois piques de prêtes. Tu me gâches ma soirée.",
+"Parfait. Demain, je demande des questions plus dures.",
+"C’est moi qui t’ai tout appris. Dis merci à Mamie.",
+"Je pose mon tricot. C’est rare. Savoure."]];
+const pique=()=>{const s=score(n),L=PIQUES[s<3?0:s<5?1:s<7?2:s<9?3:s-5];return L[(n+3*hash(S.name))%L.length]};
+const mamie=cls=>`<svg class="${cls}" viewBox="4 -44 152 200" style="--f1:#a89c96;--f2:#94877f;--f3:#6f635d" aria-hidden="true"><g fill="#f4f1ee" stroke="#2b1407" stroke-width="3"><path d="m112-34-58 32" stroke-width="4"/><circle cx="114" cy="-35" r="4" fill="#d8432b"/><circle cx="80" cy="-14" r="19"/><path d="M69-15q11-13 22 0M72-7q8-9 16 0" fill="none" stroke-width="2.500"/></g><use href="#w"/><g fill="#f4f1ee" stroke="#2b1407" stroke-width="3" stroke-linejoin="round"><path d="M27 48C22 24 44 2 80 2s58 22 53 46C126 30 104 20 80 20S34 30 27 48z"/></g><path d="M80 3v16M58 7l5 14M102 7l-5 14M40 18l8 11M120 18l-8 11" stroke="#b9b0ab" stroke-width="2.500" stroke-linecap="round"/><g stroke="#2b1407" stroke-width="3"><circle cx="58" cy="50" r="13" fill="#fff"/><circle cx="102" cy="50" r="13" fill="#fff"/><path d="M45 50a13 13 0 0 1 26 0zM89 50a13 13 0 0 1 26 0z" fill="var(--f2)"/></g><path d="M55 51a6 6 0 0 0 12 0zM93 51a6 6 0 0 0 12 0z" fill="#2b1407"/><path d="M42 33q14-9 28 1M119 34q-14-9-28 0" stroke="#f4f1ee" stroke-width="6" fill="none" stroke-linecap="round"/><path d="m37 62-7 3m8 3-6 5M123 62l7 3m-8 3 6 5" stroke="var(--f3)" stroke-width="2.500" stroke-linecap="round"/><g fill="#dff1ff" fill-opacity=".6" stroke="#d8432b" stroke-width="3.500" stroke-linejoin="round"><path d="M42 66h28a14 11 0 0 1-28 0zM90 66h28a14 11 0 0 1-28 0z"/><path d="M70 67q10-6 20 0M42 66l-12-7M118 66l12-7" fill="none"/></g>${score(n)===qs(n).length?'<use href="#triste"/>':'<path d="M68 90q13 9 25-5" fill="none" stroke="#2b1407" stroke-width="4" stroke-linecap="round"/>'}<path d="M46 106C22 116 14 136 12 160h136c-2-24-10-44-34-54-10 12-58 12-68 0z" fill="#8a4fa8" stroke="#2b1407" stroke-width="3" stroke-linejoin="round"/><path d="M34 118l40 42M126 118l-40 42" stroke="#c79bdc" stroke-width="4" stroke-dasharray="5 6"/><g fill="#fff" stroke="#2b1407" stroke-width="1.500"><circle cx="56" cy="112" r="4.500"/><circle cx="65" cy="116" r="4.500"/><circle cx="75" cy="118" r="4.500"/><circle cx="85" cy="118" r="4.500"/><circle cx="95" cy="116" r="4.500"/><circle cx="104" cy="112" r="4.500"/></g><g stroke="#2b1407" stroke-linejoin="round" stroke-linecap="round"><path d="M58 126 104 158M102 126 56 158" stroke-width="7"/><path d="M58 126 104 158M102 126 56 158" stroke="#ffcb2e" stroke-width="3"/><path d="M56 140h48v22H56z" fill="#3bb5b0" stroke-width="3"/><path d="m60 146 4 5 4-5 4 5 4-5 4 5 4-5 4 5 4-5 4 5 4-5" fill="none" stroke="#dff7f5" stroke-width="2.500"/></g><g fill="var(--f2)" stroke="#2b1407" stroke-width="3"><ellipse cx="50" cy="144" rx="11" ry="9"/><ellipse cx="110" cy="144" rx="11" ry="9"/></g></svg>`;
+const surgit=()=>{const d=document.createElement('div');d.className='mamie';d.setAttribute('role','dialog');d.setAttribute('aria-labelledby','pique');d.innerHTML=`<div>${mamie('')}<section class="card center"><b>Mamie Belette</b><p id="pique">« ${pique()} »</p><button>Merci, Mamie…</button></section></div>`;
+const off=()=>{d.remove();app.querySelector('h2')?.focus({preventScroll:true})};d.onclick=e=>{if(e.target===d||e.target.closest('button'))off()};d.onkeydown=e=>{if(e.key==='Escape')off();if(e.key==='Tab')e.preventDefault()};document.body.append(d);d.querySelector('button').focus({preventScroll:true})};
 const rank=(R,o)=>1+R.filter(x=>x[1].s>o.s).length;
 const podium=(R,me)=>`<div class="podium" role="list">${[1,0,2].map(i=>R[i]).map((x,k)=>{if(!x)return'';const [id,o]=x,r=rank(R,o);return `<div role="listitem" style="order:${k}">${face(id===me?mine():o.av||[hash(o.p),0],'',r===1)}<div class="nm">${esc(o.p)}${id===me?' (toi)':''}</div><div class="step p${r}"><b>${r}</b>${o.s} point${o.s>1?'s':''}</div></div>`}).join('')}</div>`;
 const party=()=>{const d=document.createElement('div');d.className='conf';d.innerHTML=[...Array(70)].map((_,i)=>`<i style="left:${Math.random()*100}%;background:${['#d8432b','#1d3fc4','#23935a','#e8408a','#fff'][i%5]};animation-delay:${(Math.random()*.9).toFixed(2)}s;--dx:${Math.round(Math.random()*160-80)}px;--r:${Math.round(Math.random()*1400-700)}deg"></i>`).join('');document.body.append(d);setTimeout(()=>d.remove(),4500)};
@@ -323,6 +396,7 @@ result(){const s=score(n),t=qs(n).length,p=s/t;
 return `<div class="top"><span>Défi n°${n}</span><button class="alt" data-a="home">Accueil</button></div>${peek(p>=.5?'joie':'calme')}
 <section class="card center"><h2 tabindex="-1">${p===1?'Sans faute':p>=.7?'Belette savante':p>=.4?'Belette curieuse':'Belette en formation'}, ${esc(S.name)}</h2><div class="big">${s}/${t}</div>${dots()}
 <button data-a="share">Partager mon image</button><button class="alt" data-a="copy">Copier mon résultat</button><p class="msg" role="status">${esc(msg)}</p><p>${online()?'Ton score rejoint le classement du groupe. Tu peux aussi le partager dans votre discussion : il':'Partage-le dans votre groupe de discussion. Il'} ne dévoile aucune réponse.</p><button class="alt" data-a="board">Classement</button></section>
+<section class="card"><div class="mot">${mamie('')}<p><b>Mamie Belette</b><br>« ${pique()} »</p></div><button class="alt" data-a="mot">Copier sa pique</button><p class="msg" role="status"></p></section>
 <section class="card"><h2>Les réponses</h2><ul class="review">${qs(n).map((q,i)=>`<li><b>${ans(n)[i]===q.bonne_reponse?'Juste':'Faux'}</b><span><small>${esc(q.question)}</small><br><strong>${esc(q.choix[q.bonne_reponse])}</strong></span></li>`).join('')}</ul></section>`},
 board(){const T={},t=today(),on=online(),me=on?tok?.uid:S.name;for(const x of unite(rows().filter(x=>per==='jour'?x.k===t:x.k>=monday()&&x.k<=t),me).sort((a,b)=>a.k-b.k)){const o=T[x.id]??={s:0,t:0,j:0};o.p=x.p;o.av=x.av;o.s+=x.s;o.t+=x.t;o.j++}
 const R=Object.entries(T).sort((a,b)=>b[1].s-a[1].s||a[1].t-b[1].t);
@@ -335,7 +409,7 @@ ${on?`<section class="card"><h2>Inviter un proche</h2><p>Envoie-lui le lien du g
 };
 const draw=(focus='h1,h2')=>{app.innerHTML=V[view]();const e=app.querySelector(focus);if(focus==='#exp h2'){e.focus({preventScroll:true});document.getElementById('exp').scrollIntoView({block:'nearest'})}else{scrollTo(0,0);e?.focus({preventScroll:true})}};
 const swap=b=>{const y=scrollY,id=b.id;app.innerHTML=V[view]();scrollTo(0,y);document.getElementById(id).focus({preventScroll:true})};
-const go=v=>{if(v==='home')update();document.querySelector('.conf')?.remove();view=v;msg='';draw();if(v==='result'){pic=null;const k=n;picture().then(f=>{if(n===k)pic=f}).catch(()=>{})}};
+const go=v=>{if(v==='home')update();document.querySelectorAll('.conf,.mamie').forEach(e=>e.remove());view=v;msg='';draw();if(v==='result'){pic=null;const k=n;picture().then(f=>{if(n===k)pic=f}).catch(()=>{})}};
 const say=t=>{app.querySelector('.msg').textContent=t};
 const record=(k,p,s,t)=>{(S.board[k]??={})[p]=[s,t]};
 const look=async c=>{tell('Je cherche ta partie…');try{const d=await fetchSave(c);if(view!=='sauve')return;if(!d?.etat){tell('Aucune sauvegarde ne correspond à ce code.');return}found={code:c,etat:JSON.parse(d.etat)};draw()}catch{if(view==='sauve')tell('Impossible de lire la sauvegarde. Vérifie ta connexion, puis réessaie.')}};
@@ -368,8 +442,9 @@ train(b){tally=[0,0];theme=b.dataset.t;deal();go('free')},
 free(){keep();theme='';tally=[0,0];deal();go('free')},deal(){deal();go('free')},
 pick(b){if(view==='free'){if(cur.a!==undefined)return;cur.a=+b.dataset.i;tally[1]++;if(cur.a===Q[cur.id].bonne_reponse){tally[0]++;hit(cur.id)}else miss(cur.id);save();draw('#exp h2');return}
 if(ans(n)[shown]!==undefined){draw();return}(S.games[n]??=[])[shown]=+b.dataset.i;sync();if(done(n)){record(n,S.name,score(n),qs(n).length);flush().catch(()=>{})}save();draw('#exp h2')},
-next(){if(done(n)){go('result');if(score(n)===qs(n).length)party()}else{shown++;go('quiz')}},
+next(){if(done(n)){go('result');if(score(n)===qs(n).length)party();const k=n;setTimeout(()=>{if(view==='result'&&n===k&&!document.querySelector('.mamie'))surgit()},1500)}else{shown++;go('quiz')}},
 copy(){copy(shareText())},
+mot(b){copy(`Mon score au défi n°${n} : ${score(n)}/${qs(n).length}.\nMamie Belette : « ${pique()} »`,b.nextElementSibling)},
 async share(){if(!pic)try{pic=await picture()}catch{return say('L’image n’a pas pu être créée. Tu peux copier ton résultat.')}
 if(navigator.canShare?.({files:[pic]}))try{await navigator.share({files:[pic]});return}catch(e){if(e.name==='AbortError')return}
 const m=app.querySelector('.msg');m.innerHTML='Appuie longuement sur l’image pour l’enregistrer.<img class="img" alt="Mon résultat du défi">';m.lastChild.src=URL.createObjectURL(pic)},
