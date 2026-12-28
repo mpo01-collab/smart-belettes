@@ -78,6 +78,11 @@ small{font-size:15px}.msg{font-weight:700}.msg:empty{margin:0}
 .mot{display:flex;align-items:center;gap:14px}.mot svg{width:88px;flex:none}.mot p{margin:0}
 @media(prefers-reduced-motion:reduce){.saut,.pattes,.mamie>div{animation:none}.conf{display:none}}
 .review li{align-items:flex-start}.review b{font-size:16px}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:start;margin:14px 0;text-align:center}.vs svg{width:64px;margin:auto}.vs span{display:block;font-weight:700;font-size:16px;line-height:1.2;overflow-wrap:anywhere}.vs small{display:block;min-height:23px}.vs>b{font:400 38px/1 "Lilita One",sans-serif;padding-top:18px;white-space:nowrap}.vs i{font-style:normal}
+.chrono{display:flex;align-items:center;gap:12px}.chrono .bar{flex:1;background:var(--card)}.chrono .bar i{transition:width .4s linear}.chrono .bar i.fin{background:#d8432b}.chrono b{min-width:44px;text-align:right}
+button:disabled:not(.ch){opacity:.6;cursor:default}[hidden]{display:none!important}
+.mini{width:auto;margin:0;min-height:44px;padding:8px 16px;font-size:16px;flex:none}.duo{display:flex;justify-content:center;gap:18px;margin:14px 0}.duo svg{width:110px;opacity:.75}.duo .gg{width:140px;opacity:1}
+.toast{position:fixed;z-index:10;left:12px;right:12px;top:max(12px,env(safe-area-inset-top));max-width:520px;margin:auto;border:3px solid var(--line);box-shadow:0 8px 30px #0006}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs">
 <linearGradient id="mc1" gradientUnits="userSpaceOnUse" x1="26" y1="30" x2="134" y2="96"><stop offset="0" stop-color="#e5484d"/><stop offset="0.2" stop-color="#f28c28"/><stop offset="0.4" stop-color="#f2cf3a"/><stop offset="0.6" stop-color="#4fb36a"/><stop offset="0.8" stop-color="#3f8fe0"/><stop offset="1" stop-color="#8a5bd0"/></linearGradient><linearGradient id="mc2" gradientUnits="userSpaceOnUse" x1="0" y1="80" x2="0" y2="215"><stop offset="0" stop-color="#ce4045"/><stop offset="0.2" stop-color="#d97e24"/><stop offset="0.4" stop-color="#d9ba34"/><stop offset="0.6" stop-color="#47a15f"/><stop offset="0.8" stop-color="#3880c9"/><stop offset="1" stop-color="#7c51bb"/></linearGradient><linearGradient id="mc3" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="140" y2="215"><stop offset="0" stop-color="#a43337"/><stop offset="0.2" stop-color="#ae641c"/><stop offset="0.4" stop-color="#ae9529"/><stop offset="0.6" stop-color="#38804c"/><stop offset="0.8" stop-color="#2d66a1"/><stop offset="1" stop-color="#634195"/></linearGradient>
@@ -101,7 +106,7 @@ const app=document.getElementById('app'),KEY='smart-belettes-1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const START=[2026,11,26]; // jour du défi n°1
 const today=()=>{const d=new Date();return Math.max(1,Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(...START))/864e5)+1)};
-let S={name:'',games:{},board:{},rev:{},ok:{},sent:{},fb:null,group:'',groups:{},left:{},av:null,at:{},gj:{},pt:0,code:'',sig:{}},D=[],L=[],Q={},cur=null,theme='',tally=[0,0],per='jour',view='home',n=1,shown=null,saved=true,msg='';
+let S={name:'',games:{},board:{},rev:{},ok:{},sent:{},fb:null,group:'',groups:{},left:{},av:null,at:{},gj:{},pt:0,code:'',sig:{},duel:'',duels:{},dq:[]},D=[],L=[],Q={},cur=null,theme='',tally=[0,0],per='jour',view='home',n=1,shown=null,saved=true,msg='';
 const load=()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.games)S={...S,...s};if(S.group&&!(S.group in S.groups))S.groups[S.group]=''}catch{saved=false}};
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{saved=false}};
 const save=()=>{store();later()};
@@ -133,7 +138,7 @@ try{await post(`${docs(g)}/scores/${k}-${t.uid}?currentDocument.exists=false`,{f
 S.sent[tag]=1;save()}}catch(e){bad=e}if(bad)throw bad};
 // Sauvegarde en ligne : un document par joueur, protégé par un code personnel que lui seul connaît.
 // Chaque envoi relit d'abord le document et fusionne, pour que deux appareils ne s'effacent pas l'un l'autre.
-const SYNC=['name','av','pt','games','board','rev','ok','at','sent','groups','left','gj','fb'];
+const SYNC=['name','av','pt','games','board','rev','ok','at','sent','groups','left','gj','fb','duels'];
 const part=o=>JSON.stringify(Object.fromEntries(SYNC.map(k=>[k,o[k]])),(k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.entries(v).sort((a,b)=>a[0]<b[0]?-1:1)):v);
 const merge=R=>{if((R.pt||0)>S.pt||!S.name&&R.name){S.name=R.name||S.name;S.av=R.av||S.av;S.pt=R.pt||0}
 for(const k in R.games||{})if(R.games[k].length>(S.games[k]||[]).length)S.games[k]=R.games[k];
@@ -141,7 +146,7 @@ for(const k in R.board||{})S.board[k]={...R.board[k],...S.board[k]};
 for(const id of new Set([...Object.keys(R.rev||{}),...Object.keys(R.ok||{})])){const a=S.at[id]||0,b=R.at?.[id]||0,none=!S.rev[id]&&!S.ok[id];
 const better=R.ok?.[id]?!S.ok[id]:!S.ok[id]&&R.rev[id].s>(S.rev[id]?.s??-1);
 if(none||b>a||b===a&&better){delete S.rev[id];delete S.ok[id];if(R.ok?.[id])S.ok[id]=1;else S.rev[id]=R.rev[id];if(b)S.at[id]=b}}
-S.sent={...R.sent,...S.sent};
+S.sent={...R.sent,...S.sent};S.duels={...R.duels,...S.duels};
 for(const g in R.left||{})S.left[g]=Math.max(S.left[g]||0,R.left[g]);
 for(const g in R.groups||{}){const b=R.gj?.[g]||0;if(!(g in S.groups)||b>(S.gj[g]||0)||!S.groups[g]){S.groups[g]=R.groups[g]||S.groups[g]||'';S.gj[g]=Math.max(b,S.gj[g]||0)}}
 for(const g in S.left)if(g in S.groups){if(S.left[g]>(S.gj[g]||0))delete S.groups[g];else delete S.left[g]}
@@ -378,6 +383,7 @@ return `<h1 tabindex="-1">Les smart belettes</h1>${hero}<section class="card"><d
 <section class="card"><h2>Défi du jour</h2><p>${qs(t).length} questions, les mêmes pour tout le monde, le ${dateOf(t)}.</p>
 ${t>D.length?'<p><small>La réserve de défis est épuisée : celui-ci a déjà été proposé.</small></p>':''}
 <button data-a="${d?'result':'play'}" data-n="${t}">${d?`Revoir mon score : ${score(t)}/${qs(t).length}`:a?`Reprendre à la question ${a+1}`:'Jouer le défi'}</button><button class="alt" data-a="board">Classement</button></section>
+${duels()?`<section class="card"><h2>Duel en direct</h2><p>Défie une personne de ton entourage : 20 questions face à face, puis mort subite en cas d’égalité.</p><button data-a="arene">Lancer un duel</button></section>`:''}
 <section class="card"><h2>Mode libre</h2><p>Autant de questions que tu veux. Celles que tu rates reviennent le lendemain, puis de plus en plus tard.</p>
 <div class="nums"><div><b>${R}</b>à revoir</div><div><b>${F}</b>nouvelle${F>1?'s':''}</div><div><b>${Object.keys(S.ok).length}</b>acquises</div></div><button data-a="themes">Choisir un thème</button><button class="alt" data-a="stats">Mon bilan par thème</button></section>
 ${saved?'':'<p>Ce navigateur ne garde pas les parties en mémoire : copie ton résultat avant de fermer.</p>'}`},
@@ -451,7 +457,7 @@ per(b){per=b.dataset.p;draw()},
 stats(){keep();go('stats')},
 train(b){tally=[0,0];theme=b.dataset.t;deal();go('free')},
 free(){keep();theme='';tally=[0,0];deal();go('free')},deal(){deal();go('free')},
-pick(b){if(view==='free'){if(cur.a!==undefined)return;cur.a=+b.dataset.i;tally[1]++;if(cur.a===Q[cur.id].bonne_reponse){tally[0]++;hit(cur.id)}else miss(cur.id);save();draw('#exp h2');return}
+pick(b){if(view==='duel'){if(/^q\d/.test(du.key))answer(b.dataset.i);return}if(view==='free'){if(cur.a!==undefined)return;cur.a=+b.dataset.i;tally[1]++;if(cur.a===Q[cur.id].bonne_reponse){tally[0]++;hit(cur.id)}else miss(cur.id);save();draw('#exp h2');return}
 if(ans(n)[shown]!==undefined){draw();return}(S.games[n]??=[])[shown]=+b.dataset.i;sync();if(done(n)){record(n,S.name,score(n),qs(n).length);flush().catch(()=>{})}save();draw('#exp h2')},
 next(){if(done(n)){go('result');if(score(n)===qs(n).length)party();const k=n;setTimeout(()=>{if(view==='result'&&n===k&&!document.querySelector('.mamie'))surgit()},1500)}else{shown++;go('quiz')}},
 copy(){copy(shareText())},
@@ -470,6 +476,140 @@ themes(){keep();go('themes')},
 add(){const f=document.getElementById('colle');let c=0;for(const m of f.value.matchAll(/défi n°\s*(\d{1,4})\s*\n\s*([^\n:]{1,20}?)\s*:\s*(\d{1,2})\s*\/\s*(\d{1,2})/gi)){const s=+m[3],t=+m[4];if(t&&s<=t){record(+m[1],m[2],s,t);c++}}
 if(!c)return say('Aucun résultat reconnu. Colle le message entier, à partir de « Les smart belettes ».');save();draw();say(c>1?c+' résultats ajoutés.':'1 résultat ajouté.')}
 };
+// Duels en direct : vingt questions, puis mort subite en cas d'égalité. Un document Firestore par duel (a = qui défie, b = qui relève).
+// Chacun n'écrit que ses propres réponses (ra ou rb, un caractère par question, « - » quand le temps est écoulé) ; l'issue est recalculée des deux côtés.
+// La page relit le document toutes les deux ou trois secondes, et seulement quand elle est visible, pour rester dans l'offre gratuite.
+const DUEL=20,SEC=30,LIRE=40,ABSENT=60;
+let du=null,skew=0,beatAt=0,inAt=0,inBusy=false,beatBusy=false,here=null,hereAt=0,toastId='';
+const duels=()=>FB?.duels;
+const root=()=>`projects/${FB.projectId}/databases/(default)/documents`;
+const api=p=>'https://firestore.googleapis.com/v1/'+root()+p;
+const plain=f=>Object.fromEntries(Object.entries(f).map(([k,v])=>[k,'timestampValue' in v?Date.parse(v.timestampValue):Object.values(v)[0]]));
+const srv=()=>Date.now()+skew;
+const write=async W=>{const t=await sign(),j=await post(api(':commit'),{writes:W.map(({path,set,times=[],pre})=>({update:{name:root()+path,fields:Object.fromEntries(Object.entries(set).map(([k,v])=>[k,typeof v==='boolean'?{booleanValue:v}:{stringValue:v}]))},updateMask:{fieldPaths:Object.keys(set)},...times.length?{updateTransforms:times.map(k=>({fieldPath:k,setToServerValue:'REQUEST_TIME'}))}:{},...pre===undefined?{}:{currentDocument:{exists:pre}}}))},'POST',{Authorization:'Bearer '+t.id});skew=Date.parse(j.commitTime)-Date.now()};
+const find1=async id=>{const t=await sign(),r=await fetch(api('/duels/'+id),{headers:{Authorization:'Bearer '+t.id}});if(r.status===404)return null;if(!r.ok)throw Error('http');return plain((await r.json()).fields)};
+const query=async(p,q)=>{const t=await sign(),j=await post(api(p+':runQuery'),{structuredQuery:q},'POST',{Authorization:'Bearer '+t.id});return j.filter(x=>x.document).map(x=>({id:x.document.name.split('/').pop(),...plain(x.document.fields)}))};
+const good=(d,s,i)=>d['r'+s][i]===String(Q[du.q[i]]?.bonne_reponse);
+const other=s=>s==='a'?'b':'a';
+const count=(d,s,m)=>[...Array(Math.min(m,DUEL))].filter((_,i)=>good(d,s,i)).length;
+// Issue du duel : null tant qu'il continue, sinon {w:'a'|'b'|'' (nul), why}.
+const issue=d=>{if(d.fin)return{w:other(d.fin),why:'forfait'};const m=Math.min(d.ra.length,d.rb.length);if(m<DUEL)return null;
+const a=count(d,'a',DUEL),b=count(d,'b',DUEL);if(a!==b)return{w:a>b?'a':'b',why:'points'};
+for(let i=DUEL;i<m;i++){const x=good(d,'a',i),y=good(d,'b',i);if(x!==y)return{w:x?'a':'b',why:'mort'}}
+return m>=du.q.length?{w:'',why:'nul'}:null};
+// Tirage : un thème différent à chaque question tant que c'est possible, et d'abord des questions absentes des derniers duels.
+const pickDuel=()=>{const T={},mix=L=>L.map(v=>[Math.random(),v]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),out=[];
+for(const q of mix([...L,...D.slice(0,today()-1).flatMap(d=>d.questions)]))(T[q.theme]??=[]).push(q.id);
+for(const k in T)T[k].sort((a,b)=>S.dq.includes(a)-S.dq.includes(b));
+while(out.length<60&&Object.values(T).some(x=>x.length))for(const k of mix(Object.keys(T)))if(T[k].length&&out.length<60)out.push(T[k].shift());return out};
+const opp=()=>unpack(du.d['n'+other(du.me)]||'?');
+const beat=async()=>{const G=Object.keys(S.groups);if(beatBusy||!G.length||!S.name)return;beatBusy=true;beatAt=Date.now();try{const t=await sign();await write(G.slice(0,20).map(g=>({path:`/groupes/${g}/presents/${t.uid}`,set:{pseudo:pack(),libre:!playing()},times:['vu']})))}catch{}beatBusy=false};
+const playing=()=>view==='duel'&&du?.d?.etat==='jeu'&&!issue(du.d);
+const lobby=async()=>{hereAt=Date.now();if(Date.now()-beatAt>3e4)await beat();const O={};let ko=false;
+for(const g of Object.keys(S.groups))try{for(const x of await query('/groupes/'+g,{from:[{collectionId:'presents'}],where:{fieldFilter:{field:{fieldPath:'vu'},op:'GREATER_THAN',value:{timestampValue:new Date(srv()-15e4).toISOString()}}},limit:50}))if(x.id!==tok?.uid)O[x.id]=x}catch{ko=true}
+here=Object.values(O);if(view==='arene'){const e=document.getElementById('here'),h=hereList(ko);if(e&&e.dataset.h!==h){e.innerHTML=h;e.dataset.h=h}}};
+const hereList=ko=>here?.length?`<ul>${here.map(x=>{const u=unpack(x.pseudo);return `<li>${face(u.av||[hash(u.p),0],'row')}<span class="nm">${esc(u.p)}</span>${x.libre?`<button class="mini" data-a="defier" data-u="${esc(x.id)}">Défier</button>`:'<small>en duel</small>'}</li>`}).join('')}</ul>`:ko?'<p>Impossible de voir qui est connecté. Vérifie ta connexion.</p>':here?`<p>${Object.keys(S.groups).length?'Personne d’autre n’a le jeu ouvert en ce moment. Envoie un lien de défi à la personne de ton choix.':'Rejoins un groupe pour voir ici les proches connectés, ou envoie un lien de défi.'}</p>`:'<p>Je regarde qui est là…</p>';
+const untoast=()=>{document.querySelector('.toast')?.remove();toastId=''};
+const toast=(id,html)=>{if(toastId===id)return;untoast();toastId=id;const e=document.createElement('div');e.className='toast card';e.setAttribute('role','alert');e.innerHTML=html;e.onclick=x=>{const b=x.target.closest('[data-a]');if(b)A[b.dataset.a](b)};document.body.append(e)};
+// Défis reçus, et duel laissé en route sur cet appareil.
+const inbox=async()=>{if(inBusy)return;inBusy=true;inAt=Date.now();try{let w=null;
+if(S.duel&&view!=='duel'){const id=S.duel,d=await find1(id);if(S.duel===id&&view!=='duel'){if(!d||['refus','annule'].includes(d.etat)||d.etat==='attente'&&srv()-d.cree>864e5){S.duel='';store()}
+else if(d.etat==='jeu'){w=id;const me=d.a===tok.uid?'a':'b';toast(id,`<p><b>Ton duel contre ${esc(unpack(d['n'+other(me)]).p)} t’attend.</b></p><button data-a="rejoindre" data-d="${id}">Y aller</button>`)}}}
+if(!w&&S.name){const t=await sign(),I=await query('',{from:[{collectionId:'duels'}],where:{compositeFilter:{op:'AND',filters:[['b',t.uid],['etat','attente']].map(([k,v])=>({fieldFilter:{field:{fieldPath:k},op:'EQUAL',value:{stringValue:v}}}))}},limit:10});
+for(const d of I)if(srv()-d.cree>6e5)write([{path:'/duels/'+d.id,set:{b:t.uid,nb:pack(),etat:'refus'},times:['vb'],pre:true}]).catch(()=>{});else if(!w&&!playing()&&S.duel!==d.id){w=d.id;toast(d.id,`<p><b>${esc(unpack(d.na).p)} te défie en duel !</b><br>${DUEL} questions, en direct.</p><button data-a="relever" data-d="${d.id}">Relever le défi</button><button class="alt" data-a="refuser" data-d="${d.id}">Pas maintenant</button>`)}}
+if(!w)untoast()}catch{}inBusy=false};
+const openDuel=async id=>{untoast();du={id,d:null,q:[],my:'',i:0,key:'',at:0,ko:0};go('duel');await poll()};
+const poll=async()=>{const u=du;if(!u||u.busy)return;u.busy=true;u.at=Date.now();try{const d=await find1(u.id);if(u!==du)return;u.ko=0;if(!d){u.gone=true}else adopt(d)}catch{u.ko++}finally{u.busy=false}if(u===du)step()};
+const adopt=d=>{const u=du;u.q=d.q.split(',');u.me=d.a===tok.uid?'a':d.b===tok.uid?'b':'';
+if(u.d&&u.me)for(const r of['ra','rb'])if((u.d[r]||'').length>d[r].length)d[r]=u.d[r];
+const first=!u.d;u.d=d;if(!u.me)return;const m=d['r'+u.me],o=d['r'+other(u.me)];if(m.length>u.my.length)u.my=m;
+if(first){u.i=Math.max(0,u.my.length>o.length?u.my.length-1:u.my.length);if(['attente','jeu'].includes(d.etat)&&!issue(d)&&S.duel!==u.id){S.duel=u.id;store()}if(u.my)u.gone3=1}};
+// Envoie la réponse en attente et le signe de vie.
+const send=async(fin='')=>{const u=du,s=u.me,k='r'+s;if(u.sending)return;u.sending=true;u.sent=Date.now();const v=u.my.slice(0,u.d[k].length+1);
+try{await write([{path:'/duels/'+u.id,set:{[k]:v,...s==='a'?{pa:true}:{},...fin?{fin}:{}},times:['v'+s],pre:true}]);if(v.length>u.d[k].length)u.d[k]=v;if(s==='a')u.d.pa=true;if(fin)u.d.fin=fin;u.ko=0}catch(e){u.ko++}finally{u.sending=false}if(u===du)step()};
+const answer=c=>{const u=du,q=Q[u.q[u.i]];if(u.my.length!==u.i)return;u.my+=c;S.dq=[...S.dq.filter(x=>x!==q.id),q.id].slice(-150);
+if(+c===q.bonne_reponse){if(!S.rev[q.id]||S.rev[q.id].d<=today())hit(q.id)}else miss(q.id);save();send();step()};
+const both=()=>Math.min(du.d.ra.length,du.d.rb.length)>du.i;
+const finish=()=>{const u=du,r=issue(u.d);if(u.over)return;u.over=r;if(S.duel===u.id)S.duel='';
+if(!S.duels[u.id]){S.duels[u.id]=[u.d['n'+other(u.me)],count(u.d,u.me,99),count(u.d,other(u.me),99),r.w===u.me?'v':r.w?'d':'n',now(),r.why];const K=Object.keys(S.duels).sort((a,b)=>S.duels[a][4]-S.duels[b][4]);K.slice(0,-60).forEach(k=>delete S.duels[k])}
+save();beat();if(r.w===u.me&&view==='duel')party()};
+const phase=()=>{const u=du,d=u.d;if(u.gone)return'perdu';if(!d)return'charge';if(!u.me)return d.etat==='attente'&&!d.b&&srv()-d.cree<864e5?'invite':'pris';
+if(u.q.some(x=>!Q[x]))return'vieux';
+if(d.etat==='attente')return u.me==='b'?'invite':srv()-d.cree>(d.b?6e5:864e5)?'refus':'attend';if(d.etat==='refus'||d.etat==='annule')return d.etat;
+const r=issue(d);if(r&&(r.why==='forfait'||u.seen||u.my.length<=u.i))return'fin';
+if(!d.pa)return'absent';if(!u.gone3)return'pret';return(u.my.length>u.i?'r':'q')+u.i};
+const step=()=>{const u=du;if(!u||view!=='duel')return;const d=u.d,p=phase();
+if(['refus','annule','perdu'].includes(p)&&S.duel===u.id){S.duel='';store()}
+if(p==='pret'&&!u.go)u.go=Date.now()+4000;
+if(p==='fin')finish();
+if(p!==u.key){u.key=p;if(p[0]==='q'&&p[1]>=0)u.end=Date.now()+SEC*1000;u.next=0;draw(p[0]==='r'&&p[1]>=0?'#exp h2':'h1,h2')}
+paint()};
+const paint=()=>{const u=du,k=u.key,g=x=>document.getElementById(x),put=(e,t)=>{if(e&&e.textContent!==t)e.textContent=t};put(g('dnet'),u.ko>1?'Connexion difficile, je réessaie…':'');
+if(!/^[qr]\d/.test(k)){if(k==='pret')put(g('cpt'),String(Math.max(1,Math.ceil((u.go-Date.now())/1000)-1)));return}
+const d=u.d,o=other(u.me),n1=opp().p,their=d['r'+o].length>u.i,seen=k[0]==='r',m=u.i+(seen?1:0);
+put(g('sm'),String(count({...d,['r'+u.me]:u.my},u.me,m)));put(g('so'),String(count(d,o,Math.min(m,d['r'+o].length))));
+put(g('sto'),seen&&their?(good(d,o,u.i)?'a trouvé':'a raté'):their?'a répondu':'réfléchit…');
+if(!seen){const s=Math.max(0,Math.ceil((u.end-Date.now())/1000));put(g('sec'),s+' s');g('tps').style.width=Math.max(0,(u.end-Date.now())/SEC/10)+'%';g('tps').classList.toggle('fin',s<=8)}
+else{const b=app.querySelector('[data-a=dnext]'),ok=both(),s=u.next?Math.max(0,Math.ceil((u.next-Date.now())/1000)):LIRE,r=ok&&issue(d);
+b.disabled=!ok;put(b,ok?(r?'Voir le résultat':u.i===DUEL-1?'Passer à la mort subite':'Question suivante')+(s<=15?` (${s})`:''):their?'Envoi de ta réponse…':`${n1} réfléchit…`);
+const e=g('dnote');if(ok&&u.i>=DUEL-1&&!r)put(e,u.i===DUEL-1?`Égalité, ${count(d,'a',DUEL)} partout ! Place à la mort subite : si une seule personne se trompe, elle perd.`:'Toujours à égalité ! On continue.')}
+const late=seen&&!their&&srv()-d['v'+o]>ABSENT*1000,f=g('forf');if(f)f.hidden=!late};
+const tick=()=>{if(!duels()||document.hidden)return;const t=Date.now(),u=du;
+if(S.name&&t-beatAt>6e4)beat();
+if(view==='arene'&&t-hereAt>1e4)lobby();
+if(view==='duel'&&u){const k=u.key,play=/^[qr]\d/.test(k);
+if(k==='pret'&&t>u.go){u.gone3=1;step()}
+if(play&&k[0]==='q'&&t>u.end)answer('-');
+if(play&&k[0]==='r'&&both()){if(!u.next)u.next=t+LIRE*1000;else if(t>u.next)A.dnext()}
+if(u.me&&u.d?.etat==='jeu'&&!u.over&&(u.me==='b'||k!=='vieux')){const wait=u.my.length>u.d['r'+u.me].length;if(wait?t-(u.sent||0)>2000:t-(u.sent||0)>15e3)send()}
+if(['','charge','attend','absent','pret'].includes(k)||play||k==='invite'){const gap=k==='invite'?6000:k[0]==='r'&&play&&!both()||k==='absent'||k==='attend'?1800:3000;if(!(k[0]==='r'&&play&&both()&&u.i<DUEL-1&&!u.d.fin&&t-u.at<8000)&&t-u.at>gap)poll()}
+paint()}
+if(!playing()&&t-inAt>8000)inbox()};
+const makeDuel=async(b='',nb='')=>{const id=secret(16),t=await sign();await write([{path:'/duels/'+id,set:{a:t.uid,na:pack(),b,nb,q:pickDuel().join(),etat:'attente',ra:'',rb:'',pa:false,fin:''},times:['cree','va','vb'],pre:false}]);if(S.duel)drop1(S.duel);S.duel=id;store();await openDuel(id)};
+const drop1=id=>write([{path:'/duels/'+id,set:{etat:'annule'},pre:true}]).catch(()=>{});
+const accept=async id=>{const t=await sign();if(S.duel&&S.duel!==id){drop1(S.duel);S.duel=''}await write([{path:'/duels/'+id,set:{b:t.uid,nb:pack(),etat:'jeu'},times:['vb'],pre:true}])};
+const duelLink=()=>location.href.split('#')[0]+'#d-'+du.id;
+const duelHash=h=>/#d-([a-z0-9]{16})\s*$/.exec(h)?.[1];
+const past=()=>Object.values(S.duels).sort((a,b)=>b[4]-a[4]);
+const plural=(k,w)=>`${k} ${w}${k>1?'s':''}`;
+const versus=()=>{const u=du,o=opp();return `<div class="vs"><div>${face(mine(),'')}<span>${esc(S.name)}</span></div><b><i id="sm">0</i> – <i id="so">0</i></b><div>${face(o.av||[hash(o.p),0],'')}<span>${esc(o.p)}</span><small id="sto" role="status"></small></div></div>`};
+Object.assign(V,{
+arene(){const P=past(),v=P.filter(x=>x[3]==='v').length,l=P.filter(x=>x[3]==='d').length;return `<div class="top"><span>Duel en direct</span><button class="alt" data-a="home">Accueil</button></div>${peek('joie')}<section class="card"><h2 tabindex="-1">Qui veux-tu défier ?</h2><p>${DUEL} questions, les mêmes pour vous deux, ${SEC} secondes chacune. En cas d’égalité, mort subite.</p><div id="here">${hereList()}</div><button data-a="lien">Envoyer un lien de défi</button><p class="msg" role="status">${esc(msg)}</p></section>
+${P.length?`<section class="card"><h2>Mes duels</h2><p>${plural(v,'victoire')}, ${plural(l,'défaite')}</p><ul>${P.slice(0,8).map(x=>{const o=unpack(x[0]);return `<li>${face(o.av||[hash(o.p),0],'row')}<span class="nm">${esc(o.p)}<br><small>${{v:'Gagné',d:'Perdu',n:'Match nul'}[x[3]]}${{mort:' en mort subite',forfait:' par forfait'}[x[5]]||''}</small></span><b>${x[1]} – ${x[2]}</b></li>`}).join('')}</ul></section>`:''}`},
+duel(){const u=du,k=u.key,d=u.d,net='<p id="dnet" class="msg" role="status"></p>',home='<div class="top"><span>Duel en direct</span><button class="alt" data-a="home">Accueil</button></div>',
+box=(t,b,m='calme')=>`${home}${peek(m)}<section class="card center"><h2 tabindex="-1">${t}</h2>${b}${net}</section>`;
+if(!k||k==='charge')return box('Le duel arrive…','');
+if(k==='perdu'||k==='pris')return box('Ce duel n’est plus disponible','<p>Quelqu’un l’a déjà relevé, ou il a expiré.</p><button data-a="arene">Lancer un duel</button>','triste');
+if(k==='vieux')return box('Le jeu a été mis à jour','<p>Recharge la page pour rejoindre ce duel.</p><button data-a="recharge">Recharger</button>');
+if(k==='invite')return box(`${esc(unpack(d.na).p)} te défie !`,`<p>${DUEL} questions en direct, ${SEC} secondes chacune. En cas d’égalité, mort subite.</p>${S.name?'':'<label for="nom">Ton pseudo</label><input id="nom" maxlength="17" autocomplete="nickname">'}<button data-a="relever" data-d="${u.id}">Relever le défi</button><p class="msg" id="gmsg" role="status"></p>`,'joie');
+if(k==='attend')return box(d.b?`Défi envoyé à ${esc(opp().p)}`:'Ton défi est prêt',`<p>${d.b?'Le duel commence dès que ton défi est relevé. Garde cette page ouverte.':'Envoie le lien à la personne de ton choix, puis reviens ici. La première personne qui l’ouvre joue contre toi.'}</p><button data-a="envoie">${d.b?'Prévenir aussi par message':'Envoyer le lien'}</button><p class="msg" id="gmsg" role="status"></p><button class="alt" data-a="annule">Annuler le défi</button>`);
+if(k==='refus')return box('Pas de duel cette fois',`<p>${d.b?esc(opp().p)+' n’est pas disponible pour le moment.':'Ce défi a expiré.'}</p><button data-a="arene">Défier quelqu’un d’autre</button>`,'triste');
+if(k==='annule')return box('Le duel est annulé','<button data-a="arene">Lancer un autre duel</button>','triste');
+if(k==='absent')return box(u.me==='a'?'Le duel commence…':`${esc(opp().p)} n’est pas encore là`,u.me==='a'?'':'<p>Le duel démarre dès son retour dans le jeu. Un petit message peut aider !</p><button class="alt" data-a="annule">Ne plus attendre</button>');
+if(k==='pret')return `<div class="top"><span>Duel en direct</span></div>${versus()}<section class="card center"><h2 tabindex="-1">C’est parti !</h2><div class="big" id="cpt">3</div>${net}</section>`;
+if(k==='fin'){const r=u.over||issue(d),w=r.w===u.me,o=opp(),a=count(d,u.me,99),b=count(d,other(u.me),99),m=u.my.length;
+return `${home}<div class="duo">${face(mine(),w?'gg':'',w)}${face(o.av||[hash(o.p),0],r.w&&!w?'gg':'',r.w&&!w)}</div><section class="card center"><h2 tabindex="-1">${w?'Victoire !':r.w?`${esc(o.p)} gagne`:'Match nul'}</h2><div class="big">${a} – ${b}</div><p>${r.why==='forfait'?(w?`${esc(o.p)} a quitté le duel.`:'Le duel s’est arrêté par forfait.'):r.why==='mort'?`Départage en mort subite, à la question ${Math.min(d.ra.length,d.rb.length)-DUEL}.`:r.why==='nul'?'Même la mort subite n’a pas pu vous départager !':''}</p><button data-a="revanche">Demander une revanche</button><p class="msg" role="status"></p><button class="alt" data-a="arene">Autre duel</button></section>
+${m?`<section class="card"><h2>Les réponses</h2><ul class="review">${u.q.slice(0,m).map((x,i)=>`<li><b>${good(d,u.me,i)?'Juste':'Faux'}</b><span><small>${esc(Q[x].question)}</small><br><strong>${esc(Q[x].choix[Q[x].bonne_reponse])}</strong></span></li>`).join('')}</ul></section>`:''}`}
+const i=u.i,f=k[0]==='r',c=u.my[i],mort=i>=DUEL;
+return `<div class="top"><span>${mort?`Mort subite, question ${i-DUEL+1}`:`Question ${i+1} sur ${DUEL}`}</span><button class="alt" data-a="abandon">Abandonner</button></div>${versus()}${f?'':'<div class="chrono"><div class="bar"><i id="tps"></i></div><b id="sec"></b></div>'}${net}`+ask(Q[u.q[i]],f?(c==='-'?-1:+c):undefined,[0,1,2,3],mort?'Mort subite':'',f&&c==='-'?'Le temps était écoulé.':'','…','dnext').replace('<button data-a="dnext">','<p id="dnote" class="msg" role="status"></p><button data-a="dnext" disabled>').replace('</button><div class="sig"','</button><button class="alt" id="forf" data-a="forfait" hidden>Ne plus attendre et gagner par forfait</button><div class="sig"')}
+});
+Object.assign(A,{
+arene(){if(!keep()){say('Choisis d’abord un pseudo.');document.getElementById('nom')?.focus();return}hereAt=0;go('arene');lobby()},
+async defier(b){const x=here?.find(y=>y.id===b.dataset.u);if(!x)return;b.disabled=true;try{await makeDuel(x.id,x.pseudo)}catch{b.disabled=false;if(view==='arene')say('Le défi n’est pas parti. Vérifie ta connexion et réessaie.')}},
+async lien(b){b.disabled=true;try{await makeDuel()}catch{b.disabled=false;if(view==='arene')say('Le défi n’a pas pu être créé. Vérifie ta connexion et réessaie.')}},
+async envoie(){const t=`Je te défie aux smart belettes ! ${DUEL} questions en direct, à toi de jouer : ${duelLink()}`;if(navigator.share)try{await navigator.share({text:t});return}catch(e){if(e.name==='AbortError')return}copy(t,document.getElementById('gmsg'))},
+annule(){const id=du.id;S.duel='';store();du=null;drop1(id);A.arene()},
+async relever(b){if(!keep()){tell('Choisis d’abord un pseudo.');return}const id=b.dataset.d;b.disabled=true;try{await accept(id)}catch{}await openDuel(id)},
+refuser(b){const id=b.dataset.d;untoast();sign().then(t=>write([{path:'/duels/'+id,set:{b:t.uid,nb:pack(),etat:'refus'},times:['vb'],pre:true}])).catch(()=>{})},
+rejoindre(b){openDuel(b.dataset.d)},recharge(){location.reload()},
+dnext(){const u=du;if(!both())return;if(issue(u.d)){u.seen=1;step();return}u.i++;step()},
+abandon(b){if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Vraiment ?';setTimeout(()=>{if(b.isConnected){delete b.dataset.ok;b.textContent='Abandonner'}},4000);return}send(du.me)},
+forfait(){send(other(du.me))},
+async revanche(b){const d=du.d,o=other(du.me);b.disabled=true;try{await makeDuel(d[o],d['n'+o])}catch{b.disabled=false;if(view==='duel')say('La demande n’est pas partie. Vérifie ta connexion et réessaie.')}}
+});
+setInterval(tick,400);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){inAt=0;if(du)du.at=0;tick()}});
+addEventListener('hashchange',()=>{const id=duels()&&duelHash(location.hash);if(id){keepCode();openDuel(id)}});
 const keep=()=>{const f=document.getElementById('nom');if(!f)return S.name;const v=f.value.replace(/[:\n]/g,' ').replace(/\s+/g,' ').trim();
 if(v&&v!==S.name){for(const g of Object.values(S.board))if(S.name&&g[S.name]&&!g[v]){g[v]=g[S.name];delete g[S.name]}S.name=v;S.pt=now();save()}return v};
 app.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)A[b.dataset.a](b)});
@@ -477,8 +617,8 @@ app.addEventListener('change',e=>{if(e.target.className==='gn'){S.groups[e.targe
 app.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='nom')app.querySelector('[data-a=play],[data-a=result]').click()});
 const start=async h=>{load();if(h?.S)S=h.S;
 try{const r=await fetch('defis.json',{cache:'no-cache'});if(!r.ok)throw 0;const j=await r.json();D=j.defis;L=j.libre||[];for(const q of [...L,...D.flatMap(d=>d.questions)])Q[q.id]=q;sync();save();try{const c=await fetch('config.json',{cache:'no-cache'});if(c.ok)FB=await c.json()}catch{}
-if(FB){const inv=location.hash.startsWith('#g-');for(const [g,nom] of parse(location.hash)){if(S.left[g]){if(inv)msg='Tu avais quitté ce groupe. Pour y revenir, colle son lien dans Classement, puis « Gérer mes groupes ».'}else{const f=enter(g,nom);if(inv){S.group=g;if(f)msg=nom?`Bienvenue dans le groupe « ${nom} » !`:'Bienvenue dans le groupe !'}}}const mineCode=location.hash.startsWith('#s-')&&readCode(location.hash);store();if(online()||location.hash)keepCode();if(mineCode&&mineCode!==S.code){view='sauve';draw();look(mineCode);return}
-if(S.code){const w=online();backup().then(x=>{if(x&&view==='home'&&document.activeElement?.id!=='nom')draw();if(online()&&!w)keepCode();flush().catch(()=>{})})}}flush().catch(()=>{})}catch{app.innerHTML='<h1>Les smart belettes</h1><p>Les questions n’ont pas pu se charger. Vérifie ta connexion, puis recharge la page.</p>';return}
+if(FB){const inv=location.hash.startsWith('#g-');for(const [g,nom] of parse(location.hash)){if(S.left[g]){if(inv)msg='Tu avais quitté ce groupe. Pour y revenir, colle son lien dans Classement, puis « Gérer mes groupes ».'}else{const f=enter(g,nom);if(inv){S.group=g;if(f)msg=nom?`Bienvenue dans le groupe « ${nom} » !`:'Bienvenue dans le groupe !'}}}const mineCode=location.hash.startsWith('#s-')&&readCode(location.hash);const defi=duels()&&duelHash(location.hash);store();if(online()||location.hash)keepCode();if(mineCode&&mineCode!==S.code){view='sauve';draw();look(mineCode);return}
+if(S.code){const w=online();backup().then(x=>{if(x&&view==='home'&&document.activeElement?.id!=='nom')draw();if(online()&&!w)keepCode();flush().catch(()=>{})})}if(defi){flush().catch(()=>{});openDuel(defi);return}}flush().catch(()=>{})}catch{app.innerHTML='<h1>Les smart belettes</h1><p>Les questions n’ont pas pu se charger. Vérifie ta connexion, puis recharge la page.</p>';return}
 if(h?.view){({cur=null,theme='',tally=[0,0],per='jour'}=h);if(cur&&!Q[cur.id])deal();view=h.view;n=h.n;shown=h.shown}draw();for(const i of['nom','colle']){const e=document.getElementById(i);if(e&&h?.f?.[i])e.value=h.f[i]}};
 // Une application gardée ouverte en arrière-plan ne se recharge jamais seule : au retour du joueur, on compare la date de la page en ligne.
 let seen=0;

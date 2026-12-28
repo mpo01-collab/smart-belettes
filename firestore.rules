@@ -19,6 +19,81 @@ service cloud.firestore {
         && request.resource.data.points <= 10
         && (!('rep' in request.resource.data) || (request.resource.data.rep is string && request.resource.data.rep.matches('[01]{10}')));
     }
+    // Qui a le jeu ouvert en ce moment, dans un groupe : chacun n'écrit que sa propre ligne.
+    match /groupes/{groupe}/presents/{id} {
+      allow read: if request.auth != null && groupe.size() >= 8;
+      allow create, update: if request.auth != null
+        && groupe.size() >= 8
+        && id == request.auth.uid
+        && request.resource.data.keys().hasOnly(['pseudo', 'libre', 'vu'])
+        && nomValide(request.resource.data.pseudo)
+        && request.resource.data.libre is bool
+        && request.resource.data.vu == request.time;
+    }
+    // Duel : a défie, b relève. Chacun n'écrit que ses réponses, une à la fois, sans pouvoir les changer.
+    match /duels/{id} {
+      allow get: if request.auth != null && id.matches('[a-z0-9]{16}');
+      allow list: if request.auth != null && resource.data.b == request.auth.uid;
+      allow create: if request.auth != null
+        && id.matches('[a-z0-9]{16}')
+        && request.resource.data.keys().hasOnly(['a', 'na', 'b', 'nb', 'q', 'etat', 'ra', 'rb', 'pa', 'fin', 'cree', 'va', 'vb'])
+        && request.resource.data.a == request.auth.uid
+        && nomValide(request.resource.data.na)
+        && request.resource.data.b is string
+        && request.resource.data.b.size() <= 128
+        && request.resource.data.b != request.auth.uid
+        && request.resource.data.nb is string
+        && request.resource.data.nb.size() <= 20
+        && request.resource.data.q is string
+        && request.resource.data.q.matches('q[0-9]{3,4}(,q[0-9]{3,4}){19,59}')
+        && request.resource.data.etat == 'attente'
+        && request.resource.data.ra == ''
+        && request.resource.data.rb == ''
+        && request.resource.data.pa == false
+        && request.resource.data.fin == ''
+        && request.resource.data.cree == request.time
+        && request.resource.data.va == request.time
+        && request.resource.data.vb == request.time;
+      allow update: if request.auth != null
+        && (repond(resource.data, request.resource.data)
+          || annule(resource.data, request.resource.data)
+          || joue(resource.data, request.resource.data, 'a', 'b')
+          || joue(resource.data, request.resource.data, 'b', 'a'));
+    }
+    function nomValide(p) {
+      return p is string && p.size() > 0 && p.size() <= 20;
+    }
+    function repond(d, n) {
+      return d.etat == 'attente'
+        && d.a != request.auth.uid
+        && (d.b == request.auth.uid || d.b == '')
+        && n.diff(d).affectedKeys().hasOnly(['b', 'nb', 'etat', 'vb'])
+        && n.b == request.auth.uid
+        && nomValide(n.nb)
+        && n.etat in ['jeu', 'refus']
+        && n.vb == request.time
+        && (n.etat == 'refus' || request.time < d.cree + duration.value(24, 'h'));
+    }
+    function annule(d, n) {
+      return d.etat in ['attente', 'jeu']
+        && !d.pa
+        && request.auth.uid in [d.a, d.b]
+        && n.diff(d).affectedKeys().hasOnly(['etat'])
+        && n.etat == 'annule';
+    }
+    // r + a ou b = réponses, v + a ou b = signe de vie. Gagner par forfait : seulement après une minute sans signe de vie de l'autre.
+    function joue(d, n, moi, autre) {
+      return d.etat == 'jeu'
+        && d.fin == ''
+        && d[moi] == request.auth.uid
+        && n.diff(d).affectedKeys().hasOnly(moi == 'a' ? ['ra', 'va', 'pa', 'fin'] : ['rb', 'vb', 'fin'])
+        && n['v' + moi] == request.time
+        && (moi == 'b' || n.pa == true)
+        && n['r' + moi].matches(d['r' + moi] + '[0-3-]?')
+        && n['r' + moi].size() <= d['r' + autre].size() + 1
+        && n['r' + moi].size() <= 60
+        && (n.fin in ['', moi] || (n.fin == autre && d.pa && request.time > d['v' + autre] + duration.value(60, 's')));
+    }
     // Question signalée par un joueur : un numéro de question et un motif, rien d'autre.
     match /signalements/{id} {
       allow read: if request.auth != null;
