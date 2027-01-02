@@ -8244,6 +8244,1590 @@
     "url": "https://fr.wikipedia.org/wiki/Concorde_(avion)"
    },
    "id": "q454"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "facile",
+   "question": "En quelle année Christophe Colomb atteint-il l'Amérique pour la première fois ?",
+   "choix": [
+    "1453",
+    "1515",
+    "1492",
+    "1607"
+   ],
+   "bonne_reponse": 2,
+   "explication": "1492 est l'année où Christophe Colomb débarque sur une île des Bahamas, le 12 octobre. Parti d'Espagne, il pensait avoir rejoint l'Asie.",
+   "source": {
+    "titre": "Wikipédia, Christophe Colomb",
+    "url": "https://fr.wikipedia.org/wiki/Christophe_Colomb"
+   },
+   "id": "q455"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "facile",
+   "question": "Quelle reine d'Égypte s'est alliée à Jules César, puis à Marc Antoine ?",
+   "choix": [
+    "Cléopâtre",
+    "Néfertiti",
+    "Hatchepsout",
+    "Bérénice"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Cléopâtre VII est la dernière souveraine de la dynastie des Ptolémées. Après sa mort, en 30 avant notre ère, l'Égypte devient une province romaine.",
+   "source": {
+    "titre": "Wikipédia, Cléopâtre VII",
+    "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII"
+   },
+   "id": "q456"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "moyen",
+   "question": "Quel roi de France est assassiné par Ravaillac en 1610 ?",
+   "choix": [
+    "Henri III",
+    "Henri IV",
+    "Louis XIII",
+    "Charles IX"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Henri IV est poignardé par François Ravaillac le 14 mai 1610, rue de la Ferronnerie à Paris. Son fils Louis XIII lui succède à huit ans.",
+   "source": {
+    "titre": "Wikipédia, Henri IV (roi de France)",
+    "url": "https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France)"
+   },
+   "id": "q457"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "moyen",
+   "question": "Quel traité de 1919 fixe les conditions de la paix entre l'Allemagne et les Alliés ?",
+   "choix": [
+    "Le traité de Trianon",
+    "Le traité de Sèvres",
+    "Le traité de Francfort",
+    "Le traité de Versailles"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le traité de Versailles est signé le 28 juin 1919 dans la galerie des Glaces. Il rend notamment l'Alsace-Lorraine à la France et impose des réparations à l'Allemagne.",
+   "source": {
+    "titre": "Wikipédia, Traité de Versailles",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles"
+   },
+   "id": "q458"
+  },
+  {
+   "theme": "Histoire",
+   "niveau": "difficile",
+   "question": "À quelle dynastie chinoise doit-on l'essentiel de la Grande Muraille que l'on visite aujourd'hui ?",
+   "choix": [
+    "Les Ming",
+    "Les Tang",
+    "Les Han",
+    "Les Qing"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les Ming, au pouvoir de 1368 à 1644, ont bâti la partie que l'on appelle couramment la Grande Muraille. D'autres murs avaient été élevés bien avant eux, et certains tronçons ont été reconstruits.",
+   "source": {
+    "titre": "Wikipédia, Grande Muraille",
+    "url": "https://fr.wikipedia.org/wiki/Grande_Muraille"
+   },
+   "id": "q459"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "facile",
+   "question": "Quel écrivain a créé le détective Sherlock Holmes ?",
+   "choix": [
+    "Agatha Christie",
+    "Edgar Allan Poe",
+    "Maurice Leblanc",
+    "Arthur Conan Doyle"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Arthur Conan Doyle fait naître Sherlock Holmes en 1887 dans « Une étude en rouge ». L'auteur était médecin, comme le fidèle docteur Watson.",
+   "source": {
+    "titre": "Wikipédia, Arthur Conan Doyle",
+    "url": "https://fr.wikipedia.org/wiki/Arthur_Conan_Doyle"
+   },
+   "id": "q460"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "facile",
+   "question": "Dans quel roman de Jules Verne rencontre-t-on pour la première fois le capitaine Nemo ?",
+   "choix": [
+    "Le Tour du monde en quatre-vingts jours",
+    "Voyage au centre de la Terre",
+    "Vingt Mille Lieues sous les mers",
+    "Michel Strogoff"
+   ],
+   "bonne_reponse": 2,
+   "explication": "« Vingt Mille Lieues sous les mers » présente le capitaine Nemo à bord de son sous-marin, le Nautilus. Le personnage réapparaît dans « L'Île mystérieuse ».",
+   "source": {
+    "titre": "Wikipédia, Capitaine Nemo",
+    "url": "https://fr.wikipedia.org/wiki/Capitaine_Nemo"
+   },
+   "id": "q461"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "moyen",
+   "question": "Qui a publié « Bonjour tristesse » à 18 ans, en 1954 ?",
+   "choix": [
+    "Simone de Beauvoir",
+    "Françoise Sagan",
+    "Colette",
+    "Nathalie Sarraute"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Françoise Sagan connaît un succès immédiat avec « Bonjour tristesse », son premier roman. Elle a emprunté son nom de plume à un personnage de Proust.",
+   "source": {
+    "titre": "Wikipédia, Françoise Sagan",
+    "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7oise_Sagan"
+   },
+   "id": "q462"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "moyen",
+   "question": "Quel roman de Stendhal raconte l'ascension de Julien Sorel ?",
+   "choix": [
+    "La Chartreuse de Parme",
+    "Lucien Leuwen",
+    "Le Rouge et le Noir",
+    "Armance"
+   ],
+   "bonne_reponse": 2,
+   "explication": "« Le Rouge et le Noir » porte le sous-titre « Chronique de 1830 ». Julien Sorel, fils de charpentier, y cherche à s'élever dans la société de la Restauration.",
+   "source": {
+    "titre": "Wikipédia, Le Rouge et le Noir",
+    "url": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
+   },
+   "id": "q463"
+  },
+  {
+   "theme": "Littérature",
+   "niveau": "difficile",
+   "question": "Quelle autrice nigériane a écrit « Americanah » ?",
+   "choix": [
+    "Toni Morrison",
+    "Maryse Condé",
+    "Nadine Gordimer",
+    "Chimamanda Ngozi Adichie"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Chimamanda Ngozi Adichie publie « Americanah » en 2013. Le roman suit une jeune Nigériane partie vivre aux États-Unis.",
+   "source": {
+    "titre": "Wikipédia, Chimamanda Ngozi Adichie",
+    "url": "https://fr.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie"
+   },
+   "id": "q464"
+  },
+  {
+   "theme": "Art",
+   "niveau": "facile",
+   "question": "Quel peintre est célèbre pour ses montres molles ?",
+   "choix": [
+    "Salvador Dalí",
+    "Joan Miró",
+    "Pablo Picasso",
+    "Max Ernst"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Salvador Dalí peint ces montres molles en 1931 dans « La Persistance de la mémoire ». Le tableau est conservé au MoMA, à New York.",
+   "source": {
+    "titre": "Wikipédia, La Persistance de la mémoire",
+    "url": "https://fr.wikipedia.org/wiki/La_Persistance_de_la_m%C3%A9moire"
+   },
+   "id": "q465"
+  },
+  {
+   "theme": "Art",
+   "niveau": "facile",
+   "question": "Quelle peintre mexicaine est connue pour ses nombreux autoportraits ?",
+   "choix": [
+    "Tamara de Lempicka",
+    "Frida Kahlo",
+    "Georgia O'Keeffe",
+    "Remedios Varo"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Frida Kahlo a commencé à peindre après un grave accident d'autobus, pendant sa convalescence. Ses autoportraits évoquent souvent sa douleur et la culture mexicaine.",
+   "source": {
+    "titre": "Wikipédia, Frida Kahlo",
+    "url": "https://fr.wikipedia.org/wiki/Frida_Kahlo"
+   },
+   "id": "q466"
+  },
+  {
+   "theme": "Art",
+   "niveau": "moyen",
+   "question": "Qui a peint « La Naissance de Vénus », au XVe siècle ?",
+   "choix": [
+    "Raphaël",
+    "Sandro Botticelli",
+    "Titien",
+    "Le Caravage"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Sandro Botticelli montre Vénus arrivant sur le rivage, debout dans une coquille. L'œuvre est exposée à la galerie des Offices, à Florence.",
+   "source": {
+    "titre": "Wikipédia, La Naissance de Vénus (Botticelli)",
+    "url": "https://fr.wikipedia.org/wiki/La_Naissance_de_V%C3%A9nus_(Botticelli)"
+   },
+   "id": "q467"
+  },
+  {
+   "theme": "Art",
+   "niveau": "moyen",
+   "question": "Quelle technique Georges Seurat a-t-il rendue célèbre ?",
+   "choix": [
+    "Le pointillisme",
+    "La fresque",
+    "Le collage",
+    "Le clair-obscur"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le pointillisme consiste à juxtaposer de petites touches de couleur que l'œil mélange à distance. Seurat l'emploie dans « Un dimanche après-midi à l'Île de la Grande Jatte ».",
+   "source": {
+    "titre": "Wikipédia, Pointillisme",
+    "url": "https://fr.wikipedia.org/wiki/Pointillisme"
+   },
+   "id": "q468"
+  },
+  {
+   "theme": "Art",
+   "niveau": "difficile",
+   "question": "Quel sculpteur a créé « L'Oiseau dans l'espace », objet d'un procès aux États-Unis dans les années 1920 ?",
+   "choix": [
+    "Alberto Giacometti",
+    "Alexander Calder",
+    "Constantin Brancusi",
+    "Henry Moore"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Constantin Brancusi a dû faire reconnaître sa sculpture comme une œuvre d'art, car les douanes américaines voulaient la taxer comme un objet en métal. Le tribunal lui a donné raison en 1928.",
+   "source": {
+    "titre": "Wikipédia, L'Oiseau dans l'espace",
+    "url": "https://fr.wikipedia.org/wiki/L%27Oiseau_dans_l%27espace"
+   },
+   "id": "q469"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "facile",
+   "question": "Quel acteur joue Jack dans « Titanic », de James Cameron ?",
+   "choix": [
+    "Brad Pitt",
+    "Matt Damon",
+    "Johnny Depp",
+    "Leonardo DiCaprio"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Leonardo DiCaprio incarne Jack Dawson face à Kate Winslet. Sorti en 1997, « Titanic » a remporté onze Oscars.",
+   "source": {
+    "titre": "Wikipédia, Titanic (film, 1997)",
+    "url": "https://fr.wikipedia.org/wiki/Titanic_(film,_1997)"
+   },
+   "id": "q470"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "facile",
+   "question": "Qui a réalisé le tout premier « Star Wars », sorti en 1977 ?",
+   "choix": [
+    "Ridley Scott",
+    "Francis Ford Coppola",
+    "James Cameron",
+    "George Lucas"
+   ],
+   "bonne_reponse": 3,
+   "explication": "George Lucas a écrit et réalisé ce premier film, sorti en France sous le titre « La Guerre des étoiles ». Il a aussi fondé la société d'effets spéciaux ILM.",
+   "source": {
+    "titre": "Wikipédia, Star Wars, épisode IV : Un nouvel espoir",
+    "url": "https://fr.wikipedia.org/wiki/Star_Wars,_%C3%A9pisode_IV_%3A_Un_nouvel_espoir"
+   },
+   "id": "q471"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "moyen",
+   "question": "Qui partage l'affiche de « La Grande Vadrouille » avec Louis de Funès ?",
+   "choix": [
+    "Fernandel",
+    "Bourvil",
+    "Jean Gabin",
+    "Lino Ventura"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Bourvil y joue un peintre en bâtiment, et Louis de Funès un chef d'orchestre. Sorti en 1966, le film a attiré plus de 17 millions de spectateurs en France.",
+   "source": {
+    "titre": "Wikipédia, La Grande Vadrouille",
+    "url": "https://fr.wikipedia.org/wiki/La_Grande_Vadrouille"
+   },
+   "id": "q472"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "moyen",
+   "question": "Quel film de Quentin Tarantino a reçu la Palme d'or en 1994 ?",
+   "choix": [
+    "Pulp Fiction",
+    "Reservoir Dogs",
+    "Kill Bill",
+    "Jackie Brown"
+   ],
+   "bonne_reponse": 0,
+   "explication": "« Pulp Fiction » réunit notamment John Travolta, Uma Thurman et Samuel L. Jackson. Le film mêle plusieurs histoires racontées dans le désordre.",
+   "source": {
+    "titre": "Wikipédia, Pulp Fiction",
+    "url": "https://fr.wikipedia.org/wiki/Pulp_Fiction"
+   },
+   "id": "q473"
+  },
+  {
+   "theme": "Cinéma",
+   "niveau": "difficile",
+   "question": "Qui a réalisé « Portrait de la jeune fille en feu » ?",
+   "choix": [
+    "Julia Ducournau",
+    "Justine Triet",
+    "Céline Sciamma",
+    "Claire Denis"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Céline Sciamma a reçu le prix du scénario à Cannes en 2019 pour ce film. Il raconte, au XVIIIe siècle, la rencontre d'une peintre et de son modèle.",
+   "source": {
+    "titre": "Wikipédia, Portrait de la jeune fille en feu",
+    "url": "https://fr.wikipedia.org/wiki/Portrait_de_la_jeune_fille_en_feu"
+   },
+   "id": "q474"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "facile",
+   "question": "Quel est le plus grand désert chaud du monde ?",
+   "choix": [
+    "Le désert de Gobi",
+    "Le Sahara",
+    "Le Kalahari",
+    "Le désert d'Arabie"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le Sahara couvre environ 9 millions de kilomètres carrés, au nord de l'Afrique. Il s'étend de l'océan Atlantique à la mer Rouge.",
+   "source": {
+    "titre": "Wikipédia, Sahara",
+    "url": "https://fr.wikipedia.org/wiki/Sahara"
+   },
+   "id": "q475"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "facile",
+   "question": "De quel pays Reykjavik est-elle la capitale ?",
+   "choix": [
+    "L'Islande",
+    "L'Irlande",
+    "La Finlande",
+    "L'Estonie"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'Islande a pour capitale Reykjavik, la plus septentrionale des capitales d'États souverains. La région compte de nombreuses sources chaudes.",
+   "source": {
+    "titre": "Wikipédia, Reykjavik",
+    "url": "https://fr.wikipedia.org/wiki/Reykjavik"
+   },
+   "id": "q476"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "moyen",
+   "question": "Quelle est la plus grande île du monde, si l'on ne compte pas l'Australie ?",
+   "choix": [
+    "Madagascar",
+    "Bornéo",
+    "La Nouvelle-Guinée",
+    "Le Groenland"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le Groenland s'étend sur environ 2,2 millions de kilomètres carrés, en grande partie sous la glace. L'Australie est considérée comme un continent.",
+   "source": {
+    "titre": "Wikipédia, Groenland",
+    "url": "https://fr.wikipedia.org/wiki/Groenland"
+   },
+   "id": "q477"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "moyen",
+   "question": "Quel pays est devenu le plus peuplé du monde en 2023, selon l'ONU ?",
+   "choix": [
+    "La Chine",
+    "Les États-Unis",
+    "L'Inde",
+    "L'Indonésie"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'Inde a dépassé la Chine en 2023, avec plus de 1,4 milliard d'habitants. Les deux pays réunissent à eux seuls plus du tiers de l'humanité.",
+   "source": {
+    "titre": "Wikipédia, Inde",
+    "url": "https://fr.wikipedia.org/wiki/Inde"
+   },
+   "id": "q478"
+  },
+  {
+   "theme": "Géographie",
+   "niveau": "difficile",
+   "question": "Quel pays est situé entre la Roumanie et l'Ukraine, sans accès direct à la mer ?",
+   "choix": [
+    "La Moldavie",
+    "La Bulgarie",
+    "La Slovaquie",
+    "La Hongrie"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La Moldavie, ancienne république soviétique, a pour capitale Chișinău. Sa langue officielle est le roumain.",
+   "source": {
+    "titre": "Wikipédia, Moldavie",
+    "url": "https://fr.wikipedia.org/wiki/Moldavie"
+   },
+   "id": "q479"
+  },
+  {
+   "theme": "Science",
+   "niveau": "facile",
+   "question": "Quelle planète est célèbre pour ses anneaux faciles à voir au télescope ?",
+   "choix": [
+    "Mars",
+    "Mercure",
+    "Saturne",
+    "Vénus"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Saturne possède des anneaux faits surtout de blocs et de poussières de glace. Jupiter, Uranus et Neptune en ont aussi, mais beaucoup plus discrets.",
+   "source": {
+    "titre": "Wikipédia, Anneaux de Saturne",
+    "url": "https://fr.wikipedia.org/wiki/Anneaux_de_Saturne"
+   },
+   "id": "q480"
+  },
+  {
+   "theme": "Science",
+   "niveau": "facile",
+   "question": "Quel savant a formulé la loi universelle de la gravitation ?",
+   "choix": [
+    "Galilée",
+    "Johannes Kepler",
+    "Blaise Pascal",
+    "Isaac Newton"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Isaac Newton publie cette loi en 1687. La même force explique la chute d'une pomme et le mouvement de la Lune autour de la Terre.",
+   "source": {
+    "titre": "Wikipédia, Loi universelle de la gravitation",
+    "url": "https://fr.wikipedia.org/wiki/Loi_universelle_de_la_gravitation"
+   },
+   "id": "q481"
+  },
+  {
+   "theme": "Science",
+   "niveau": "moyen",
+   "question": "Quelle vitamine notre peau fabrique-t-elle sous l'effet du soleil ?",
+   "choix": [
+    "La vitamine C",
+    "La vitamine D",
+    "La vitamine A",
+    "La vitamine B12"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La vitamine D est produite dans la peau grâce aux rayons ultraviolets B. Elle aide l'organisme à absorber le calcium, utile aux os.",
+   "source": {
+    "titre": "Wikipédia, Vitamine D",
+    "url": "https://fr.wikipedia.org/wiki/Vitamine_D"
+   },
+   "id": "q482"
+  },
+  {
+   "theme": "Science",
+   "niveau": "moyen",
+   "question": "Quelle particule de l'atome porte une charge électrique négative ?",
+   "choix": [
+    "Le proton",
+    "L'électron",
+    "Le neutron",
+    "Le photon"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'électron entoure le noyau de l'atome. Il a été mis en évidence en 1897 par le physicien Joseph John Thomson.",
+   "source": {
+    "titre": "Wikipédia, Électron",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89lectron"
+   },
+   "id": "q483"
+  },
+  {
+   "theme": "Science",
+   "niveau": "difficile",
+   "question": "À quelle température se situe le zéro absolu ?",
+   "choix": [
+    "−100 °C",
+    "−196 °C",
+    "−273,15 °C",
+    "−459,67 °C"
+   ],
+   "bonne_reponse": 2,
+   "explication": "−273,15 °C est la température la plus basse concevable, soit zéro kelvin. On peut s'en approcher, mais jamais l'atteindre.",
+   "source": {
+    "titre": "Wikipédia, Zéro absolu",
+    "url": "https://fr.wikipedia.org/wiki/Z%C3%A9ro_absolu"
+   },
+   "id": "q484"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "facile",
+   "question": "À partir de quel âge peut-on voter en France ?",
+   "choix": [
+    "18 ans",
+    "16 ans",
+    "20 ans",
+    "21 ans"
+   ],
+   "bonne_reponse": 0,
+   "explication": "18 ans est l'âge de la majorité électorale depuis 1974. Il était auparavant fixé à 21 ans.",
+   "source": {
+    "titre": "Wikipédia, Majorité civile",
+    "url": "https://fr.wikipedia.org/wiki/Majorit%C3%A9_civile"
+   },
+   "id": "q485"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "facile",
+   "question": "Quelle forme d'union civile a été créée en France en 1999 ?",
+   "choix": [
+    "Le concubinage",
+    "Le mariage pour tous",
+    "Les fiançailles",
+    "Le pacs"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le pacs, ou pacte civil de solidarité, est ouvert aux couples de même sexe ou de sexe différent. Il a été adopté sous le gouvernement de Lionel Jospin.",
+   "source": {
+    "titre": "Wikipédia, Pacte civil de solidarité",
+    "url": "https://fr.wikipedia.org/wiki/Pacte_civil_de_solidarit%C3%A9"
+   },
+   "id": "q486"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "moyen",
+   "question": "Qui a rédigé la « Déclaration des droits de la femme et de la citoyenne », en 1791 ?",
+   "choix": [
+    "Louise Michel",
+    "Madame Roland",
+    "Germaine de Staël",
+    "Olympe de Gouges"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Olympe de Gouges écrit ce texte sur le modèle de la Déclaration de 1789 pour réclamer l'égalité. Elle est guillotinée en 1793.",
+   "source": {
+    "titre": "Wikipédia, Olympe de Gouges",
+    "url": "https://fr.wikipedia.org/wiki/Olympe_de_Gouges"
+   },
+   "id": "q487"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "moyen",
+   "question": "Quelle femme est devenue présidente du Chili en 2006 ?",
+   "choix": [
+    "Michelle Bachelet",
+    "Dilma Rousseff",
+    "Cristina Kirchner",
+    "Isabel Perón"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Michelle Bachelet est la première femme à présider le Chili. Élue deux fois, elle est ensuite devenue haute-commissaire de l'ONU aux droits de l'homme.",
+   "source": {
+    "titre": "Wikipédia, Michelle Bachelet",
+    "url": "https://fr.wikipedia.org/wiki/Michelle_Bachelet"
+   },
+   "id": "q488"
+  },
+  {
+   "theme": "Politique",
+   "niveau": "difficile",
+   "question": "Qui a été le premier Premier ministre de la Ve République ?",
+   "choix": [
+    "Georges Pompidou",
+    "Jacques Chaban-Delmas",
+    "Michel Debré",
+    "Pierre Mendès France"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Michel Debré est nommé par Charles de Gaulle en janvier 1959. Il avait dirigé la rédaction de la Constitution de 1958.",
+   "source": {
+    "titre": "Wikipédia, Michel Debré",
+    "url": "https://fr.wikipedia.org/wiki/Michel_Debr%C3%A9"
+   },
+   "id": "q489"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "facile",
+   "question": "Qui a sorti l'album « Thriller », en 1982 ?",
+   "choix": [
+    "Prince",
+    "Michael Jackson",
+    "Stevie Wonder",
+    "Lionel Richie"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Michael Jackson signe avec « Thriller » l'album le plus vendu de l'histoire. On y trouve « Billie Jean » et « Beat It ».",
+   "source": {
+    "titre": "Wikipédia, Thriller (album)",
+    "url": "https://fr.wikipedia.org/wiki/Thriller_(album)"
+   },
+   "id": "q490"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "facile",
+   "question": "Quel compositeur né en Pologne est célèbre pour ses nocturnes et ses polonaises ?",
+   "choix": [
+    "Frédéric Chopin",
+    "Franz Liszt",
+    "Robert Schumann",
+    "Antonín Dvořák"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Frédéric Chopin a composé presque uniquement pour le piano. Il s'est installé à Paris, où il est mort en 1849.",
+   "source": {
+    "titre": "Wikipédia, Frédéric Chopin",
+    "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+   },
+   "id": "q491"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "moyen",
+   "question": "De quel instrument jouait Louis Armstrong ?",
+   "choix": [
+    "Le saxophone",
+    "La clarinette",
+    "La trompette",
+    "Le trombone"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La trompette et sa voix rocailleuse ont rendu Louis Armstrong célèbre. Né à La Nouvelle-Orléans, il est l'une des grandes figures du jazz.",
+   "source": {
+    "titre": "Wikipédia, Louis Armstrong",
+    "url": "https://fr.wikipedia.org/wiki/Louis_Armstrong"
+   },
+   "id": "q492"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "moyen",
+   "question": "Dans quel opéra de Puccini chante-t-on l'air « Nessun dorma » ?",
+   "choix": [
+    "Tosca",
+    "La Bohème",
+    "Madame Butterfly",
+    "Turandot"
+   ],
+   "bonne_reponse": 3,
+   "explication": "« Turandot » est le dernier opéra de Puccini, resté inachevé à sa mort en 1924. Luciano Pavarotti a souvent chanté cet air, notamment pour la Coupe du monde de football de 1990.",
+   "source": {
+    "titre": "Wikipédia, Nessun dorma",
+    "url": "https://fr.wikipedia.org/wiki/Nessun_dorma"
+   },
+   "id": "q493"
+  },
+  {
+   "theme": "Musique",
+   "niveau": "difficile",
+   "question": "Qui a composé les « Gymnopédies » pour piano ?",
+   "choix": [
+    "Gabriel Fauré",
+    "Erik Satie",
+    "Francis Poulenc",
+    "Camille Saint-Saëns"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Erik Satie compose ces trois pièces lentes et épurées en 1888. Claude Debussy en a orchestré deux.",
+   "source": {
+    "titre": "Wikipédia, Gymnopédies (Satie)",
+    "url": "https://fr.wikipedia.org/wiki/Gymnop%C3%A9dies_(Satie)"
+   },
+   "id": "q494"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "facile",
+   "question": "Dans quelle ville se trouve le siège principal de l'ONU ?",
+   "choix": [
+    "Genève",
+    "Washington",
+    "New York",
+    "Vienne"
+   ],
+   "bonne_reponse": 2,
+   "explication": "New York accueille le siège de l'ONU, au bord de l'East River. L'organisation a aussi de grands bureaux à Genève, Vienne et Nairobi.",
+   "source": {
+    "titre": "Wikipédia, Siège des Nations unies",
+    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_des_Nations_unies"
+   },
+   "id": "q495"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "facile",
+   "question": "Combien de membres permanents compte le Conseil de sécurité de l'ONU ?",
+   "choix": [
+    "7",
+    "5",
+    "10",
+    "15"
+   ],
+   "bonne_reponse": 1,
+   "explication": "5 pays y siègent en permanence, avec un droit de veto : la Chine, les États-Unis, la France, le Royaume-Uni et la Russie. Dix autres membres sont élus pour deux ans.",
+   "source": {
+    "titre": "Wikipédia, Conseil de sécurité des Nations unies",
+    "url": "https://fr.wikipedia.org/wiki/Conseil_de_s%C3%A9curit%C3%A9_des_Nations_unies"
+   },
+   "id": "q496"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "moyen",
+   "question": "Quelle agence de l'ONU est chargée de défendre les droits des enfants ?",
+   "choix": [
+    "L'Unicef",
+    "L'Unesco",
+    "L'OMS",
+    "La FAO"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'Unicef est créé en 1946, d'abord comme fonds d'urgence pour l'enfance après la guerre. Il a reçu le prix Nobel de la paix en 1965.",
+   "source": {
+    "titre": "Wikipédia, UNICEF",
+    "url": "https://fr.wikipedia.org/wiki/UNICEF"
+   },
+   "id": "q497"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "moyen",
+   "question": "Quel pays a quitté le commandement intégré de l'OTAN en 1966, avant d'y revenir en 2009 ?",
+   "choix": [
+    "L'Espagne",
+    "La Turquie",
+    "L'Italie",
+    "La France"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La France s'en est retirée sous Charles de Gaulle, tout en restant membre de l'Alliance. Nicolas Sarkozy a décidé son retour en 2009.",
+   "source": {
+    "titre": "Wikipédia, OTAN",
+    "url": "https://fr.wikipedia.org/wiki/OTAN"
+   },
+   "id": "q498"
+  },
+  {
+   "theme": "Relations internationales",
+   "niveau": "difficile",
+   "question": "Quel texte de 1951 définit le statut de réfugié ?",
+   "choix": [
+    "La convention de Genève",
+    "La charte de San Francisco",
+    "Le traité de Rome",
+    "La convention de Vienne"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La convention de Genève de 1951 dit qui est réfugié et quels sont ses droits. Elle interdit de renvoyer une personne vers un pays où elle risque des persécutions.",
+   "source": {
+    "titre": "Wikipédia, Convention relative au statut des réfugiés",
+    "url": "https://fr.wikipedia.org/wiki/Convention_relative_au_statut_des_r%C3%A9fugi%C3%A9s"
+   },
+   "id": "q499"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "facile",
+   "question": "Dans quelle ville la Commission européenne a-t-elle son siège principal ?",
+   "choix": [
+    "Strasbourg",
+    "Luxembourg",
+    "Bruxelles",
+    "Genève"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Bruxelles abrite la Commission, dans le bâtiment du Berlaymont. Le Parlement européen y travaille aussi, mais tient ses sessions plénières à Strasbourg.",
+   "source": {
+    "titre": "Wikipédia, Commission européenne",
+    "url": "https://fr.wikipedia.org/wiki/Commission_europ%C3%A9enne"
+   },
+   "id": "q500"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "facile",
+   "question": "Quel espace permet de passer d'un pays européen à l'autre sans contrôle systématique aux frontières ?",
+   "choix": [
+    "La zone euro",
+    "L'espace Schengen",
+    "Le Benelux",
+    "Le Conseil de l'Europe"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'espace Schengen porte le nom du village luxembourgeois où l'accord a été signé en 1985. Certains pays hors de l'Union, comme la Suisse, en font partie.",
+   "source": {
+    "titre": "Wikipédia, Espace Schengen",
+    "url": "https://fr.wikipedia.org/wiki/Espace_Schengen"
+   },
+   "id": "q501"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "moyen",
+   "question": "Qui a dirigé le gouvernement allemand de 2005 à 2021 ?",
+   "choix": [
+    "Gerhard Schröder",
+    "Olaf Scholz",
+    "Helmut Kohl",
+    "Angela Merkel"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Angela Merkel a été la première femme chancelière d'Allemagne. Cette physicienne de formation a exercé quatre mandats.",
+   "source": {
+    "titre": "Wikipédia, Angela Merkel",
+    "url": "https://fr.wikipedia.org/wiki/Angela_Merkel"
+   },
+   "id": "q502"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "moyen",
+   "question": "Quelle femme est devenue présidente du Conseil italien en octobre 2022 ?",
+   "choix": [
+    "Elly Schlein",
+    "Giorgia Meloni",
+    "Emma Bonino",
+    "Laura Boldrini"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Giorgia Meloni est la première femme à diriger le gouvernement italien. Elle est à la tête du parti Fratelli d'Italia.",
+   "source": {
+    "titre": "Wikipédia, Giorgia Meloni",
+    "url": "https://fr.wikipedia.org/wiki/Giorgia_Meloni"
+   },
+   "id": "q503"
+  },
+  {
+   "theme": "Europe",
+   "niveau": "difficile",
+   "question": "Comment s'appelle le parlement espagnol ?",
+   "choix": [
+    "Les Cortes Generales",
+    "Le Bundestag",
+    "Le Storting",
+    "La Diète"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les Cortes Generales réunissent le Congrès des députés et le Sénat. Elles siègent à Madrid.",
+   "source": {
+    "titre": "Wikipédia, Cortes Generales",
+    "url": "https://fr.wikipedia.org/wiki/Cortes_Generales"
+   },
+   "id": "q504"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "facile",
+   "question": "Quel est l'ingrédient principal du guacamole ?",
+   "choix": [
+    "Le concombre",
+    "Le petit pois",
+    "L'avocat",
+    "Le poivron"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'avocat est écrasé, puis mélangé notamment à de l'oignon, de la coriandre et du citron vert. Cette recette mexicaine a des racines antérieures à l'arrivée des Espagnols.",
+   "source": {
+    "titre": "Wikipédia, Guacamole",
+    "url": "https://fr.wikipedia.org/wiki/Guacamole"
+   },
+   "id": "q505"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "facile",
+   "question": "Quel légume fermenté est à la base de la choucroute ?",
+   "choix": [
+    "Le navet",
+    "Le poireau",
+    "L'endive",
+    "Le chou"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le chou est finement émincé, puis fermenté avec du sel. En Alsace, on le sert avec des pommes de terre et de la charcuterie.",
+   "source": {
+    "titre": "Wikipédia, Choucroute",
+    "url": "https://fr.wikipedia.org/wiki/Choucroute"
+   },
+   "id": "q506"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "moyen",
+   "question": "De quelle région vient le kouign-amann ?",
+   "choix": [
+    "La Normandie",
+    "Le Pays basque",
+    "La Bretagne",
+    "La Provence"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La Bretagne, et surtout Douarnenez, revendique ce gâteau feuilleté et caramélisé. En breton, « kouign » veut dire gâteau et « amann » beurre.",
+   "source": {
+    "titre": "Wikipédia, Kouign-amann",
+    "url": "https://fr.wikipedia.org/wiki/Kouign-amann"
+   },
+   "id": "q507"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "moyen",
+   "question": "Avec quel poisson prépare-t-on la brandade de Nîmes ?",
+   "choix": [
+    "La morue",
+    "Le saumon",
+    "La sardine",
+    "Le thon"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La morue, c'est-à-dire du cabillaud salé et séché, est travaillée avec de l'huile d'olive. Certaines recettes y ajoutent de la pomme de terre.",
+   "source": {
+    "titre": "Wikipédia, Brandade de morue",
+    "url": "https://fr.wikipedia.org/wiki/Brandade_de_morue"
+   },
+   "id": "q508"
+  },
+  {
+   "theme": "Gastronomie",
+   "niveau": "difficile",
+   "question": "Quel chef a publié « Le Guide culinaire » en 1903 ?",
+   "choix": [
+    "Paul Bocuse",
+    "Marie-Antoine Carême",
+    "Fernand Point",
+    "Auguste Escoffier"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Auguste Escoffier a modernisé la cuisine française et organisé le travail en brigade. On lui doit aussi la pêche Melba.",
+   "source": {
+    "titre": "Wikipédia, Auguste Escoffier",
+    "url": "https://fr.wikipedia.org/wiki/Auguste_Escoffier"
+   },
+   "id": "q509"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "facile",
+   "question": "Comment appelle-t-on un mot de sens contraire à un autre ?",
+   "choix": [
+    "Un synonyme",
+    "Un antonyme",
+    "Un homonyme",
+    "Un acronyme"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un antonyme a un sens opposé : « chaud » et « froid » forment une paire d'antonymes. Un synonyme, lui, a un sens proche.",
+   "source": {
+    "titre": "Wikipédia, Antonymie",
+    "url": "https://fr.wikipedia.org/wiki/Antonymie"
+   },
+   "id": "q510"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "facile",
+   "question": "« Cocorico », « plouf », « tic-tac » : comment appelle-t-on ces mots ?",
+   "choix": [
+    "Des onomatopées",
+    "Des anagrammes",
+    "Des métaphores",
+    "Des sigles"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Des onomatopées imitent un son par les mots. Elles changent d'une langue à l'autre : le coq anglais fait « cock-a-doodle-do ».",
+   "source": {
+    "titre": "Wikipédia, Onomatopée",
+    "url": "https://fr.wikipedia.org/wiki/Onomatop%C3%A9e"
+   },
+   "id": "q511"
+  },
+  {
+   "theme": "Langue française",
+   "niveau": "moyen",
+   "question": "De quelle langue vient le mot « algèbre » ?",
+   "choix": [
+    "Le grec",
+    "Le latin",
+    "L'arabe",
+    "Le persan"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'arabe « al-jabr » a donné « algèbre ». Le mot figure dans le titre d'un traité du mathématicien Al-Khwarizmi, au IXe siècle.",
+   "source": {
+    "titre": "Wikipédia, Algèbre",
+    "url": "https://fr.wikipedia.org/wiki/Alg%C3%A8bre"
+   },
+   "id": "q512"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "facile",
+   "question": "Quel pays a remporté la Coupe du monde masculine de football en 2018 ?",
+   "choix": [
+    "La Croatie",
+    "L'Allemagne",
+    "Le Brésil",
+    "La France"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La France bat la Croatie 4 à 2 en finale, à Moscou. C'est sa deuxième étoile, vingt ans après celle de 1998.",
+   "source": {
+    "titre": "Wikipédia, Coupe du monde de football 2018",
+    "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2018"
+   },
+   "id": "q513"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "facile",
+   "question": "Dans quelle ville se joue le tournoi de Wimbledon ?",
+   "choix": [
+    "New York",
+    "Londres",
+    "Melbourne",
+    "Dublin"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Londres accueille ce tournoi de tennis depuis 1877. C'est le plus ancien du monde, et les joueurs doivent s'y habiller presque entièrement en blanc.",
+   "source": {
+    "titre": "Wikipédia, Tournoi de Wimbledon",
+    "url": "https://fr.wikipedia.org/wiki/Tournoi_de_Wimbledon"
+   },
+   "id": "q514"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "Combien de joueurs une équipe de handball aligne-t-elle sur le terrain, gardien compris ?",
+   "choix": [
+    "5",
+    "6",
+    "11",
+    "7"
+   ],
+   "bonne_reponse": 3,
+   "explication": "7 joueurs composent l'équipe sur le terrain : six joueurs de champ et un gardien. Un match dure deux fois trente minutes.",
+   "source": {
+    "titre": "Wikipédia, Handball",
+    "url": "https://fr.wikipedia.org/wiki/Handball"
+   },
+   "id": "q515"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "moyen",
+   "question": "Quel boxeur, né Cassius Clay, a refusé de partir faire la guerre du Vietnam ?",
+   "choix": [
+    "Joe Frazier",
+    "Mike Tyson",
+    "Mohamed Ali",
+    "George Foreman"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Mohamed Ali prend ce nom en 1964, après sa conversion à l'islam. Son refus d'être enrôlé, en 1967, lui coûte son titre de champion du monde.",
+   "source": {
+    "titre": "Wikipédia, Mohamed Ali",
+    "url": "https://fr.wikipedia.org/wiki/Mohamed_Ali"
+   },
+   "id": "q516"
+  },
+  {
+   "theme": "Sport",
+   "niveau": "difficile",
+   "question": "Quel pilote argentin a été cinq fois champion du monde de Formule 1 dans les années 1950 ?",
+   "choix": [
+    "Carlos Reutemann",
+    "Juan Manuel Fangio",
+    "José Froilán González",
+    "Alberto Ascari"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Juan Manuel Fangio remporte ses cinq titres entre 1951 et 1957, avec quatre écuries différentes. Son record a tenu jusqu'à Michael Schumacher.",
+   "source": {
+    "titre": "Wikipédia, Juan Manuel Fangio",
+    "url": "https://fr.wikipedia.org/wiki/Juan_Manuel_Fangio"
+   },
+   "id": "q517"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "facile",
+   "question": "Quel est l'animal terrestre le plus haut ?",
+   "choix": [
+    "La girafe",
+    "L'éléphant d'Afrique",
+    "L'autruche",
+    "Le chameau"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La girafe peut dépasser cinq mètres de haut. Son long cou ne compte pourtant que sept vertèbres, comme le nôtre.",
+   "source": {
+    "titre": "Wikipédia, Girafe",
+    "url": "https://fr.wikipedia.org/wiki/Girafe"
+   },
+   "id": "q518"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "facile",
+   "question": "Quel arbre produit des glands ?",
+   "choix": [
+    "Le hêtre",
+    "Le châtaignier",
+    "Le chêne",
+    "Le bouleau"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le chêne produit des glands dans une petite coupe appelée cupule. Le hêtre, lui, donne des faînes.",
+   "source": {
+    "titre": "Wikipédia, Chêne",
+    "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne"
+   },
+   "id": "q519"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "moyen",
+   "question": "Comment appelle-t-on le petit du sanglier ?",
+   "choix": [
+    "Le faon",
+    "Le marcassin",
+    "Le levraut",
+    "Le renardeau"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le marcassin porte un pelage rayé qui l'aide à se camoufler. Les rayures disparaissent au bout de quelques mois.",
+   "source": {
+    "titre": "Wikipédia, Sanglier",
+    "url": "https://fr.wikipedia.org/wiki/Sanglier"
+   },
+   "id": "q520"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "moyen",
+   "question": "Combien de poches l'estomac d'une vache compte-t-il ?",
+   "choix": [
+    "2",
+    "3",
+    "7",
+    "4"
+   ],
+   "bonne_reponse": 3,
+   "explication": "4 poches se succèdent : la panse, le bonnet, le feuillet et la caillette. La vache fait remonter l'herbe dans sa bouche pour la mâcher une seconde fois.",
+   "source": {
+    "titre": "Wikipédia, Ruminantia",
+    "url": "https://fr.wikipedia.org/wiki/Ruminantia"
+   },
+   "id": "q521"
+  },
+  {
+   "theme": "Nature",
+   "niveau": "difficile",
+   "question": "Quel animal minuscule, surnommé « ourson d'eau », a survécu à un séjour dans le vide spatial ?",
+   "choix": [
+    "Le tardigrade",
+    "Le rotifère",
+    "La daphnie",
+    "L'acarien"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le tardigrade mesure entre 0,1 et 1,5 millimètre environ. En 2007, certains ont survécu à une exposition directe au vide de l'espace.",
+   "source": {
+    "titre": "Wikipédia, Tardigrada",
+    "url": "https://fr.wikipedia.org/wiki/Tardigrada"
+   },
+   "id": "q522"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "facile",
+   "question": "Dans quelle ville vivent les Simpson ?",
+   "choix": [
+    "South Park",
+    "Quahog",
+    "Springfield",
+    "Riverdale"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Springfield est la ville imaginaire de Homer, Marge, Bart, Lisa et Maggie. La série est diffusée aux États-Unis depuis 1989.",
+   "source": {
+    "titre": "Wikipédia, Les Simpson",
+    "url": "https://fr.wikipedia.org/wiki/Les_Simpson"
+   },
+   "id": "q523"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "facile",
+   "question": "Qui chante « La Bohème », en 1965 ?",
+   "choix": [
+    "Yves Montand",
+    "Charles Aznavour",
+    "Gilbert Bécaud",
+    "Léo Ferré"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Charles Aznavour y évoque la jeunesse d'un peintre à Montmartre. Il a chanté ce succès dans plusieurs langues.",
+   "source": {
+    "titre": "Wikipédia, La Bohème (chanson)",
+    "url": "https://fr.wikipedia.org/wiki/La_Boh%C3%A8me_(chanson)"
+   },
+   "id": "q524"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "moyen",
+   "question": "Qui a écrit et chanté « Mistral gagnant » ?",
+   "choix": [
+    "Renaud",
+    "Francis Cabrel",
+    "Maxime Le Forestier",
+    "Jean-Jacques Goldman"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Renaud sort cette chanson en 1985 et s'y adresse à sa fille. Le mistral gagnant était une confiserie de son enfance.",
+   "source": {
+    "titre": "Wikipédia, Mistral gagnant (chanson)",
+    "url": "https://fr.wikipedia.org/wiki/Mistral_gagnant_(chanson)"
+   },
+   "id": "q525"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "moyen",
+   "question": "Comment s'appelle le café où se retrouvent les personnages de « Friends » ?",
+   "choix": [
+    "Café Nervosa",
+    "MacLaren's",
+    "Monk's Café",
+    "Central Perk"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Central Perk est un jeu de mots avec Central Park, le grand parc new-yorkais. La série a été diffusée aux États-Unis de 1994 à 2004.",
+   "source": {
+    "titre": "Wikipédia, Friends",
+    "url": "https://fr.wikipedia.org/wiki/Friends"
+   },
+   "id": "q526"
+  },
+  {
+   "theme": "Télé et chansons",
+   "niveau": "difficile",
+   "question": "Qui a composé la musique du générique d'« Amicalement vôtre » ?",
+   "choix": [
+    "Lalo Schifrin",
+    "John Barry",
+    "Ennio Morricone",
+    "Henry Mancini"
+   ],
+   "bonne_reponse": 1,
+   "explication": "John Barry a signé ce générique pour la série portée par Tony Curtis et Roger Moore. Il est aussi connu pour ses musiques de James Bond.",
+   "source": {
+    "titre": "Wikipédia, Amicalement vôtre",
+    "url": "https://fr.wikipedia.org/wiki/Amicalement_v%C3%B4tre"
+   },
+   "id": "q527"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "facile",
+   "question": "Qui est le roi des dieux dans la mythologie grecque ?",
+   "choix": [
+    "Poséidon",
+    "Hadès",
+    "Zeus",
+    "Apollon"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Zeus règne sur l'Olympe et a la foudre pour arme. Les Romains l'ont rapproché de Jupiter.",
+   "source": {
+    "titre": "Wikipédia, Zeus",
+    "url": "https://fr.wikipedia.org/wiki/Zeus"
+   },
+   "id": "q528"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "facile",
+   "question": "Quel est le livre sacré de l'islam ?",
+   "choix": [
+    "Le Coran",
+    "La Torah",
+    "La Bible",
+    "Les Védas"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le Coran rassemble, pour les musulmans, la parole de Dieu transmise au prophète Mahomet. Il est divisé en 114 sourates.",
+   "source": {
+    "titre": "Wikipédia, Coran",
+    "url": "https://fr.wikipedia.org/wiki/Coran"
+   },
+   "id": "q529"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "moyen",
+   "question": "Quelle déesse grecque naît tout armée de la tête de son père ?",
+   "choix": [
+    "Aphrodite",
+    "Artémis",
+    "Héra",
+    "Athéna"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Athéna sort du crâne de Zeus, casquée et en armes. Déesse de la sagesse, elle a donné son nom à Athènes.",
+   "source": {
+    "titre": "Wikipédia, Athéna",
+    "url": "https://fr.wikipedia.org/wiki/Ath%C3%A9na"
+   },
+   "id": "q530"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "moyen",
+   "question": "Quelle tradition spirituelle est née de l'enseignement de Siddhartha Gautama ?",
+   "choix": [
+    "Le bouddhisme",
+    "L'hindouisme",
+    "Le taoïsme",
+    "Le sikhisme"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le bouddhisme est né en Inde, il y a environ 2 500 ans. « Bouddha » signifie « l'éveillé ».",
+   "source": {
+    "titre": "Wikipédia, Bouddhisme",
+    "url": "https://fr.wikipedia.org/wiki/Bouddhisme"
+   },
+   "id": "q531"
+  },
+  {
+   "theme": "Mythologie et religions",
+   "niveau": "difficile",
+   "question": "Quel loup géant dévore le dieu Odin, dans la mythologie nordique ?",
+   "choix": [
+    "Jörmungand",
+    "Sleipnir",
+    "Fenrir",
+    "Garm"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Fenrir, fils de Loki, avale Odin lors du Ragnarök, la fin du monde des récits nordiques. Les dieux l'avaient enchaîné par crainte de sa force.",
+   "source": {
+    "titre": "Wikipédia, Fenrir",
+    "url": "https://fr.wikipedia.org/wiki/Fenrir"
+   },
+   "id": "q532"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "facile",
+   "question": "Quelle est la monnaie du Japon ?",
+   "choix": [
+    "Le yuan",
+    "Le yen",
+    "Le won",
+    "Le baht"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le yen a été adopté par le Japon en 1871. Son nom signifie « rond », comme la forme des pièces.",
+   "source": {
+    "titre": "Wikipédia, Yen",
+    "url": "https://fr.wikipedia.org/wiki/Yen"
+   },
+   "id": "q533"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "facile",
+   "question": "Comment appelle-t-on la situation où une seule entreprise vend un produit sur un marché ?",
+   "choix": [
+    "Une faillite",
+    "Un oligopole",
+    "Une coopérative",
+    "Un monopole"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un monopole prive les clients de tout autre choix de vendeur. Si quelques entreprises se partagent le marché, on parle d'oligopole.",
+   "source": {
+    "titre": "Wikipédia, Monopole",
+    "url": "https://fr.wikipedia.org/wiki/Monopole"
+   },
+   "id": "q534"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "moyen",
+   "question": "Que signifient les lettres TVA ?",
+   "choix": [
+    "Taxe de vente annuelle",
+    "Taux variable d'achat",
+    "Taxe sur les ventes à l'acheteur",
+    "Taxe sur la valeur ajoutée"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Taxe sur la valeur ajoutée : cet impôt est payé par le consommateur à chaque achat. Le Français Maurice Lauré l'a mise au point en 1954.",
+   "source": {
+    "titre": "Wikipédia, Taxe sur la valeur ajoutée",
+    "url": "https://fr.wikipedia.org/wiki/Taxe_sur_la_valeur_ajout%C3%A9e"
+   },
+   "id": "q535"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "moyen",
+   "question": "Qui a écrit « Le Capital » ?",
+   "choix": [
+    "Pierre-Joseph Proudhon",
+    "Karl Marx",
+    "Jean Jaurès",
+    "Lénine"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Karl Marx publie le premier livre du « Capital » en 1867. Son ami Friedrich Engels fait paraître les suivants après sa mort.",
+   "source": {
+    "titre": "Wikipédia, Le Capital",
+    "url": "https://fr.wikipedia.org/wiki/Le_Capital"
+   },
+   "id": "q536"
+  },
+  {
+   "theme": "Économie",
+   "niveau": "difficile",
+   "question": "Quel économiste a défendu en 1936 le rôle des dépenses publiques contre le chômage ?",
+   "choix": [
+    "Milton Friedman",
+    "Friedrich Hayek",
+    "John Maynard Keynes",
+    "David Ricardo"
+   ],
+   "bonne_reponse": 2,
+   "explication": "John Maynard Keynes expose ses idées dans la « Théorie générale de l'emploi, de l'intérêt et de la monnaie ». Le keynésianisme lui doit son nom.",
+   "source": {
+    "titre": "Wikipédia, John Maynard Keynes",
+    "url": "https://fr.wikipedia.org/wiki/John_Maynard_Keynes"
+   },
+   "id": "q537"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "facile",
+   "question": "Quels frères réussissent un vol motorisé et contrôlé en avion, en 1903 ?",
+   "choix": [
+    "Les frères Wright",
+    "Les frères Montgolfier",
+    "Les frères Lumière",
+    "Les frères Farman"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les frères Wright, Orville et Wilbur, font voler leur avion en Caroline du Nord le 17 décembre 1903. Le premier vol de la journée dure 12 secondes.",
+   "source": {
+    "titre": "Wikipédia, Wright Flyer",
+    "url": "https://fr.wikipedia.org/wiki/Wright_Flyer"
+   },
+   "id": "q538"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "facile",
+   "question": "Qui a mis au point l'alphabet en relief utilisé par les personnes aveugles ?",
+   "choix": [
+    "Valentin Haüy",
+    "Samuel Morse",
+    "Louis Braille",
+    "Charles de l'Épée"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Louis Braille, aveugle depuis l'enfance, crée ce système alors qu'il est adolescent. Chaque signe combine jusqu'à six points.",
+   "source": {
+    "titre": "Wikipédia, Louis Braille",
+    "url": "https://fr.wikipedia.org/wiki/Louis_Braille"
+   },
+   "id": "q539"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "Qui a inventé le paratonnerre, au XVIIIe siècle ?",
+   "choix": [
+    "Alessandro Volta",
+    "Michael Faraday",
+    "Nikola Tesla",
+    "Benjamin Franklin"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Benjamin Franklin, qui étudiait l'électricité de la foudre, imagine le paratonnerre vers 1750. Il fut aussi l'un des fondateurs des États-Unis.",
+   "source": {
+    "titre": "Wikipédia, Paratonnerre",
+    "url": "https://fr.wikipedia.org/wiki/Paratonnerre"
+   },
+   "id": "q540"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "moyen",
+   "question": "Quel inventeur américain a mis au point le phonographe, en 1877 ?",
+   "choix": [
+    "Thomas Edison",
+    "George Westinghouse",
+    "Henry Ford",
+    "George Eastman"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Thomas Edison a déposé plus de mille brevets. Il a aussi perfectionné la lampe à incandescence, sur laquelle d'autres avaient travaillé avant lui.",
+   "source": {
+    "titre": "Wikipédia, Thomas Edison",
+    "url": "https://fr.wikipedia.org/wiki/Thomas_Edison"
+   },
+   "id": "q541"
+  },
+  {
+   "theme": "Inventions",
+   "niveau": "difficile",
+   "question": "Qui améliore la machine à vapeur avec un condenseur séparé, breveté en 1769 ?",
+   "choix": [
+    "Thomas Newcomen",
+    "James Watt",
+    "Denis Papin",
+    "George Stephenson"
+   ],
+   "bonne_reponse": 1,
+   "explication": "James Watt évite ainsi de refroidir le cylindre à chaque cycle, ce qui rend la machine bien plus efficace. L'unité de puissance, le watt, porte son nom.",
+   "source": {
+    "titre": "Wikipédia, James Watt",
+    "url": "https://fr.wikipedia.org/wiki/James_Watt"
+   },
+   "id": "q542"
   }
  ]
 }
